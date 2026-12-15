@@ -17,6 +17,7 @@ models:
   scan: claude-sonnet-5-5
   judge: claude-opus-5-5
   phase2: claude-sonnet-5-5
+  ask: claude-sonnet-5-5
 
 effort:
   intake: low
@@ -27,8 +28,11 @@ effort:
   scan: medium
   judge: high
   phase2: medium
+  ask: medium
 
 web:
+  ask_searches: 3
+  ask_fetches: 2
   researcher_searches: 12
   researcher_fetches: 8
   sceptic_searches: 6

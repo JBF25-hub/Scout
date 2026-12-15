@@ -208,3 +208,25 @@ def test_commands(scout, monkeypatch):
     assert "#007" in sent[-1]
     scout["main"].command({"text": "/budget"})
     assert "$0.00 of $14" in sent[-1]
+
+
+def test_ask(scout, monkeypatch):
+    sent, calls = [], []
+    monkeypatch.setattr(scout["main"], "send", lambda t, r=None: sent.append(t))
+
+    def fake(role, system, user, schema, idea_id, kind, **kw):
+        calls.append((role, idea_id, user))
+        return {"answer": "Price is the problem <see E2>."}, set()
+    monkeypatch.setattr(scout["llm"], "run", fake)
+    c = scout["common"]
+    c.upsert_index({"id": "005", "title": "Blueprint", "verdict": "Kill", "score": 36})
+    c.idea_dir("005").mkdir(parents=True, exist_ok=True)
+    (c.idea_dir("005") / "report.md").write_text("# #005 Blueprint\nKill")
+
+    scout["main"].command({"text": "/ask 5 what would make this work?", "message_id": 9})
+    assert calls[-1][:2] == ("ask", "005") and "what would make this work?" in calls[-1][2]
+    assert "&lt;see E2&gt;" in sent[-1]  # escaped for Telegram HTML
+    scout["main"].command({"text": "/ask why so low?"})  # no id: latest verdict
+    assert calls[-1][1] == "005" and "Q: what would make this work?" in calls[-1][2]  # history passed
+    scout["main"].command({"text": "/ask 9 anything"})
+    assert "No finished report" in sent[-1]

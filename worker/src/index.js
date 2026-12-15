@@ -4,7 +4,7 @@
 // Secrets (wrangler secret put): TELEGRAM_BOT_TOKEN, TELEGRAM_SECRET, GITHUB_TOKEN
 // Vars (wrangler.toml): GITHUB_REPO = "owner/scout", ALLOWED_CHAT_ID = "123456789"
 
-const COMMANDS = ["/go", "/kill", "/list", "/budget", "/status", "/help", "/start"];
+const COMMANDS = ["/go", "/kill", "/list", "/budget", "/status", "/help", "/start", "/ask"];
 
 async function reply(env, chatId, text, replyTo) {
   const body = { chat_id: chatId, text, parse_mode: "HTML" };
@@ -52,7 +52,17 @@ export default {
     const photo = msg.photo ? msg.photo[msg.photo.length - 1].file_id : null;
     const isCommand = COMMANDS.some((c) => text.toLowerCase().startsWith(c));
 
+    // Replying to a verdict with a question (not a new link) is a follow-up about that idea.
+    const quoted = msg.reply_to_message && (msg.reply_to_message.text || "");
+    const replyId = quoted && /#(\d{3})/.exec(quoted);
+    if (!isCommand && replyId && text && !/https?:\/\//.test(text) && !photo) {
+      const ok = await dispatch(env, "command", { text: `/ask ${replyId[1]} ${text.slice(0, 1500)}`, message_id: msg.message_id });
+      await reply(env, chatId, ok ? "Looking into it. Answer in about a minute." : "Couldn't reach GitHub. Check the GITHUB_TOKEN secret.", msg.message_id);
+      return new Response("ok");
+    }
+
     if (isCommand) {
+      if (text.toLowerCase().startsWith("/ask")) await reply(env, chatId, "Looking into it. Answer in about a minute.", msg.message_id);
       const ok = await dispatch(env, "command", { text, message_id: msg.message_id });
       if (!ok) await reply(env, chatId, "Couldn't reach GitHub. Check the GITHUB_TOKEN secret.");
       return new Response("ok");

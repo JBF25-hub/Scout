@@ -176,8 +176,60 @@ def command(msg: dict) -> None:
         send("<b>Status</b>\n" + "\n".join(lines) + f"\nSpend ${ledger.month_spend():.2f} of ${b['monthly_cap_usd']}")
         return
 
+    if cmd == "/ask":
+        ask(text, msg.get("message_id"))
+        return
+
     send("Send me a reel link, screenshot or note to assess it.\n"
+         "/ask 014 your question, or reply to a verdict with a question\n"
          "/list latest ideas\n/status what's running\n/budget spend\n/go 014 take it further\n/kill 014 drop it")
+
+
+ASK_SCHEMA = {"type": "object", "additionalProperties": False, "required": ["answer"],
+              "properties": {"answer": {"type": "string"}}}
+
+
+def ask(text: str, reply_to: int | None = None) -> None:
+    """/ask [id] question: answer a follow-up about an assessed idea, from its report."""
+    rest = text.split(None, 1)[1].strip() if len(text.split(None, 1)) > 1 else ""
+    first = rest.split(None, 1)[0].lstrip("#") if rest else ""
+    if first.isdigit():
+        idea_id = first.zfill(3)
+        question = rest.split(None, 1)[1] if len(rest.split(None, 1)) > 1 else ""
+    else:  # no id: use the latest idea with a verdict
+        done = [i for i in load_index() if i.get("verdict")]
+        idea_id, question = (done[-1]["id"] if done else None), rest
+    folder = idea_dir(idea_id) if idea_id else None
+    if not folder or not (folder / "report.md").exists():
+        send(f"No finished report for #{idea_id or '?'}. Try /list.", reply_to)
+        return
+    if not question.strip():
+        send(f"What would you like to know about #{idea_id}? e.g. /ask {idea_id} what would make this work?",
+             reply_to)
+        return
+
+    chat_file = folder / "chat.md"
+    history = chat_file.read_text()[-6000:] if chat_file.exists() else ""
+    research = read_json(folder / "research.json", {})
+    body = ("REPORT\n" + (folder / "report.md").read_text()
+            + "\n\nRESEARCH\n" + json.dumps(research, ensure_ascii=False)[:30000]
+            + ("\n\nEARLIER QUESTIONS\n" + history if history else "")
+            + "\n\nQUESTION\n" + question.strip())
+    w = settings()["web"]
+    try:
+        out, _ = llm.run("ask", prompt("ask"), body, ASK_SCHEMA, idea_id, f"ask:{idea_id}",
+                         searches=w["ask_searches"], fetches=w["ask_fetches"], max_tokens=6000,
+                         per_idea=False)
+    except ledger.CapReached as exc:
+        send(f"⏸ {e(str(exc))}", reply_to)
+        return
+    except Exception as exc:  # noqa: BLE001
+        send(f"Couldn't answer that: {e(str(exc)[:200])}", reply_to)
+        raise
+    answer = out["answer"].strip()
+    with chat_file.open("a") as f:
+        f.write(f"\n## {now()[:16].replace('T', ' ')} Q: {question.strip()}\n\n{answer}\n")
+    send(f"<b>#{idea_id}</b>\n{e(answer)[:3900]}", reply_to)
 
 
 # ---- weekly scan -------------------------------------------------------------
