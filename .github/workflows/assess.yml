@@ -23,6 +23,13 @@ jobs:
       SCOUT_RUN_NUMBER: ${{ github.run_number }}
       GH_TOKEN: ${{ github.token }}
     steps:
+      - name: Check secrets
+        run: |
+          missing=""
+          for n in ANTHROPIC_API_KEY TELEGRAM_BOT_TOKEN TELEGRAM_CHAT_ID; do
+            if [ -z "${!n}" ]; then missing="$missing $n"; echo "MISSING: $n"; else echo "ok: $n"; fi
+          done
+          if [ -n "$missing" ]; then echo "::error::Add these under Settings > Secrets and variables > Actions > Repository secrets:$missing"; exit 1; fi
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
