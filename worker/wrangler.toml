@@ -4,4 +4,4 @@ compatibility_date = "2026-12-01"
 
 [vars]
 GITHUB_REPO = "JBF25-hub/Scout"
-ALLOWED_CHAT_ID = ""   # fill in after the bot tells you your chat id
+ALLOWED_CHAT_ID = "9104683308"
