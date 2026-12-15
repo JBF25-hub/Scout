@@ -66,11 +66,49 @@ def download(url: str, work: Path) -> tuple[Path | None, dict]:
     return videos[0], info
 
 
+_UA = "Mozilla/5.0"  # a bare UA gets the server-rendered page with the caption
+_META_RE = re.compile(r'<meta\s+(?:property|name)="(og:title|og:description|og:image|description)"\s+content="([^"]*)"')
+
+
+def page_preview(url: str, work: Path) -> tuple[dict, Path | None]:
+    """Fallback when the video can't be downloaded: the public caption and cover image."""
+    import html
+    try:
+        r = requests.get(url, headers={"User-Agent": _UA, "Accept-Language": "en-GB,en;q=0.9"}, timeout=20)
+        r.raise_for_status()
+    except requests.RequestException as e:
+        log(f"preview failed: {e}")
+        return {}, None
+    meta: dict[str, str] = {}
+    for k, v in _META_RE.findall(r.text):
+        meta.setdefault(k, html.unescape(v))
+    info = {"description": meta.get("og:description") or meta.get("description") or "",
+            "uploader": (meta.get("og:title") or "").split(" on Instagram")[0] or None}
+    cover = None
+    if meta.get("og:image"):
+        try:
+            img = requests.get(meta["og:image"], headers={"User-Agent": _UA}, timeout=20)
+            if img.ok and img.headers.get("content-type", "").startswith("image/"):
+                cover = work / "cover.jpg"
+                cover.write_bytes(img.content)
+        except requests.RequestException:
+            pass
+    return info, cover
+
+
 def transcribe(video: Path) -> str:
     from faster_whisper import WhisperModel
 
+    import numpy as np
+
+    # Decode with ffmpeg ourselves: faster-whisper's own decoder breaks on some PyAV versions.
+    raw = subprocess.run([_ffmpeg(), "-loglevel", "error", "-i", str(video), "-vn", "-ac", "1",
+                          "-ar", "16000", "-f", "s16le", "-"], capture_output=True, timeout=300).stdout
+    if not raw:
+        return ""
+    audio = np.frombuffer(raw, np.int16).astype(np.float32) / 32768.0
     model = WhisperModel(settings()["transcribe_model"], device="cpu", compute_type="int8")
-    segments, _ = model.transcribe(str(video), vad_filter=True)
+    segments, _ = model.transcribe(audio, vad_filter=True)
     return " ".join(s.text.strip() for s in segments)[:12000]
 
 
@@ -117,8 +155,19 @@ def build_card(idea_id: str, message: dict) -> dict:
     if url:
         video, info = download(url, work)
         if video:
-            transcript = transcribe(video)
-            images = frames(video, work)
+            try:
+                transcript = transcribe(video)
+            except Exception as e:  # never lose the idea over a transcription problem
+                log(f"transcribe failed: {e}")
+            try:
+                images = frames(video, work)
+            except Exception as e:
+                log(f"frames failed: {e}")
+        if not info.get("description"):
+            preview, cover = page_preview(url, work)
+            info = {**preview, **{k: v for k, v in info.items() if v}}
+            if cover and not images:
+                images = [cover]
     if message.get("photo_file_id"):
         p = telegram_photo(message["photo_file_id"], work)
         if p:
