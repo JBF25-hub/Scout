@@ -1,1 +1,16 @@
-[]
+[
+  {
+    "id": "005",
+    "title": "AI day trading agent team blueprint",
+    "theme": "ai day trading blueprints",
+    "type": "digital-product",
+    "reason": "Skip it: this is a course-seller play in a flooded, near-free market with no proven edge and real FCA and reputation risk.",
+    "rules": [
+      {
+        "rule_id": "course_seller",
+        "reason": "The card marks selling_a_course as true, and the income comes from selling a blueprint and prompt about AI trading, not from trading itself."
+      }
+    ],
+    "killed": "2026-12-15T23:40:16+00:00"
+  }
+]

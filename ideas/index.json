@@ -39,5 +39,21 @@
     "type": "digital-product",
     "theme": "ai day trading blueprints",
     "error": "400 output_config.format.schema: For 'integer' type, properties maximum, minimum are not supported (request_id: req_011Ci4PUNGn4XJKRMoTTLnWH, path: /v1/messages, type: invalid_request_error)"
+  },
+  {
+    "id": "005",
+    "status": "assessed",
+    "received": "2026-12-15T23:39:21+00:00",
+    "source": "telegram",
+    "reply_to": 19,
+    "title": "AI day trading agent team blueprint",
+    "type": "digital-product",
+    "theme": "ai day trading blueprints",
+    "assessed": "2026-12-15T23:40:16+00:00",
+    "verdict": "Kill",
+    "score": 36,
+    "cost_usd": 0.24,
+    "one_liner": "Skip it: this is a course-seller play in a flooded, near-free market with no proven edge and real FCA and reputation risk.",
+    "shadow": false
   }
 ]

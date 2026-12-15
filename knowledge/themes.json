@@ -1,1 +1,19 @@
-{}
+{
+  "ai day trading blueprints": {
+    "first_seen": "2026-12-15T23:40:16+00:00",
+    "dates": [
+      "2026-12-15T23:40:16+00:00"
+    ],
+    "ideas": [
+      "005"
+    ],
+    "scores": [
+      36
+    ],
+    "last_seen": "2026-12-15T23:40:16+00:00",
+    "direction": "flat",
+    "types": [
+      "digital-product"
+    ]
+  }
+}

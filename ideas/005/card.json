@@ -1,0 +1,28 @@
+{
+  "title": "AI day trading agent team blueprint",
+  "type": "digital-product",
+  "summary": "Creator sells a beginner-friendly blueprint describing an 8-agent AI trading system built with Claude Code (scanner, analyst, sentiment, strategist, risk, executor, backtester, reviewer), including architecture, tools, risk management rules and a master prompt. Target buyers are aspiring retail traders interested in AI-automated trading, delivered via comment-to-receive. Trades are described as simulated, not live.",
+  "claimed_model": "Comment 'TRADER' to receive the full setup (lead magnet leading to sale of blueprint)",
+  "claimed_earnings": "none stated",
+  "what_ai_does": "The product itself is a description of AI agents built with Claude Code; the sold blueprint and prompt are text about an AI system, with the AI work implied rather than demonstrated.",
+  "who_pays": "Beginner retail traders and AI hobbyists interested in building AI trading systems",
+  "selling_a_course": true,
+  "keywords": [
+    "ai day trading",
+    "claude code",
+    "ai trading agents",
+    "trading bot blueprint",
+    "multi-agent trading system",
+    "algorithmic trading beginners",
+    "ai trading prompt"
+  ],
+  "theme": "ai day trading blueprints",
+  "duplicate_of": "004",
+  "usable": true,
+  "id": "005",
+  "source": "telegram",
+  "link": "https://www.instagram.com/share/GRhNPc6tR",
+  "creator": "sebastian | Ai & Income",
+  "views": null,
+  "video_downloaded": false
+}

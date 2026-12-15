@@ -1,0 +1,459 @@
+{
+  "kill_checks": [
+    {
+      "rule_id": "course_seller",
+      "hit": true,
+      "reason": "The card marks selling_a_course as true, and the income comes from selling a blueprint and prompt about AI trading, not from trading itself."
+    },
+    {
+      "rule_id": "deceptive",
+      "hit": false,
+      "reason": "The evidence shows no need for spam, fake reviews or scraping, though selling simulated-only results as a trading system edges towards misleading."
+    },
+    {
+      "rule_id": "your_time",
+      "hit": false,
+      "reason": "The economist estimates 3 to 6 hours a week of posting and support, which is borderline but not clearly over 5 hours or face-on-camera."
+    },
+    {
+      "rule_id": "no_buyers",
+      "hit": false,
+      "reason": "Close paid products exist, such as a $19 prompt pack and a paid Topstep bot guide, although no sales counts were found."
+    },
+    {
+      "rule_id": "illegal",
+      "hit": false,
+      "reason": "Educational material about simulated trading does not clearly need an FCA licence, but financial promotion rules are a real exposure."
+    }
+  ],
+  "scores": {
+    "demand_evidence": {
+      "score": 3,
+      "why": "Paid listings exist at low prices, but there are no sales counts, and free alternatives suggest weak willingness to pay.",
+      "evidence_ids": [
+        "E2",
+        "E3",
+        "E11",
+        "E39"
+      ]
+    },
+    "competition_gap": {
+      "score": 1,
+      "why": "Free pay-what-you-want kits, free tutorials, free GitHub rules and hype prompt playbooks already cover the same ground.",
+      "evidence_ids": [
+        "E1",
+        "E4",
+        "E6",
+        "E7",
+        "E5",
+        "E14",
+        "E19"
+      ]
+    },
+    "claude_advantage": {
+      "score": 5,
+      "why": "Claude can write the PDF and master prompt easily, but that same ease is why the market is flooded and the product has no proven edge.",
+      "evidence_ids": [
+        "E10",
+        "E34",
+        "E9"
+      ]
+    },
+    "unit_economics": {
+      "score": 4,
+      "why": "Margin is 80 to 90% after fees, but a realistic price of £0 to £15 makes each sale worth very little.",
+      "evidence_ids": [
+        "E35",
+        "E36",
+        "E37"
+      ]
+    },
+    "residual_scalability": {
+      "score": 3,
+      "why": "Delivery is automated, but sales depend on constant comment-funnel posting, so income tracks effort rather than compounding.",
+      "evidence_ids": [
+        "E38",
+        "E31"
+      ]
+    },
+    "build_cost_time": {
+      "score": 8,
+      "why": "About £0 to £30 and a weekend or so of work to produce a PDF and prompt.",
+      "evidence_ids": [
+        "E34"
+      ]
+    },
+    "risk_platform": {
+      "score": 2,
+      "why": "It sells an unproven trading system to beginners, most of whom lose money, which creates FCA promotion, reputation and platform takedown risk.",
+      "evidence_ids": [
+        "E8",
+        "E12",
+        "E13",
+        "E20",
+        "E32"
+      ]
+    }
+  },
+  "one_liner": "Skip it: this is a course-seller play in a flooded, near-free market with no proven edge and real FCA and reputation risk.",
+  "best_angle": "none",
+  "build_cost_gbp": {
+    "low": 0,
+    "high": 30
+  },
+  "monthly_upside_gbp": {
+    "low": 0,
+    "high": 150
+  },
+  "weekly_hours": {
+    "low": 3,
+    "high": 6
+  },
+  "months_to_first_sale": {
+    "low": 1,
+    "high": 3
+  },
+  "confidence": "high",
+  "what_would_change_my_mind": "Verified sales data showing a paid Claude trading blueprint selling hundreds of copies a month at £30 or more despite the free alternatives.",
+  "next_step": "Do not build. If you want certainty, spend 30 minutes checking the Gumroad listings in E1 to E3 for ratings or sales counts, and close the idea if they show fewer than a few dozen paid sales.",
+  "kill_hits": [
+    {
+      "rule_id": "course_seller",
+      "reason": "The card marks selling_a_course as true, and the income comes from selling a blueprint and prompt about AI trading, not from trading itself."
+    }
+  ],
+  "score": 36,
+  "verdict": "Kill",
+  "evidence": [
+    {
+      "id": "E1",
+      "from": "researcher",
+      "claim": "A free, pay-what-you-want Claude Code trading bot starter pack with prompts and GitHub code already exists on Gumroad, which undercuts a paid blueprint.",
+      "source_url": "https://thinktrade.gumroad.com/l/jevclaudestarter",
+      "strength": "strong"
+    },
+    {
+      "id": "E2",
+      "from": "researcher",
+      "claim": "A paid Gumroad beginner guide for non-coders already sells a Claude Code trading bot (Topstep prop firm), with copy-paste prompts and a 5-8 hour build. It is more concrete than a description-only blueprint.",
+      "source_url": "https://lauriecell.gumroad.com/l/topstepbot",
+      "strength": "medium"
+    },
+    {
+      "id": "E3",
+      "from": "researcher",
+      "claim": "A Claude trading prompt pack is sold at $19 one-off on Gumroad. This suggests the price ceiling for prompt products.",
+      "source_url": "https://preciousanusiem.medium.com/im-a-programmer-i-still-let-claude-ai-build-my-deriv-bots-here-s-why-ec05b6794f01",
+      "strength": "medium"
+    },
+    {
+      "id": "E4",
+      "from": "researcher",
+      "claim": "A 200+ prompt AI trading playbook is promoted on Gumroad through Threads posts with hype headlines. This is the same funnel style, and it shows the category is saturated.",
+      "source_url": "https://www.threads.com/@richluckyg_/post/DY9tSFaCiOp",
+      "strength": "medium"
+    },
+    {
+      "id": "E5",
+      "from": "researcher",
+      "claim": "Free CLAUDE.md rules and prompts for honest trading-bot backtests are on GitHub, with a paid kit upsell.",
+      "source_url": "https://github.com/alex198514/claude-code-trading-rules",
+      "strength": "medium"
+    },
+    {
+      "id": "E6",
+      "from": "researcher",
+      "claim": "Free step-by-step guides to build a Claude trading agent are widely published. One is a full tutorial with a decision prompt and risk rules, and another is a one-prompt build on X.",
+      "source_url": "https://www.mindstudio.ai/blog/how-to-build-ai-trading-agent-claude-code-routines",
+      "strength": "strong"
+    },
+    {
+      "id": "E7",
+      "from": "researcher",
+      "claim": "Free Claude trading prompt templates for paper trading are also published on a trading site.",
+      "source_url": "https://www.traderank.ai/blog/claude-trading-prompts",
+      "strength": "medium"
+    },
+    {
+      "id": "E8",
+      "from": "researcher",
+      "claim": "Most UK retail CFD clients lose money. Broker disclosures show about 71 to 79%, and the FCA's 2016 sample showed 82%. Selling beginners a trading system carries ethical and regulatory risk.",
+      "source_url": "https://www.theinvestorscentre.co.uk/trading/statistics/day-trading/",
+      "strength": "strong"
+    },
+    {
+      "id": "E9",
+      "from": "researcher",
+      "claim": "Academic studies show under 1 to 3% of day traders are reliably profitable after costs. A simulated-only AI system gives no proof of edge.",
+      "source_url": "https://www.daytradingkills.com/day-trading-statistics",
+      "strength": "medium"
+    },
+    {
+      "id": "E10",
+      "from": "researcher",
+      "claim": "Gumroad is described as full of AI-generated products, with a Claude-run listing workflow. This raises the competition and cuts buyer trust.",
+      "source_url": "https://www.grizzlypeaksoftware.com/articles/p/the-2027-gumroad-factory-10-claude-prompts-from-idea-to-first-sale-98zdgqan",
+      "strength": "weak"
+    },
+    {
+      "id": "E11",
+      "from": "researcher",
+      "kind": "number",
+      "name": "Typical price of paid Claude trading prompt packs",
+      "low": 0,
+      "high": 15,
+      "unit": "GBP one-off",
+      "confidence": "low",
+      "source_url": "https://preciousanusiem.medium.com/im-a-programmer-i-still-let-claude-ai-build-my-deriv-bots-here-s-why-ec05b6794f01"
+    },
+    {
+      "id": "E12",
+      "from": "researcher",
+      "kind": "number",
+      "name": "UK retail CFD clients losing money at major brokers",
+      "low": 71,
+      "high": 82,
+      "unit": "percent",
+      "confidence": "high",
+      "source_url": "https://www.theinvestorscentre.co.uk/trading/statistics/day-trading/"
+    },
+    {
+      "id": "E13",
+      "from": "researcher",
+      "kind": "number",
+      "name": "Day traders who are profitable after costs over long periods",
+      "low": 1,
+      "high": 3,
+      "unit": "percent",
+      "confidence": "medium",
+      "source_url": "https://www.daytradingkills.com/day-trading-statistics"
+    },
+    {
+      "id": "E14",
+      "from": "researcher",
+      "kind": "number",
+      "name": "Count of direct competing Claude trading kits seen in search",
+      "low": 5,
+      "high": 10,
+      "unit": "listings",
+      "confidence": "low",
+      "source_url": "https://thinktrade.gumroad.com/l/jevclaudestarter"
+    },
+    {
+      "id": "E15",
+      "from": "sceptic",
+      "claim": "A free pay-what-you-want Claude Code trading starter pack already exists, so a paid description-only blueprint has no price advantage.",
+      "source_url": "https://thinktrade.gumroad.com/l/jevclaudestarter",
+      "strength": "strong"
+    },
+    {
+      "id": "E16",
+      "from": "sceptic",
+      "claim": "A more concrete paid beginner Claude Code trading bot guide already exists on Gumroad.",
+      "source_url": "https://lauriecell.gumroad.com/l/topstepbot",
+      "strength": "medium"
+    },
+    {
+      "id": "E17",
+      "from": "sceptic",
+      "claim": "Free step-by-step tutorials cover the same multi-agent build with risk rules.",
+      "source_url": "https://www.mindstudio.ai/blog/how-to-build-ai-trading-agent-claude-code-routines",
+      "strength": "strong"
+    },
+    {
+      "id": "E18",
+      "from": "sceptic",
+      "claim": "Free GitHub rules for honest backtests exist, so there is no gap for a paid backtest-audit angle.",
+      "source_url": "https://github.com/alex198514/claude-code-trading-rules",
+      "strength": "medium"
+    },
+    {
+      "id": "E19",
+      "from": "sceptic",
+      "claim": "The same comment-to-get funnel with hype headlines is already used for AI trading prompt playbooks, which points to saturation.",
+      "source_url": "https://www.threads.com/@richluckyg_/post/DY9tSFaCiOp",
+      "strength": "medium"
+    },
+    {
+      "id": "E20",
+      "from": "sceptic",
+      "claim": "Most UK retail CFD clients lose money, which raises ethical and FCA financial promotion risk when selling a trading system to beginners.",
+      "source_url": "https://www.theinvestorscentre.co.uk/trading/statistics/day-trading/",
+      "strength": "strong"
+    },
+    {
+      "id": "E21",
+      "from": "sceptic",
+      "claim": "Very few day traders are profitable after costs, and simulated results prove no edge.",
+      "source_url": "https://www.daytradingkills.com/day-trading-statistics",
+      "strength": "medium"
+    },
+    {
+      "id": "E22",
+      "from": "sceptic",
+      "kind": "number",
+      "name": "Typical price of paid Claude trading prompt packs",
+      "low": 0,
+      "high": 15,
+      "unit": "GBP one-off",
+      "confidence": "low",
+      "source_url": "https://preciousanusiem.medium.com/im-a-programmer-i-still-let-claude-ai-build-my-deriv-bots-here-s-why-ec05b6794f01"
+    },
+    {
+      "id": "E23",
+      "from": "sceptic",
+      "kind": "number",
+      "name": "UK retail CFD clients losing money",
+      "low": 71,
+      "high": 82,
+      "unit": "percent",
+      "confidence": "high",
+      "source_url": "https://www.theinvestorscentre.co.uk/trading/statistics/day-trading/"
+    },
+    {
+      "id": "E24",
+      "from": "sceptic",
+      "kind": "number",
+      "name": "Day traders profitable after costs long term",
+      "low": 1,
+      "high": 3,
+      "unit": "percent",
+      "confidence": "medium",
+      "source_url": "https://www.daytradingkills.com/day-trading-statistics"
+    },
+    {
+      "id": "E25",
+      "from": "sceptic",
+      "kind": "number",
+      "name": "Direct competing Claude trading kits seen",
+      "low": 5,
+      "high": 10,
+      "unit": "listings",
+      "confidence": "low",
+      "source_url": "https://thinktrade.gumroad.com/l/jevclaudestarter"
+    },
+    {
+      "id": "E26",
+      "from": "economist",
+      "claim": "A free pay-what-you-want Claude Code trading bot starter pack already exists on Gumroad, so a paid blueprint is undercut.",
+      "source_url": "https://thinktrade.gumroad.com/l/jevclaudestarter",
+      "strength": "strong"
+    },
+    {
+      "id": "E27",
+      "from": "economist",
+      "claim": "A paid beginner guide for a Claude Code trading bot (Topstep) offers a concrete 5 to 8 hour build, which is stronger than a description-only blueprint.",
+      "source_url": "https://lauriecell.gumroad.com/l/topstepbot",
+      "strength": "medium"
+    },
+    {
+      "id": "E28",
+      "from": "economist",
+      "claim": "Full free tutorials for building a Claude trading agent, with decision prompts and risk rules, are published openly.",
+      "source_url": "https://www.mindstudio.ai/blog/how-to-build-ai-trading-agent-claude-code-routines",
+      "strength": "strong"
+    },
+    {
+      "id": "E29",
+      "from": "economist",
+      "claim": "Free CLAUDE.md rules for honest backtests are on GitHub, which covers the one possible narrow angle.",
+      "source_url": "https://github.com/alex198514/claude-code-trading-rules",
+      "strength": "medium"
+    },
+    {
+      "id": "E30",
+      "from": "economist",
+      "claim": "Free Claude trading prompt templates for paper trading are published on a trading site.",
+      "source_url": "https://www.traderank.ai/blog/claude-trading-prompts",
+      "strength": "medium"
+    },
+    {
+      "id": "E31",
+      "from": "economist",
+      "claim": "The same hype funnel style (200+ prompt playbook via social posts) is in use, so the category is saturated.",
+      "source_url": "https://www.threads.com/@richluckyg_/post/DY9tSFaCiOp",
+      "strength": "medium"
+    },
+    {
+      "id": "E32",
+      "from": "economist",
+      "claim": "About 71 to 82% of UK retail CFD clients lose money, so selling beginners an unproven trading system carries ethical and regulatory risk.",
+      "source_url": "https://www.theinvestorscentre.co.uk/trading/statistics/day-trading/",
+      "strength": "strong"
+    },
+    {
+      "id": "E33",
+      "from": "economist",
+      "claim": "Only a small share of day traders are reliably profitable after costs, and a simulated-only system proves no edge.",
+      "source_url": "https://www.daytradingkills.com/day-trading-statistics",
+      "strength": "medium"
+    },
+    {
+      "id": "E34",
+      "from": "economist",
+      "kind": "number",
+      "name": "build_cost",
+      "low": 0,
+      "high": 30,
+      "unit": "GBP upfront",
+      "confidence": "medium",
+      "source_url": "https://thinktrade.gumroad.com/l/jevclaudestarter"
+    },
+    {
+      "id": "E35",
+      "from": "economist",
+      "kind": "number",
+      "name": "price",
+      "low": 0,
+      "high": 15,
+      "unit": "GBP one-off",
+      "confidence": "low",
+      "source_url": "https://preciousanusiem.medium.com/im-a-programmer-i-still-let-claude-ai-build-my-deriv-bots-here-s-why-ec05b6794f01"
+    },
+    {
+      "id": "E36",
+      "from": "economist",
+      "kind": "number",
+      "name": "unit_cost",
+      "low": 0.5,
+      "high": 2,
+      "unit": "GBP per sale (platform and card fees)",
+      "confidence": "low",
+      "source_url": "https://thinktrade.gumroad.com/l/jevclaudestarter"
+    },
+    {
+      "id": "E37",
+      "from": "economist",
+      "kind": "number",
+      "name": "margin_pct",
+      "low": 80,
+      "high": 90,
+      "unit": "percent",
+      "confidence": "low",
+      "source_url": "https://thinktrade.gumroad.com/l/jevclaudestarter"
+    },
+    {
+      "id": "E38",
+      "from": "economist",
+      "kind": "number",
+      "name": "weekly_hours",
+      "low": 3,
+      "high": 6,
+      "unit": "hours per week at 10 to 100 customers",
+      "confidence": "low",
+      "source_url": "https://www.threads.com/@richluckyg_/post/DY9tSFaCiOp"
+    },
+    {
+      "id": "E39",
+      "from": "economist",
+      "kind": "number",
+      "name": "monthly_revenue_at_realistic_volume",
+      "low": 0,
+      "high": 400,
+      "unit": "GBP per month",
+      "confidence": "low",
+      "source_url": "https://preciousanusiem.medium.com/im-a-programmer-i-still-let-claude-ai-build-my-deriv-bots-here-s-why-ec05b6794f01"
+    }
+  ],
+  "unsourced_dropped": 0
+}
