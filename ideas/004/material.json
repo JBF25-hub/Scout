@@ -1,0 +1,11 @@
+{
+ "your_note": "https://www.instagram.com/share/ELwBGnd7H",
+ "link": "https://www.instagram.com/share/ELwBGnd7H",
+ "caption": "I built an AI day trader with Claude Code. 📈\n\nNot just another trading bot.\n\nAn entire trading team powered by 8 specialized AI agents, each responsible for a different part of the process.\n\nHere’s the architecture:\n\n🔎 SCANNER — finds potential trading opportunities.\n📊 ANALYST — analyzes charts and technical indicators.\n📰 SENTIMENT — monitors news and market sentiment.\n🧠 STRATEGIST — evaluates trading setups.\n🛡️ RISK — controls position sizing and exposure.\n⚡ EXECUTOR — executes simulated trades that pass the rules.\n🧪 BACKTESTER — tests strategies against historical data.\n🔄 REVIEWER — analyzes performance and proposes improvements.\n\nIf a trade doesn’t pass the rules, it doesn’t get executed.\n\nScan → Analyze → Test → Trade → Review.\n\n8 AI agents. One complete trading system.\n\nI put the entire architecture, tools, risk management system and master Claude Code prompt into one beginner-friendly blueprint.\n\nComment “TRADER” and I’ll send you the full setup. 🔥\n\nFollow @seb.ai for more AI systems.\n\n#ai #claudecode #aitrading #daytrading #aiagents",
+ "creator": "sebastian | Ai & Income",
+ "views": null,
+ "likes": 1217,
+ "posted": "20261213",
+ "transcript": "",
+ "video_downloaded": false
+}

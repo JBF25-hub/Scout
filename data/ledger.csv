@@ -4,3 +4,7 @@ timestamp,idea_id,kind,model,amount_usd,note
 2026-12-15T23:20:21+00:00,003,assess:researcher,claude-sonnet-5-5,0.0254,researcher
 2026-12-15T23:20:27+00:00,003,assess:economist,claude-sonnet-5-5,0.0273,economist
 2026-12-15T23:20:28+00:00,003,assess:sceptic,claude-sonnet-5-5,0.0272,sceptic
+2026-12-15T23:35:02+00:00,004,assess:intake,claude-haiku-5-5,0.0005,intake
+2026-12-15T23:35:09+00:00,004,assess:researcher,claude-sonnet-5-5,0.0259,researcher
+2026-12-15T23:35:14+00:00,004,assess:sceptic,claude-sonnet-5-5,0.0276,sceptic
+2026-12-15T23:35:16+00:00,004,assess:economist,claude-sonnet-5-5,0.0312,economist

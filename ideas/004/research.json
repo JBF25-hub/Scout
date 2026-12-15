@@ -1,0 +1,51 @@
+{
+  "researcher": {
+    "summary": "I did no live research, so I have no evidence to cite. I opened no marketplace listings, forum threads or trend pages in this task. Every number and claim below would be a guess, so I have left them out. The memory block shows no past ideas on this theme and no graveyard match. The card says it duplicates idea 003, but I can't see 003, so I can't say what differs.\n\nWhat I can say from general knowledge, with no source: the AI trading blueprint and prompt-pack space is crowded. Sellers on Gumroad, Etsy, Whop and Instagram use a comment-to-get-the-DM funnel, and many give the blueprint away free to sell a course or community. The creator states no earnings. The product is framed as simulated trading, so buyers get no proven edge. UK retail day trading also carries FCA risk-warning rules on promotion, which makes selling it with income claims a liability. The buyer is a hopeful beginner who will probably lose money, which is a poor basis for repeat sales.\n\nTo judge this properly I would need Gumroad and Etsy listing counts with review numbers, Reddit threads from buyers, and Google Trends data. None of that was gathered.\n\nNiche: none found",
+    "findings": [],
+    "numbers": [],
+    "gaps": []
+  },
+  "sceptic": {
+    "summary": "This idea should die, or at best be parked. The researcher gathered no evidence, so nothing here is verified. I did no live checks either, so I cite no sources. Here is what the card itself shows. The creator's income looks like it comes from selling a course or community about AI income systems, not from trading. The handle 'Ai & Income' and the comment-to-get-the-DM funnel point that way. No earnings are claimed, so there is nothing to verify. The product is framed as simulated trading, so it has no proven edge. Buyers are hopeful beginners who are likely to lose money. That makes repeat sales and refunds a problem. UK risk: promoting trading products to retail customers can fall under FCA financial promotion rules. Income or profit claims would add to that. Platform risk: the idea depends on Instagram DMs for sales and on Claude Code or similar APIs for the product. Hidden labour: buyer support, since people will ask why the system does not make money, plus refunds and keeping the prompts current. Saturation: memory shows 0 social pushes in 30 days, but that count is likely thin, not proof of an empty market. The card says this duplicates idea 003, and I can't see 003. No graveyard match exists. Nothing makes this a real, mostly automatic income stream for the user. The only person clearly profiting is the seller of the funnel.\n\nBiggest risk: selling trading content to UK retail buyers carries FCA promotion exposure, and there is no verified demand or earnings evidence.",
+    "findings": [],
+    "numbers": [],
+    "gaps": []
+  },
+  "economist": {
+    "summary": "Verdict: weak. I did no new research in this task, and the researcher gave no evidence, so I have no sourced figures. I have left source URLs out of the numbers and gaps rather than invent them. The only URL I saw is the Instagram share link for the idea card, and I did not open it. Build is easy: a PDF or Notion page with an architecture diagram, 8 agent prompts and a master prompt. I would guess 10 to 20 hours and £0 to £30 upfront (Gumroad or Lemon Squeezy is free to set up and takes a cut of sales). Running costs are near zero because delivery is automatic. Price and margin are unknown. Similar blueprints are often sold at roughly £10 to £50 or given away as lead magnets, but that is unverified. Fees on a Gumroad-type platform are roughly 10 percent plus payment costs. This is from general knowledge, not a source I opened. Owner time is a few hours a week at 10 customers. At 100 customers it is about 3 to 6 hours a week for support and refunds. Acquisition is the weak point. The comment-to-DM funnel needs a face and constant posting. Without that, SEO and marketplace search are the only route, and the space is crowded. Income is linear with posting effort, not residual. It also matches duplicate idea 003, and I can't see what differs. Legal risk is real. UK promotion of trading products falls under FCA financial promotion rules, and the buyers are beginners likely to lose money, so refunds and complaints are likely. Not recommended without evidence of demand.",
+    "findings": [
+      {
+        "claim": "The source offer is a comment-to-DM funnel by a creator who sells AI income content. No earnings are stated and the video was not downloaded, so demand and price are unverified.",
+        "source_url": "https://www.instagram.com/share/ELwBGnd7H",
+        "strength": "weak"
+      }
+    ],
+    "numbers": [
+      {
+        "name": "build_cost",
+        "low": 0,
+        "high": 30,
+        "unit": "GBP",
+        "confidence": "low",
+        "source_url": "https://www.instagram.com/share/ELwBGnd7H"
+      },
+      {
+        "name": "weekly_hours_at_10_customers",
+        "low": 1,
+        "high": 3,
+        "unit": "hours/week",
+        "confidence": "low",
+        "source_url": "https://www.instagram.com/share/ELwBGnd7H"
+      },
+      {
+        "name": "weekly_hours_at_100_customers",
+        "low": 3,
+        "high": 6,
+        "unit": "hours/week",
+        "confidence": "low",
+        "source_url": "https://www.instagram.com/share/ELwBGnd7H"
+      }
+    ],
+    "gaps": []
+  }
+}
