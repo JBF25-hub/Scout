@@ -9,10 +9,13 @@
   },
   {
     "id": "002",
-    "status": "failed",
-    "received": "2026-12-15T23:08:09+00:00",
+    "status": "needs_input",
+    "received": "2026-12-15T23:13:04+00:00",
     "source": "telegram",
     "reply_to": 8,
-    "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\""
+    "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
+    "title": "Unidentified AI tools prompt guide offer",
+    "type": "digital-product",
+    "theme": "ai prompt guide lead magnet"
   }
 ]
