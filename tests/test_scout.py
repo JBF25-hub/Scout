@@ -207,4 +207,4 @@ def test_commands(scout, monkeypatch):
     scout["main"].command({"text": "/list"})
     assert "#007" in sent[-1]
     scout["main"].command({"text": "/budget"})
-    assert "$0.00 of $40" in sent[-1]
+    assert "$0.00 of $14" in sent[-1]

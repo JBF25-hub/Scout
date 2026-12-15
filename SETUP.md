@@ -8,7 +8,7 @@ Steps only you can do. Tell me when each is done and I'll do the rest.
 
 ## 2. Anthropic API key (3 min)
 1. At console.anthropic.com create an API key for Scout.
-2. Under Limits, set a **$40 monthly spend limit**. This is a second safety net on top of Scout's own cap.
+2. Under Limits, set a monthly spend limit (currently **$15** for testing). This is a second safety net on top of Scout's own cap.
 
 ## 3. GitHub repo (5 min)
 1. Create a **private** repo called `scout` and tell me your username. I'll push the code.
@@ -27,7 +27,7 @@ Steps only you can do. Tell me when each is done and I'll do the rest.
 4. Message your bot anything. It replies with your chat id. Add it as `TELEGRAM_CHAT_ID` in GitHub and I'll lock the bot to it.
 
 ## Costs
-- Claude API: about $1 to $2 per idea, hard capped at $40 a month in `config/settings.yaml`.
+- Claude API: about $1 to $2 per idea, hard capped at $14 a month in `config/settings.yaml`.
 - GitHub Actions, Cloudflare Worker, Telegram: free at this volume.
 
 ## Using it

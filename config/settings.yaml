@@ -2,7 +2,7 @@
 enabled: true
 
 budget:
-  monthly_cap_usd: 40       # hard stop on all API spend per calendar month
+  monthly_cap_usd: 14       # hard stop per calendar month; kept just under the $15 console limit
   per_idea_cap_usd: 2.50    # hard stop per idea (assessment only)
   warn_at: 0.8              # Telegram warning at 80% of the monthly cap
   demo_estimate_usd: 1.50   # booked against the cap before each demo build
