@@ -29,11 +29,13 @@ class AgentError(Exception):
 
 
 def web_tools(searches: int, fetches: int) -> list[dict]:
+    # Basic versions on purpose: the newer ones filter results inside a code sandbox, so the
+    # URLs never come back as result blocks and the source check would see nothing.
     tools = []
     if searches:
-        tools.append({"type": "web_search_20260318", "name": "web_search", "max_uses": searches})
+        tools.append({"type": "web_search_20250305", "name": "web_search", "max_uses": searches})
     if fetches:
-        tools.append({"type": "web_fetch_20260318", "name": "web_fetch", "max_uses": fetches})
+        tools.append({"type": "web_fetch_20250910", "name": "web_fetch", "max_uses": fetches})
     return tools
 
 
@@ -119,6 +121,8 @@ def run(
             raise AgentError(f"{role} declined (category {cat})")
         if resp.stop_reason == "max_tokens":
             raise AgentError(f"{role} ran out of output tokens")
-        log(f"{role}: ${total:.3f}, {len(seen)} sources seen")
+        stu = getattr(resp.usage, "server_tool_use", None)
+        log(f"{role}: ${total:.3f}, {len(seen)} sources seen, "
+            f"{getattr(stu, 'web_search_requests', 0) or 0} searches")
         return _final_json(resp.content), seen
     raise AgentError(f"{role} still paused after 5 resumes")

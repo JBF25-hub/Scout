@@ -20,7 +20,7 @@ RANGE = {"type": "object", "additionalProperties": False, "required": ["low", "h
 def _schema(rubric: dict, kill_ids: list[str]) -> dict:
     crit = {"type": "object", "additionalProperties": False,
             "required": ["score", "why", "evidence_ids"],
-            "properties": {"score": {"type": "integer", "minimum": 0, "maximum": 10},
+            "properties": {"score": {"type": "integer", "description": "0 to 10"},
                            "why": {"type": "string"},
                            "evidence_ids": {"type": "array", "items": {"type": "string"}}}}
     return {
@@ -98,6 +98,7 @@ def apply_rules(raw: dict, evidence: list[dict], card: dict) -> dict:
     scores = {}
     for k in rubric:
         s = dict(raw["scores"][k])
+        s["score"] = max(0, min(10, int(s["score"])))  # the API cannot enforce 0-10, so code does
         cited = [e for e in s["evidence_ids"] if e in valid]
         s["evidence_ids"] = cited
         if not cited and s["score"] > UNSOURCED_CAP:
