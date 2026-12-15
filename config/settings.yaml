@@ -1,0 +1,84 @@
+# Master switches. No agent may edit this file (the learner is told so, and the workflow checks it).
+enabled: true
+
+budget:
+  monthly_cap_usd: 40       # hard stop on all API spend per calendar month
+  per_idea_cap_usd: 2.50    # hard stop per idea (assessment only)
+  warn_at: 0.8              # Telegram warning at 80% of the monthly cap
+  demo_estimate_usd: 1.50   # booked against the cap before each demo build
+  call_reserve_usd: 0.30    # headroom checked before each call
+
+models:
+  intake: claude-haiku-5-5
+  theme: claude-haiku-5-5
+  researcher: claude-sonnet-5-5
+  sceptic: claude-sonnet-5-5
+  economist: claude-sonnet-5-5
+  scan: claude-sonnet-5-5
+  judge: claude-opus-5-5
+  phase2: claude-sonnet-5-5
+
+effort:
+  intake: low
+  theme: low
+  researcher: medium
+  sceptic: medium
+  economist: medium
+  scan: medium
+  judge: high
+  phase2: medium
+
+web:
+  researcher_searches: 12
+  researcher_fetches: 8
+  sceptic_searches: 6
+  sceptic_fetches: 4
+  economist_searches: 6
+  economist_fetches: 4
+  scan_searches: 15
+  scan_fetches: 6
+
+# USD per million tokens, and per web search
+prices:
+  claude-opus-5-5: {input: 4.00, output: 20.00}
+  claude-sonnet-5-5: {input: 2.00, output: 10.00}
+  claude-haiku-5-5: {input: 0.10, output: 0.50}
+  web_search_per_call: 0.01
+
+# Weighted rubric, 0 to 100 in total. Each criterion is scored 0 to 10 by the judge.
+rubric:
+  demand_evidence: 25
+  competition_gap: 15
+  claude_advantage: 15
+  unit_economics: 15
+  residual_scalability: 10
+  build_cost_time: 10
+  risk_platform: 10
+
+verdict:
+  prototype_min_score: 70
+  prototype_min_demand: 6   # demand_evidence must be at least this for Prototype
+  watch_min_score: 50
+  max_weekly_hours: 5
+
+# Applied before scoring. Any hit = Kill.
+kill_rules:
+  - id: course_seller
+    text: The income mainly comes from selling a course, template pack or coaching about the idea, not from the idea itself.
+  - id: deceptive
+    text: Needs spam, fake reviews, fake engagement, impersonation, or scraping against a site's terms.
+  - id: your_time
+    text: Needs your face on camera or more than 5 hours a week of your own ongoing time.
+  - id: no_buyers
+    text: No evidence that anyone pays for this, or something very close, today.
+  - id: illegal
+    text: Needs anything illegal or a licence you do not hold (medical, financial, legal advice, regulated goods).
+
+types:
+  ai-digital: {enabled: true}
+  digital-product: {enabled: true}
+  service: {enabled: true}
+  physical-product: {enabled: false, shadow_target: 10}   # Phase 2 shadow mode until you approve
+
+dedupe_days: 30            # a repeat within this window reuses the old verdict
+transcribe_model: base     # faster-whisper size

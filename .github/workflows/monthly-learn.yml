@@ -1,0 +1,51 @@
+name: monthly-learn
+
+on:
+  schedule:
+    - cron: "0 6 1 * *"   # 1st of the month, 06:00 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  learn:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pyyaml requests anthropic
+      - name: Budget check
+        run: python -c "from scout import ledger; ledger.check(None, estimate=1.0, per_idea=False); ledger.record('learn','learn','claude-code-action',1.0,'estimate')"
+      - name: Learner
+        uses: anthropics/claude-code-action@v1
+        with:
+          anthropic_api_key: ${{ secrets.ANTHROPIC_API_KEY }}
+          github_token: ${{ github.token }}
+          prompt: Read agents/learner.md and follow it exactly.
+          claude_args: >-
+            --model claude-opus-5-5
+            --max-turns 40
+            --allowedTools "Read,Write,Edit,Glob,Grep"
+      - name: Guard settings
+        run: git checkout -- config/ .github/ scout/ scripts/ worker/ 2>/dev/null || true
+      - name: Open a pull request for your review
+        run: |
+          branch="learn/$(date -u +%Y-%m)"
+          git config user.name "scout-bot"
+          git config user.email "scout-bot@users.noreply.github.com"
+          git checkout -b "$branch"
+          git add agents knowledge data
+          if git diff --cached --quiet; then echo "no changes"; exit 0; fi
+          git commit -q -m "monthly learning $(date -u +%Y-%m)"
+          git push -q origin "$branch"
+          url=$(gh pr create --title "Monthly learning $(date -u +%B)" --body-file knowledge/learner-notes.md --base main --head "$branch")
+          python -c "from scout.notify import send; send('🧠 Monthly learning ready for your review: $url')"

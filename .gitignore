@@ -1,0 +1,9 @@
+.venv/
+work/
+__pycache__/
+*.pyc
+.secrets/
+cookies*.txt
+.DS_Store
+worker/node_modules/
+worker/.wrangler/

@@ -1,0 +1,52 @@
+name: assess
+
+on:
+  repository_dispatch:
+    types: [assess]
+  workflow_dispatch:
+    inputs:
+      text:
+        description: Reel link or idea note
+        required: true
+
+permissions:
+  contents: write
+
+jobs:
+  assess:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+      SCOUT_RUN_NUMBER: ${{ github.run_number }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: pip install -r requirements.txt
+      - name: Instagram cookies (optional)
+        env:
+          COOKIES: ${{ secrets.YTDLP_COOKIES }}
+        run: |
+          if [ -n "$COOKIES" ]; then printf '%s' "$COOKIES" > "$RUNNER_TEMP/cookies.txt"; echo "YTDLP_COOKIES_FILE=$RUNNER_TEMP/cookies.txt" >> "$GITHUB_ENV"; fi
+      - name: Assess
+        env:
+          MANUAL_TEXT: ${{ inputs.text }}
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            python -m scout.main assess --text "$MANUAL_TEXT"
+          else
+            python -m scout.main assess --payload "$GITHUB_EVENT_PATH"
+          fi
+      - name: Save results
+        if: always()
+        run: scripts/commit.sh "assess run ${{ github.run_number }}"
+      - name: Trigger demo or Phase 2
+        if: success()
+        run: scripts/followups.sh

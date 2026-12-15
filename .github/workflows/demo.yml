@@ -1,0 +1,55 @@
+name: demo
+
+on:
+  repository_dispatch:
+    types: [demo]
+  workflow_dispatch:
+    inputs:
+      id:
+        description: Idea id, e.g. 014
+        required: true
+
+permissions:
+  contents: write
+
+jobs:
+  demo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    env:
+      IDEA_ID: ${{ github.event.client_payload.id || inputs.id }}
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install pyyaml requests anthropic
+      - name: Budget check
+        run: python -m scout.main demo-start "$IDEA_ID"
+      - name: Build the demo
+        uses: anthropics/claude-code-action@v1
+        timeout-minutes: 30
+        with:
+          anthropic_api_key: ${{ secrets.ANTHROPIC_API_KEY }}
+          github_token: ${{ github.token }}
+          prompt: |
+            Read agents/builder.md and follow it exactly.
+            The idea id is ${{ env.IDEA_ID }}. Its files are in ideas/${{ env.IDEA_ID }}/.
+            Write only inside ideas/${{ env.IDEA_ID }}/demo/.
+          claude_args: >-
+            --model claude-opus-5-5
+            --max-turns 60
+            --allowedTools "Read,Write,Edit,Glob,Grep,WebSearch,WebFetch,Bash(python:*),Bash(python3:*),Bash(pip install:*),Bash(node:*),Bash(npm:*),Bash(ls:*),Bash(mkdir:*)"
+      - name: Keep the demo inside its folder
+        run: |
+          changed=$(git status --porcelain | awk '{print $2}' | grep -v "^ideas/$IDEA_ID/demo/" | grep -v "^data/" | grep -v "^ideas/index.json" || true)
+          if [ -n "$changed" ]; then echo "Reverting files outside the demo folder:"; echo "$changed"; git checkout -- $changed 2>/dev/null || true; git clean -fd -- $changed 2>/dev/null || true; fi
+      - name: Report
+        if: always()
+        run: python -m scout.main demo-done "$IDEA_ID"
+      - name: Save results
+        if: always()
+        run: scripts/commit.sh "demo $IDEA_ID"

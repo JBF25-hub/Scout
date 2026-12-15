@@ -1,0 +1,7 @@
+anthropic>=1.1
+pyyaml
+requests
+yt-dlp
+faster-whisper
+static-ffmpeg
+pytest
