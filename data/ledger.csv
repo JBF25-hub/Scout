@@ -1,2 +1,6 @@
 timestamp,idea_id,kind,model,amount_usd,note
 2026-12-15T23:13:09+00:00,002,assess:intake,claude-haiku-5-5,0.0003,intake
+2026-12-15T23:20:15+00:00,003,assess:intake,claude-haiku-5-5,0.0008,intake
+2026-12-15T23:20:21+00:00,003,assess:researcher,claude-sonnet-5-5,0.0254,researcher
+2026-12-15T23:20:27+00:00,003,assess:economist,claude-sonnet-5-5,0.0273,economist
+2026-12-15T23:20:28+00:00,003,assess:sceptic,claude-sonnet-5-5,0.0272,sceptic

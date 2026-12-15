@@ -17,5 +17,16 @@
     "title": "Unidentified AI tools prompt guide offer",
     "type": "digital-product",
     "theme": "ai prompt guide lead magnet"
+  },
+  {
+    "id": "003",
+    "status": "failed",
+    "received": "2026-12-15T23:19:58+00:00",
+    "source": "telegram",
+    "reply_to": 13,
+    "title": "VWAP and EMA9 options day trading community",
+    "type": "service",
+    "theme": "day trading signals community",
+    "error": "400 output_config.format.schema: For 'integer' type, properties maximum, minimum are not supported (request_id: req_011Ci4NLtdouwcEVhCeeGvdo, path: /v1/messages, type: invalid_request_error)"
   }
 ]
