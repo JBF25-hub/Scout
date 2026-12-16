@@ -1,0 +1,29 @@
+{
+  "title": "AI self-correcting trading bot blueprint",
+  "type": "ai-digital",
+  "summary": "The creator sells a free-with-comment DM package of agent prompts and kill switch code for an AI trading bot built with Claude Code. The system uses four research agents to pitch trade ideas, a breaker agent to attack them, and a critic that rewrites failed rules, with a hard-coded kill switch for trading limits. The offer is a lead magnet for an audience interested in AI trading automation.",
+  "claimed_model": "Free prompts and code delivered via DM after comment; implied audience growth and possible funnel to paid offers, none stated explicitly",
+  "claimed_earnings": "none stated",
+  "what_ai_does": "Generates trade ideas via research agents, attacks them with a breaker agent, rewrites failed rules with a critic agent, and logs dead ideas in a ledger; the kill switch is hard-coded, not AI.",
+  "who_pays": "Not stated; the apparent audience is retail traders or builders interested in AI trading, and the creator's revenue is unclear.",
+  "selling_a_course": true,
+  "keywords": [
+    "AI trading bot",
+    "Claude Code",
+    "agent prompts",
+    "kill switch trading",
+    "autonomous trading agents",
+    "paper trading",
+    "algorithmic trading blueprint",
+    "AI trading lead magnet"
+  ],
+  "theme": "ai day trading blueprints",
+  "duplicate_of": "004",
+  "usable": true,
+  "id": "008",
+  "source": "telegram",
+  "link": "https://www.instagram.com/share/NE-WlSUfs",
+  "creator": "Simplifying AI",
+  "views": null,
+  "video_downloaded": false
+}

@@ -87,5 +87,21 @@
     "cost_usd": 0.107,
     "one_liner": "Do not build this: it repeats killed idea 004 and is a course funnel with no evidence of buyers, no shown results, and real FCA risk.",
     "shadow": false
+  },
+  {
+    "id": "008",
+    "status": "assessed",
+    "received": "2026-12-16T08:16:14+00:00",
+    "source": "telegram",
+    "reply_to": 28,
+    "title": "AI self-correcting trading bot blueprint",
+    "type": "ai-digital",
+    "theme": "ai day trading blueprints",
+    "assessed": "2026-12-16T08:16:46+00:00",
+    "verdict": "Kill",
+    "score": 12,
+    "cost_usd": 0.112,
+    "one_liner": "Do not build this: it is a free trading-bot lead magnet with no paying buyers, an easily copied design and real FCA risk, and it repeats ideas 004 and 007 that were already killed.",
+    "shadow": false
   }
 ]

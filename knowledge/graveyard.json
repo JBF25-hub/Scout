@@ -39,5 +39,23 @@
       }
     ],
     "killed": "2026-12-16T08:01:18+00:00"
+  },
+  {
+    "id": "008",
+    "title": "AI self-correcting trading bot blueprint",
+    "theme": "ai day trading blueprints",
+    "type": "ai-digital",
+    "reason": "Do not build this: it is a free trading-bot lead magnet with no paying buyers, an easily copied design and real FCA risk, and it repeats ideas 004 and 007 that were already killed.",
+    "rules": [
+      {
+        "rule_id": "course_seller",
+        "reason": "The card marks this as a course-style offer, and the only visible revenue route is a free blueprint funnelling an audience towards paid offers, not income from the trading system itself."
+      },
+      {
+        "rule_id": "no_buyers",
+        "reason": "The evidence list is empty and the card states no price, no earnings and no buyer, so nobody is shown paying for this or anything close."
+      }
+    ],
+    "killed": "2026-12-16T08:16:46+00:00"
   }
 ]

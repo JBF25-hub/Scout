@@ -1,0 +1,101 @@
+{
+  "kill_checks": [
+    {
+      "rule_id": "course_seller",
+      "hit": true,
+      "reason": "The card marks this as a course-style offer, and the only visible revenue route is a free blueprint funnelling an audience towards paid offers, not income from the trading system itself."
+    },
+    {
+      "rule_id": "deceptive",
+      "hit": false,
+      "reason": "Nothing on the card requires spam, fake reviews, impersonation or scraping, though comment-to-DM bait sits close to engagement farming."
+    },
+    {
+      "rule_id": "your_time",
+      "hit": false,
+      "reason": "The card does not clearly require the owner's face or over 5 hours a week, although any audience-funnel version would likely need steady posting."
+    },
+    {
+      "rule_id": "no_buyers",
+      "hit": true,
+      "reason": "The evidence list is empty and the card states no price, no earnings and no buyer, so nobody is shown paying for this or anything close."
+    },
+    {
+      "rule_id": "illegal",
+      "hit": false,
+      "reason": "Nothing clearly illegal is required, but marketing trading systems or simulated results to UK retail beginners carries FCA financial promotion risk that the owner is not licensed to manage."
+    }
+  ],
+  "scores": {
+    "demand_evidence": {
+      "score": 0,
+      "why": "No evidence items survived checking; the card is a free lead magnet with no price, sales or buyer named.",
+      "evidence_ids": []
+    },
+    "competition_gap": {
+      "score": 1,
+      "why": "Research notes say free Claude Code trading kits and GitHub rule sets already cover this, so a paid version has no gap, but nothing was cited.",
+      "evidence_ids": []
+    },
+    "claude_advantage": {
+      "score": 3,
+      "why": "Claude can write the agent prompts and kill switch code easily, but that same ease means anyone can copy it and AI does not make the trading itself profitable.",
+      "evidence_ids": []
+    },
+    "unit_economics": {
+      "score": 1,
+      "why": "The offer is free; no price point or competitor pricing exists to build margins on, and refund or loss complaints would eat any sales.",
+      "evidence_ids": []
+    },
+    "residual_scalability": {
+      "score": 1,
+      "why": "The only revenue path is audience growth into coaching, which is linear effort, not residual income.",
+      "evidence_ids": []
+    },
+    "build_cost_time": {
+      "score": 3,
+      "why": "Roughly 10 to 20 hours of prompt and Python work with near-zero cash cost, but capped at 3 with no cited evidence.",
+      "evidence_ids": []
+    },
+    "risk_platform": {
+      "score": 1,
+      "why": "Depends on Instagram reach and Claude Code, carries FCA financial promotion exposure in the UK, and reputational risk if users lose money.",
+      "evidence_ids": []
+    }
+  },
+  "one_liner": "Do not build this: it is a free trading-bot lead magnet with no paying buyers, an easily copied design and real FCA risk, and it repeats ideas 004 and 007 that were already killed.",
+  "best_angle": "none",
+  "build_cost_gbp": {
+    "low": 0,
+    "high": 100
+  },
+  "monthly_upside_gbp": {
+    "low": 0,
+    "high": 50
+  },
+  "weekly_hours": {
+    "low": 3,
+    "high": 10
+  },
+  "months_to_first_sale": {
+    "low": 3,
+    "high": 12
+  },
+  "confidence": "high",
+  "what_would_change_my_mind": "Verified sales figures showing a paid Claude Code trading agent kit selling steadily to non-beginner traders at £50 or more without a coaching upsell or performance claims.",
+  "next_step": "Spend 30 minutes searching Gumroad, Whop and Etsy for paid AI trading agent prompt kits with visible sales counts; if none show real volume, close this theme and stop reviewing duplicates of it.",
+  "kill_hits": [
+    {
+      "rule_id": "course_seller",
+      "reason": "The card marks this as a course-style offer, and the only visible revenue route is a free blueprint funnelling an audience towards paid offers, not income from the trading system itself."
+    },
+    {
+      "rule_id": "no_buyers",
+      "reason": "The evidence list is empty and the card states no price, no earnings and no buyer, so nobody is shown paying for this or anything close."
+    }
+  ],
+  "score": 12,
+  "verdict": "Kill",
+  "evidence": [],
+  "unsourced_dropped": 0
+}
