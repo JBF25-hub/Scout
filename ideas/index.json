@@ -55,5 +55,21 @@
     "cost_usd": 0.24,
     "one_liner": "Skip it: this is a course-seller play in a flooded, near-free market with no proven edge and real FCA and reputation risk.",
     "shadow": false
+  },
+  {
+    "id": "006",
+    "status": "assessed",
+    "received": "2026-12-16T00:51:41+00:00",
+    "source": "telegram",
+    "reply_to": 22,
+    "title": "SoulStack vibe coded app series",
+    "type": "ai-digital",
+    "theme": "vibe coded micro saas series",
+    "assessed": "2026-12-16T00:52:47+00:00",
+    "verdict": "Kill",
+    "score": 40,
+    "cost_usd": 0.249,
+    "one_liner": "Skip it: this is a build-in-public content series with no product, no buyer and $0 revenue, and the cloning method runs into a base rate where over 90% of small SaaS earn under $1,000 a month.",
+    "shadow": false
   }
 ]

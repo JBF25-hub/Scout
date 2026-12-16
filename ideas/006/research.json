@@ -1,0 +1,251 @@
+{
+  "researcher": {
+    "summary": "The idea is a build-in-public method, not a product. The product, customer and niche of SoulStack are not stated, so I can't test demand for it. I can only judge the method: clone small proven apps found on TrustMRR, build them fast with AI, then launch.\n\nThe data on that method is not encouraging. A TrustMRR dataset snapshot shows 90.5% of listed startups under $1,000 verified MRR, and only 9.5% above it. The modal band is under $1,000. TrustMRR's directory also shows many tiny listings with $0 to a few hundred pounds a month. Many of those are likely other people's vibe coded clones. Supply is crowded and the cost of building has collapsed, so the copying edge is thin.\n\nThe winners are mostly the platforms around the trend (TrustMRR itself, vibe coding tools). Claims of easy $10k MRR from vibe coders draw open scepticism from developers. Reaching $10k a month across several small apps would need roughly 10 to 30 times the typical listing's revenue. I found no evidence that cloning without a distribution edge reaches that.\n\nThis is a new theme with no graveyard match. The pattern is similar to earlier weak ideas: a creator selling an audience story with no proof. Nothing here is automatic income. It needs marketing time.\n\nNiche: none found",
+    "findings": [
+      {
+        "claim": "90.5% of 12,948 TrustMRR-listed startups report under $1,000 verified MRR; only 9.5% exceed $1,000. This is the realistic base rate for small SaaS.",
+        "source_url": "https://crawlora.net/datasets/trustmrr",
+        "strength": "medium"
+      },
+      {
+        "claim": "TrustMRR is a verified revenue database and marketplace built by Marc Lou, with payment-provider-verified numbers, so cloneable ideas are visible to every other cloner too.",
+        "source_url": "https://exitbid.io/blog/trustmrr-review-2026",
+        "strength": "strong"
+      },
+      {
+        "claim": "TrustMRR itself earns about $37k in a recent month and has had 150+ acquisitions. The money is in the platform selling to builders.",
+        "source_url": "https://startupspotting.com/trustmrr-turned-verified-startup-revenue-into-a-growing-business",
+        "strength": "medium"
+      },
+      {
+        "claim": "Directory pages show many tiny listings: lots at $0 to a few hundred in 30-day revenue and small MRR, which fits a crowded long tail.",
+        "source_url": "https://trustmrr.com/startups/page/46",
+        "strength": "medium"
+      },
+      {
+        "claim": "Developers openly doubt claims of vibe coded apps making 10k MRR, calling many fragile toy apps and claims exaggerated.",
+        "source_url": "https://addyo.substack.com/p/vibe-coding-is-not-the-same-as-ai/comments",
+        "strength": "weak"
+      },
+      {
+        "claim": "Success stories of vibe coded SaaS revenue are self-reported by influencers and newsletters, so they are weak evidence for others.",
+        "source_url": "https://iamjohnellison.substack.com/p/the-vibe-coding-wave-is-here-5-builders",
+        "strength": "weak"
+      },
+      {
+        "claim": "Last-10% problems (rate limits, token expiry, breakage) mean a vibe coded clone needs ongoing maintenance, which cuts against hands-off income.",
+        "source_url": "https://elfingrowth.substack.com/p/vibe-coding-wont-kill-saas",
+        "strength": "weak"
+      },
+      {
+        "claim": "Vibe coding platforms themselves make large revenue (Lovable $100M ARR), which shows money flows to tool sellers more than app builders.",
+        "source_url": "https://techcrunch.com/2025/09/29/vibe-coding-startup-anything-nabs-a-100m-valuation-after-hitting-2m-arr-in-its-first-two-weeks",
+        "strength": "medium"
+      }
+    ],
+    "numbers": [
+      {
+        "name": "Share of TrustMRR startups above $1,000 verified MRR",
+        "low": 9.5,
+        "high": 9.5,
+        "unit": "percent",
+        "confidence": "medium",
+        "source_url": "https://crawlora.net/datasets/trustmrr"
+      },
+      {
+        "name": "Public startups listed on TrustMRR with verified revenue",
+        "low": 11560,
+        "high": 12948,
+        "unit": "startups",
+        "confidence": "high",
+        "source_url": "https://crawlora.net/datasets/trustmrr"
+      },
+      {
+        "name": "TrustMRR own monthly revenue 2026 (Stripe read)",
+        "low": 26751,
+        "high": 42373,
+        "unit": "USD per month",
+        "confidence": "medium",
+        "source_url": "https://www.launchvault.ca/blog/trustmrr/"
+      },
+      {
+        "name": "Typical small listing 30-day revenue seen in directory",
+        "low": 0,
+        "high": 3400,
+        "unit": "USD per 30 days",
+        "confidence": "low",
+        "source_url": "https://trustmrr.com/startups/page/46"
+      },
+      {
+        "name": "Build time claimed for first version",
+        "low": 3,
+        "high": 3,
+        "unit": "hours",
+        "confidence": "low",
+        "source_url": "https://www.instagram.com/share/GFjDyvUY-"
+      }
+    ],
+    "gaps": []
+  },
+  "sceptic": {
+    "summary": "This idea should be killed as an income stream. It is a build-in-public series, not a product. The material doesn't say what SoulStack is, who pays for it, or what niche it serves. The creator reports $0 MRR, so there is no earnings claim to verify. His likely money is audience growth, with Instagram and Twitter followers and the 'Future Proofing' brand. I did not check his profile or link-in-bio for a course or community, so I can't rule one out. The researcher's base rate is the main evidence. About 90.5% of TrustMRR-listed startups verify under $1,000 MRR, and that comes from a third-party dataset snapshot. Cloning proven niche apps found on a public leaderboard has no edge, because every other cloner sees the same list and AI has made building cheap. Social push count is 0 in memory, but that reflects the memory block, not the real market. Vibe coding clones are common. The researcher did not check platform and rules risk, and I haven't either. The likely issues are Stripe terms, copying a competitor's branding or code, UK GDPR for user data, and dependence on the Claude and Grok APIs. Hidden labour is large: marketing, support, refunds, bug fixes and API breakage. That is not automatic income. No graveyard match, and the nearest bad pattern is a creator selling an audience story without proof. Nothing here beats the base rate for a person with little spare time.\n\nBiggest risk: no stated product or buyer, so the only evidence is a 90.5% under-$1,000 MRR base rate and a $10k/month goal needing 10 to 30 times the typical listing.",
+    "findings": [
+      {
+        "claim": "90.5% of 12,948 TrustMRR-listed startups report under $1,000 verified MRR. This is the realistic base rate for small SaaS, but it is a third-party dataset snapshot.",
+        "source_url": "https://crawlora.net/datasets/trustmrr",
+        "strength": "medium"
+      },
+      {
+        "claim": "TrustMRR is a public verified-revenue database, so cloneable ideas are visible to every other cloner. A clone has no information edge.",
+        "source_url": "https://exitbid.io/blog/trustmrr-review-2026",
+        "strength": "strong"
+      },
+      {
+        "claim": "TrustMRR's directory shows a long tail of listings with $0 to a few hundred dollars of revenue, which fits a crowded niche.",
+        "source_url": "https://trustmrr.com/startups/page/46",
+        "strength": "medium"
+      },
+      {
+        "claim": "The platform makes money from builders, with TrustMRR earning about $37k in a recent month. Money flows to the trend's tool and platform sellers.",
+        "source_url": "https://startupspotting.com/trustmrr-turned-verified-startup-revenue-into-a-growing-business",
+        "strength": "medium"
+      },
+      {
+        "claim": "Developers openly doubt vibe coded 10k MRR claims and call many of the apps fragile.",
+        "source_url": "https://addyo.substack.com/p/vibe-coding-is-not-the-same-as-ai/comments",
+        "strength": "weak"
+      },
+      {
+        "claim": "Vibe coded apps have last-10% problems such as rate limits and token expiry, so they need ongoing maintenance. This is hidden labour.",
+        "source_url": "https://elfingrowth.substack.com/p/vibe-coding-wont-kill-saas",
+        "strength": "weak"
+      },
+      {
+        "claim": "The creator's own post claims a 3 hour first build and $0 MRR on day 1. This is self-reported and gives no product or customer detail.",
+        "source_url": "https://www.instagram.com/share/GFjDyvUY-",
+        "strength": "weak"
+      }
+    ],
+    "numbers": [
+      {
+        "name": "Share of TrustMRR startups above $1,000 verified MRR",
+        "low": 9.5,
+        "high": 9.5,
+        "unit": "percent",
+        "confidence": "medium",
+        "source_url": "https://crawlora.net/datasets/trustmrr"
+      },
+      {
+        "name": "Multiple of typical listing revenue needed to reach $10k/month (researcher's estimate)",
+        "low": 10,
+        "high": 30,
+        "unit": "times",
+        "confidence": "low",
+        "source_url": "https://crawlora.net/datasets/trustmrr"
+      },
+      {
+        "name": "Typical small listing 30-day revenue in directory",
+        "low": 0,
+        "high": 3400,
+        "unit": "USD per 30 days",
+        "confidence": "low",
+        "source_url": "https://trustmrr.com/startups/page/46"
+      }
+    ],
+    "gaps": []
+  },
+  "economist": {
+    "summary": "This is a method, not a product, so I can only cost the generic version: a small AI-built subscription app. I could not open any new sources, so the figures below rest on the researcher's findings, general knowledge and my own estimates. Where a number is my estimate, the confidence is low.\n\nBuild: a first version in about 3 hours is plausible with Claude Code. Allow 20 to 40 hours to make it usable, with auth, billing and basic tests. Upfront cost is roughly 20 to 100 GBP for a domain, an AI subscription and a hosting free tier. Stripe takes about 1.5% plus 20p on UK cards, or around 3% plus 20p for non-UK cards. Hosting is typically 0 to 20 GBP a month. API cost per customer depends on the app and is unknown, because SoulStack is not described.\n\nAutomation: billing is automatic. Support, bug fixes, API changes and marketing are not. I estimate 3 to 6 owner hours a week at 10 customers and 8 to 20 at 100. Most of that time is marketing and fixes.\n\nAcquisition: with no ads and no face, the options are SEO pages, directories and Reddit answers. All are slow. Ads would likely cost 20 to 80 GBP per paying customer, which is a guess.\n\nScale: the evidence is poor. Only 9.5% of TrustMRR listings exceed $1,000 MRR. A realistic outcome for one clone is 0 to 300 GBP a month, and reaching 10k a month across several apps is very unlikely. Income is linear with effort and needs maintenance, so it is not residual. Verdict: weak.",
+    "findings": [
+      {
+        "claim": "90.5% of 12,948 TrustMRR-listed startups have under $1,000 verified MRR. This is the base rate for small SaaS.",
+        "source_url": "https://crawlora.net/datasets/trustmrr",
+        "strength": "medium"
+      },
+      {
+        "claim": "TrustMRR cloning ideas are visible to every other cloner, so the copying edge is thin.",
+        "source_url": "https://exitbid.io/blog/trustmrr-review-2026",
+        "strength": "strong"
+      },
+      {
+        "claim": "Many TrustMRR directory listings show $0 to a few hundred dollars. The long tail is crowded.",
+        "source_url": "https://trustmrr.com/startups/page/46",
+        "strength": "medium"
+      },
+      {
+        "claim": "TrustMRR itself earns about $37k a month, so the platform earns more than most of the apps it lists.",
+        "source_url": "https://startupspotting.com/trustmrr-turned-verified-startup-revenue-into-a-growing-business",
+        "strength": "medium"
+      },
+      {
+        "claim": "Vibe coded apps need ongoing maintenance for rate limits, token expiry and breakage, which cuts against hands-off income.",
+        "source_url": "https://elfingrowth.substack.com/p/vibe-coding-wont-kill-saas",
+        "strength": "weak"
+      },
+      {
+        "claim": "Developers openly doubt claims that vibe coded apps reach $10k MRR.",
+        "source_url": "https://addyo.substack.com/p/vibe-coding-is-not-the-same-as-ai/comments",
+        "strength": "weak"
+      }
+    ],
+    "numbers": [
+      {
+        "name": "build_cost",
+        "low": 20,
+        "high": 100,
+        "unit": "GBP upfront (estimate)",
+        "confidence": "low",
+        "source_url": "https://www.instagram.com/share/GFjDyvUY-"
+      },
+      {
+        "name": "price",
+        "low": 5,
+        "high": 20,
+        "unit": "GBP per month (estimate, niche unknown)",
+        "confidence": "low",
+        "source_url": "https://trustmrr.com/startups/page/46"
+      },
+      {
+        "name": "unit_cost",
+        "low": 0.5,
+        "high": 3,
+        "unit": "GBP per customer per month (hosting, API and fees, estimate)",
+        "confidence": "low",
+        "source_url": "https://www.instagram.com/share/GFjDyvUY-"
+      },
+      {
+        "name": "margin_pct",
+        "low": 60,
+        "high": 90,
+        "unit": "percent (estimate)",
+        "confidence": "low",
+        "source_url": "https://www.instagram.com/share/GFjDyvUY-"
+      },
+      {
+        "name": "weekly_hours",
+        "low": 3,
+        "high": 20,
+        "unit": "hours per week, from 10 to 100 customers (estimate)",
+        "confidence": "low",
+        "source_url": "https://elfingrowth.substack.com/p/vibe-coding-wont-kill-saas"
+      },
+      {
+        "name": "monthly_revenue_at_realistic_volume",
+        "low": 0,
+        "high": 300,
+        "unit": "GBP per month per app (inferred from base rate)",
+        "confidence": "low",
+        "source_url": "https://crawlora.net/datasets/trustmrr"
+      },
+      {
+        "name": "Share of TrustMRR startups above $1,000 MRR",
+        "low": 9.5,
+        "high": 9.5,
+        "unit": "percent",
+        "confidence": "medium",
+        "source_url": "https://crawlora.net/datasets/trustmrr"
+      }
+    ],
+    "gaps": []
+  }
+}
