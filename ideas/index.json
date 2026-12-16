@@ -149,5 +149,15 @@
     "title": "Free live trading masterclass funnel",
     "type": "service",
     "theme": "trading masterclass funnel"
+  },
+  {
+    "id": "013",
+    "status": "needs_input",
+    "received": "2026-12-16T16:48:49+00:00",
+    "source": "telegram",
+    "reply_to": 47,
+    "title": "Unidentified business idea, no source material",
+    "type": "service",
+    "theme": "unidentified"
   }
 ]
