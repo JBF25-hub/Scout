@@ -39,3 +39,4 @@ timestamp,idea_id,kind,model,amount_usd,note
 2026-12-16T12:12:39+00:00,010,assess:economist,claude-sonnet-5-5,0.0320,economist
 2026-12-16T12:12:59+00:00,010,assess:judge,claude-opus-5-5,0.0808,judge
 2026-12-16T12:13:02+00:00,010,assess:theme,claude-haiku-5-5,0.0005,theme
+2026-12-16T13:17:34+00:00,010,ask:010,claude-sonnet-5-5,0.0329,ask
