@@ -139,5 +139,15 @@
     "title": "Unidentified idea, no source material",
     "type": "ai-digital",
     "theme": "unidentified"
+  },
+  {
+    "id": "012",
+    "status": "needs_input",
+    "received": "2026-12-16T14:31:51+00:00",
+    "source": "telegram",
+    "reply_to": 43,
+    "title": "Free live trading masterclass funnel",
+    "type": "service",
+    "theme": "trading masterclass funnel"
   }
 ]

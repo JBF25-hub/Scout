@@ -41,3 +41,4 @@ timestamp,idea_id,kind,model,amount_usd,note
 2026-12-16T12:13:02+00:00,010,assess:theme,claude-haiku-5-5,0.0005,theme
 2026-12-16T13:17:34+00:00,010,ask:010,claude-sonnet-5-5,0.0329,ask
 2026-12-16T14:06:33+00:00,011,assess:intake,claude-haiku-5-5,0.0003,intake
+2026-12-16T14:31:56+00:00,012,assess:intake,claude-haiku-5-5,0.0004,intake
