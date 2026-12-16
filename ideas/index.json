@@ -103,5 +103,15 @@
     "cost_usd": 0.112,
     "one_liner": "Do not build this: it is a free trading-bot lead magnet with no paying buyers, an easily copied design and real FCA risk, and it repeats ideas 004 and 007 that were already killed.",
     "shadow": false
+  },
+  {
+    "id": "009",
+    "status": "needs_input",
+    "received": "2026-12-16T08:35:24+00:00",
+    "source": "telegram",
+    "reply_to": 31,
+    "title": "Unidentified AI tools guide via Instagram comment",
+    "type": "digital-product",
+    "theme": "ai prompt guide lead magnet"
   }
 ]
