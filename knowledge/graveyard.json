@@ -21,5 +21,23 @@
     "reason": "Skip it: this is a build-in-public content series with no product, no buyer and $0 revenue, and the cloning method runs into a base rate where over 90% of small SaaS earn under $1,000 a month.",
     "rules": [],
     "killed": "2026-12-16T00:52:47+00:00"
+  },
+  {
+    "id": "007",
+    "title": "Six-bot AI trading desk blueprint",
+    "theme": "ai day trading blueprints",
+    "type": "ai-digital",
+    "reason": "Do not build this: it repeats killed idea 004 and is a course funnel with no evidence of buyers, no shown results, and real FCA risk.",
+    "rules": [
+      {
+        "rule_id": "course_seller",
+        "reason": "The card marks selling_a_course as true and the trading desk is only a hook for a free bootcamp that funnels into paid Claude coaching."
+      },
+      {
+        "rule_id": "no_buyers",
+        "reason": "The evidence list is empty and no agent found any verified buyer, price or sale for this blueprint or a close equivalent."
+      }
+    ],
+    "killed": "2026-12-16T08:01:18+00:00"
   }
 ]

@@ -71,5 +71,21 @@
     "cost_usd": 0.249,
     "one_liner": "Skip it: this is a build-in-public content series with no product, no buyer and $0 revenue, and the cloning method runs into a base rate where over 90% of small SaaS earn under $1,000 a month.",
     "shadow": false
+  },
+  {
+    "id": "007",
+    "status": "assessed",
+    "received": "2026-12-16T08:00:45+00:00",
+    "source": "telegram",
+    "reply_to": 25,
+    "title": "Six-bot AI trading desk blueprint",
+    "type": "ai-digital",
+    "theme": "ai day trading blueprints",
+    "assessed": "2026-12-16T08:01:18+00:00",
+    "verdict": "Kill",
+    "score": 19,
+    "cost_usd": 0.107,
+    "one_liner": "Do not build this: it repeats killed idea 004 and is a course funnel with no evidence of buyers, no shown results, and real FCA risk.",
+    "shadow": false
   }
 ]

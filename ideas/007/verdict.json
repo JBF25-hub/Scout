@@ -1,0 +1,101 @@
+{
+  "kill_checks": [
+    {
+      "rule_id": "course_seller",
+      "hit": true,
+      "reason": "The card marks selling_a_course as true and the trading desk is only a hook for a free bootcamp that funnels into paid Claude coaching."
+    },
+    {
+      "rule_id": "deceptive",
+      "hit": false,
+      "reason": "Nothing on the card requires spam, fake reviews or scraping, though the second-hand $90 to $14,220 claim is hype that should not be repeated."
+    },
+    {
+      "rule_id": "your_time",
+      "hit": false,
+      "reason": "The bots themselves need no face on camera, but the economist expects 5 to 10 hours a week of support and content, so this sits on the edge rather than clearly over the line."
+    },
+    {
+      "rule_id": "no_buyers",
+      "hit": true,
+      "reason": "The evidence list is empty and no agent found any verified buyer, price or sale for this blueprint or a close equivalent."
+    },
+    {
+      "rule_id": "illegal",
+      "hit": false,
+      "reason": "A personal paper-trading bot is legal, but selling trade signals or simulated results to UK retail could need FCA authorisation or breach financial promotion rules, so this is a serious risk rather than a clear hit."
+    }
+  ],
+  "scores": {
+    "demand_evidence": {
+      "score": 1,
+      "why": "No verified evidence of anyone paying for this. The only earnings claim is an unverified second-hand story, and the creator shows no trades or results.",
+      "evidence_ids": []
+    },
+    "competition_gap": {
+      "score": 2,
+      "why": "Agents report that free Claude Code trading kits and GitHub repos already cover this, so a paid blueprint has no gap. This is unverified, so it is capped.",
+      "evidence_ids": []
+    },
+    "claude_advantage": {
+      "score": 3,
+      "why": "LLMs can summarise news and draft trade rationales, but there is no evidence they produce a trading edge worth paying for.",
+      "evidence_ids": []
+    },
+    "unit_economics": {
+      "score": 2,
+      "why": "Running costs are low, but there is no known price or revenue, and refunds and complaints from losing traders would eat margin.",
+      "evidence_ids": []
+    },
+    "residual_scalability": {
+      "score": 2,
+      "why": "Income would rely on selling courses or blueprints, which needs constant content and support. The bot itself earns nothing on its own.",
+      "evidence_ids": []
+    },
+    "build_cost_time": {
+      "score": 3,
+      "why": "The economist estimates 15 to 25 hours and under £20 a month for a basic version. That is cheap, but the score is capped without cited evidence.",
+      "evidence_ids": []
+    },
+    "risk_platform": {
+      "score": 1,
+      "why": "FCA financial promotion exposure, dependence on broker and model APIs, and hype-led marketing make this fragile and legally risky.",
+      "evidence_ids": []
+    }
+  },
+  "one_liner": "Do not build this: it repeats killed idea 004 and is a course funnel with no evidence of buyers, no shown results, and real FCA risk.",
+  "best_angle": "none",
+  "build_cost_gbp": {
+    "low": 0,
+    "high": 50
+  },
+  "monthly_upside_gbp": {
+    "low": 0,
+    "high": 50
+  },
+  "weekly_hours": {
+    "low": 5,
+    "high": 10
+  },
+  "months_to_first_sale": {
+    "low": 6,
+    "high": 12
+  },
+  "confidence": "high",
+  "what_would_change_my_mind": "Verified sales of a non-advice AI market-briefing tool (news summaries, not trade signals) to UK or US retail traders at a recurring price, with a clear gap versus the free GitHub kits.",
+  "next_step": "None needed. If curiosity remains, spend one hour checking Gumroad and Whop for AI trading bot templates with visible sales counts. Do not build anything unless that check finds paying demand for something that is not financial advice.",
+  "kill_hits": [
+    {
+      "rule_id": "course_seller",
+      "reason": "The card marks selling_a_course as true and the trading desk is only a hook for a free bootcamp that funnels into paid Claude coaching."
+    },
+    {
+      "rule_id": "no_buyers",
+      "reason": "The evidence list is empty and no agent found any verified buyer, price or sale for this blueprint or a close equivalent."
+    }
+  ],
+  "score": 19,
+  "verdict": "Kill",
+  "evidence": [],
+  "unsourced_dropped": 4
+}

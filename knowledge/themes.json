@@ -2,17 +2,21 @@
   "ai day trading blueprints": {
     "first_seen": "2026-12-15T23:40:16+00:00",
     "dates": [
-      "2026-12-15T23:40:16+00:00"
+      "2026-12-15T23:40:16+00:00",
+      "2026-12-16T08:01:18+00:00"
     ],
     "ideas": [
-      "005"
+      "005",
+      "007"
     ],
     "scores": [
-      36
+      36,
+      19
     ],
-    "last_seen": "2026-12-15T23:40:16+00:00",
-    "direction": "flat",
+    "last_seen": "2026-12-16T08:01:18+00:00",
+    "direction": "rising",
     "types": [
+      "ai-digital",
       "digital-product"
     ]
   },

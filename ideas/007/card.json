@@ -1,0 +1,28 @@
+{
+  "title": "Six-bot AI trading desk blueprint",
+  "type": "ai-digital",
+  "summary": "A multi-agent AI trading desk in which six bots (scout, news, charts, skeptic and others) scan markets, explain moves, set entries, targets and stops, and debate each trade, running 24/7 in the cloud. The creator says to paper-trade first, but the video shows no actual trades or results. The creator promotes a free Claude bootcamp via a comment-to-receive offer.",
+  "claimed_model": "Free bootcamp lead capture (comment BOOTCAMP to receive details) promising to teach Claude use and turning it into revenue; the trading desk itself is the hook",
+  "claimed_earnings": "Claims people online turned $90 into $14,220 in one week using Grok; the creator does not claim personal earnings from this setup",
+  "what_ai_does": "Runs six AI agents that scan the market, summarise news, propose entries, targets and stops, and argue trade decisions",
+  "who_pays": "Unclear; the bootcamp is free and the trading desk has no stated price, so likely retail traders or people wanting to build AI trading bots",
+  "selling_a_course": true,
+  "keywords": [
+    "ai trading agents",
+    "grok trading bot",
+    "multi agent trading desk",
+    "ai day trading",
+    "claude bootcamp",
+    "automated crypto trading",
+    "paper trading ai"
+  ],
+  "theme": "ai day trading blueprints",
+  "duplicate_of": "004",
+  "usable": true,
+  "id": "007",
+  "source": "telegram",
+  "link": "https://www.instagram.com/share/CUNaKRQlED",
+  "creator": "Darius Lukas",
+  "views": null,
+  "video_downloaded": false
+}
