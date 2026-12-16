@@ -175,5 +175,15 @@
     "cost_usd": 0.32,
     "one_liner": "Skip it: people do pay for peptide and GLP-1 trackers, but the category is saturated, being undercut on price, and growth depends on a labour-heavy TikTok engine.",
     "shadow": false
+  },
+  {
+    "id": "015",
+    "status": "needs_input",
+    "received": "2026-12-16T21:10:44+00:00",
+    "source": "telegram",
+    "reply_to": 52,
+    "title": "Unidentified AI plugin prompt guide lead magnet",
+    "type": "digital-product",
+    "theme": "ai prompt guide lead magnet"
   }
 ]
