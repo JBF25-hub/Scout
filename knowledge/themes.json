@@ -39,5 +39,22 @@
     "types": [
       "ai-digital"
     ]
+  },
+  "quant trading software tools": {
+    "first_seen": "2026-12-16T12:13:02+00:00",
+    "dates": [
+      "2026-12-16T12:13:02+00:00"
+    ],
+    "ideas": [
+      "010"
+    ],
+    "scores": [
+      28
+    ],
+    "last_seen": "2026-12-16T12:13:02+00:00",
+    "direction": "flat",
+    "types": [
+      "ai-digital"
+    ]
   }
 }

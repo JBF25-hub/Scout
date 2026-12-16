@@ -57,5 +57,19 @@
       }
     ],
     "killed": "2026-12-16T08:16:46+00:00"
+  },
+  {
+    "id": "010",
+    "title": "Quant software IV walls for traders",
+    "theme": "quant trading software tools",
+    "type": "ai-digital",
+    "reason": "Do not build this: it is a free, commodity volatility range calculation that can only be sold on misleading win-rate claims, with no evidence of real paying demand.",
+    "rules": [
+      {
+        "rule_id": "course_seller",
+        "reason": "The card flags selling_a_course as true, and the creator's money appears to come from a comment-for-a-guide funnel and software sales rather than the trading results shown."
+      }
+    ],
+    "killed": "2026-12-16T12:13:02+00:00"
   }
 ]

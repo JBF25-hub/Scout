@@ -1,0 +1,400 @@
+{
+  "kill_checks": [
+    {
+      "rule_id": "course_seller",
+      "hit": true,
+      "reason": "The card flags selling_a_course as true, and the creator's money appears to come from a comment-for-a-guide funnel and software sales rather than the trading results shown."
+    },
+    {
+      "rule_id": "deceptive",
+      "hit": false,
+      "reason": "No spam, fake reviews or scraping is strictly needed, though selling on the creator's unverifiable 100% win-rate claims would be misleading (E5)."
+    },
+    {
+      "rule_id": "your_time",
+      "hit": false,
+      "reason": "The economist estimates 1 to 6 hours a week, under 5 at realistic small volumes, with no face on camera needed (E31)."
+    },
+    {
+      "rule_id": "no_buyers",
+      "hit": false,
+      "reason": "A close paid product exists (SPXMoves at about $19.99 one-off, E3), though there is no evidence of its sales volume."
+    },
+    {
+      "rule_id": "illegal",
+      "hit": false,
+      "reason": "A plain range calculator needs no licence, but adding entries, stops and win-rate claims for UK retail traders brings FCA financial promotion risk, which the evidence does not show is unavoidable."
+    }
+  ],
+  "scores": {
+    "demand_evidence": {
+      "score": 2,
+      "why": "Only one cheap paid comparator was found, with no sales figures, reviews or buyer threads showing anyone pays meaningful money for this.",
+      "evidence_ids": [
+        "E3",
+        "E8",
+        "E32"
+      ]
+    },
+    "competition_gap": {
+      "score": 1,
+      "why": "TradingView ships a free built-in expected move indicator, a free IV Walls script already exists, and free calculators and scripts are everywhere.",
+      "evidence_ids": [
+        "E1",
+        "E2",
+        "E4",
+        "E6",
+        "E7"
+      ]
+    },
+    "claude_advantage": {
+      "score": 3,
+      "why": "The tool is a simple formula that is easy to code and runs automatically, but AI adds nothing a free script does not already do.",
+      "evidence_ids": [
+        "E27",
+        "E31",
+        "E24"
+      ]
+    },
+    "unit_economics": {
+      "score": 3,
+      "why": "Margin per sale is high, but the realistic price is about £15 one-off, so each sale is worth very little and support and refunds eat into it.",
+      "evidence_ids": [
+        "E28",
+        "E29",
+        "E30",
+        "E32"
+      ]
+    },
+    "residual_scalability": {
+      "score": 3,
+      "why": "One-off sales only grow with new customers, and support hours rise with volume while organic discovery is weak against free tools.",
+      "evidence_ids": [
+        "E31",
+        "E32",
+        "E1"
+      ]
+    },
+    "build_cost_time": {
+      "score": 8,
+      "why": "A Pine Script indicator or small web calculator can be built for £0 to £50 in 10 to 25 hours.",
+      "evidence_ids": [
+        "E27"
+      ]
+    },
+    "risk_platform": {
+      "score": 2,
+      "why": "The marketing depends on claims that do not fit the maths and would invite FCA financial promotion trouble, refunds and complaints, and TradingView could undercut it further at any time.",
+      "evidence_ids": [
+        "E5",
+        "E9",
+        "E10",
+        "E1"
+      ]
+    }
+  },
+  "one_liner": "Do not build this: it is a free, commodity volatility range calculation that can only be sold on misleading win-rate claims, with no evidence of real paying demand.",
+  "best_angle": "none",
+  "build_cost_gbp": {
+    "low": 0,
+    "high": 50
+  },
+  "monthly_upside_gbp": {
+    "low": 0,
+    "high": 150
+  },
+  "weekly_hours": {
+    "low": 1,
+    "high": 4
+  },
+  "months_to_first_sale": {
+    "low": 2,
+    "high": 6
+  },
+  "confidence": "high",
+  "what_would_change_my_mind": "Verified evidence that traders pay a recurring £20 or more a month for a specific expected-move tool that does something the free TradingView indicator and scripts cannot, such as a niche market or workflow they ignore.",
+  "next_step": "Spend an hour searching TradingView invite-only scripts, Whop and Gumroad for paid expected-move tools with visible sales or subscriber counts above a few hundred; if none show real volume, drop the idea.",
+  "kill_hits": [
+    {
+      "rule_id": "course_seller",
+      "reason": "The card flags selling_a_course as true, and the creator's money appears to come from a comment-for-a-guide funnel and software sales rather than the trading results shown."
+    }
+  ],
+  "score": 28,
+  "verdict": "Kill",
+  "evidence": [
+    {
+      "id": "E1",
+      "from": "researcher",
+      "claim": "TradingView launched a built-in Options Expected Move indicator that draws IV-based upper and lower bounds on charts, which removes the need for a paid tool for most users.",
+      "source_url": "https://www.tradingview.com/blog/en/see-the-markets-expected-move-62770/",
+      "strength": "strong"
+    },
+    {
+      "id": "E2",
+      "from": "researcher",
+      "claim": "A free IV Walls+ script already exists on TradingView, using VIX, VXN, GVZ and OVX. It is a context tool with no entries, stops, targets or alerts.",
+      "source_url": "https://www.tradingview.com/script/WTkVyB4Y-IV-Walls/",
+      "strength": "strong"
+    },
+    {
+      "id": "E3",
+      "from": "researcher",
+      "claim": "A paid competitor, SPXMoves, sells a weekly and daily SPX expected-move indicator for $19.99 one-off. That sets a low price anchor.",
+      "source_url": "https://spxmoves.com/tradingview-indicators/",
+      "strength": "strong"
+    },
+    {
+      "id": "E4",
+      "from": "researcher",
+      "claim": "Free expected move calculators and screeners are widespread (PowerOpt, InsiderFinance, OptionsBench, TradeCaliper). They give 1SD and 2SD ranges and strike selection.",
+      "source_url": "https://www.poweropt.com/expected_move.asp",
+      "strength": "strong"
+    },
+    {
+      "id": "E5",
+      "from": "researcher",
+      "claim": "A 1-sigma expected move covers roughly 68% of outcomes and 2-sigma about 95%. A '90% chance' claim does not match a standard range, and a 100% win rate is not credible.",
+      "source_url": "https://theoptionsbench.com/expected-move-calculator/",
+      "strength": "medium"
+    },
+    {
+      "id": "E6",
+      "from": "researcher",
+      "claim": "Many open-source TradingView expected-move scripts exist, some for weekly and 0DTE options. This is a saturated category with free substitutes.",
+      "source_url": "https://in.tradingview.com/scripts/expectedmove/",
+      "strength": "medium"
+    },
+    {
+      "id": "E7",
+      "from": "researcher",
+      "claim": "Strike selection outside the expected move is a standard, well-documented technique for options sellers. It is not proprietary.",
+      "source_url": "https://quantzee.com/best-tradingview-indicators-for-options-traders/",
+      "strength": "medium"
+    },
+    {
+      "id": "E8",
+      "from": "researcher",
+      "kind": "number",
+      "name": "Paid competitor price (SPXMoves, one-off)",
+      "low": 15,
+      "high": 16,
+      "unit": "GBP",
+      "confidence": "medium",
+      "source_url": "https://spxmoves.com/tradingview-indicators/"
+    },
+    {
+      "id": "E9",
+      "from": "researcher",
+      "kind": "number",
+      "name": "Share of outcomes inside a 1-sigma expected move",
+      "low": 68,
+      "high": 68,
+      "unit": "percent",
+      "confidence": "high",
+      "source_url": "https://theoptionsbench.com/expected-move-calculator/"
+    },
+    {
+      "id": "E10",
+      "from": "researcher",
+      "kind": "number",
+      "name": "Share of outcomes inside a 2-sigma expected move",
+      "low": 95,
+      "high": 95,
+      "unit": "percent",
+      "confidence": "high",
+      "source_url": "https://theoptionsbench.com/expected-move-calculator/"
+    },
+    {
+      "id": "E11",
+      "from": "sceptic",
+      "claim": "TradingView has a built-in Options Expected Move indicator, so the core feature is free to most traders.",
+      "source_url": "https://www.tradingview.com/blog/en/see-the-markets-expected-move-62770/",
+      "strength": "strong"
+    },
+    {
+      "id": "E12",
+      "from": "sceptic",
+      "claim": "A free open-source IV Walls+ script already exists on TradingView, so the exact branded concept is not scarce.",
+      "source_url": "https://www.tradingview.com/script/WTkVyB4Y-IV-Walls/",
+      "strength": "strong"
+    },
+    {
+      "id": "E13",
+      "from": "sceptic",
+      "claim": "The paid comparator SPXMoves sells an expected-move indicator for $19.99 one-off, which caps what buyers will pay.",
+      "source_url": "https://spxmoves.com/tradingview-indicators/",
+      "strength": "strong"
+    },
+    {
+      "id": "E14",
+      "from": "sceptic",
+      "claim": "Free expected move calculators give 1SD and 2SD ranges, so the maths is a commodity.",
+      "source_url": "https://www.poweropt.com/expected_move.asp",
+      "strength": "strong"
+    },
+    {
+      "id": "E15",
+      "from": "sceptic",
+      "claim": "A 1-sigma range holds about 68% of outcomes and 2-sigma about 95%. A 90% claim does not match a standard range, and a 100% win rate is not credible.",
+      "source_url": "https://theoptionsbench.com/expected-move-calculator/",
+      "strength": "medium"
+    },
+    {
+      "id": "E16",
+      "from": "sceptic",
+      "claim": "Many free expected-move scripts exist on TradingView, including weekly and 0DTE versions. The category is saturated.",
+      "source_url": "https://in.tradingview.com/scripts/expectedmove/",
+      "strength": "medium"
+    },
+    {
+      "id": "E17",
+      "from": "sceptic",
+      "claim": "Placing strikes outside the expected move is a standard documented technique, not proprietary.",
+      "source_url": "https://quantzee.com/best-tradingview-indicators-for-options-traders/",
+      "strength": "medium"
+    },
+    {
+      "id": "E18",
+      "from": "sceptic",
+      "kind": "number",
+      "name": "Paid competitor price (SPXMoves, one-off)",
+      "low": 15,
+      "high": 16,
+      "unit": "GBP",
+      "confidence": "medium",
+      "source_url": "https://spxmoves.com/tradingview-indicators/"
+    },
+    {
+      "id": "E19",
+      "from": "sceptic",
+      "kind": "number",
+      "name": "Share of outcomes inside a 1-sigma range",
+      "low": 68,
+      "high": 68,
+      "unit": "percent",
+      "confidence": "high",
+      "source_url": "https://theoptionsbench.com/expected-move-calculator/"
+    },
+    {
+      "id": "E20",
+      "from": "sceptic",
+      "kind": "number",
+      "name": "Share of outcomes inside a 2-sigma range",
+      "low": 95,
+      "high": 95,
+      "unit": "percent",
+      "confidence": "high",
+      "source_url": "https://theoptionsbench.com/expected-move-calculator/"
+    },
+    {
+      "id": "E21",
+      "from": "economist",
+      "claim": "TradingView has a built-in Options Expected Move indicator, so the core feature is free to most traders.",
+      "source_url": "https://www.tradingview.com/blog/en/see-the-markets-expected-move-62770/",
+      "strength": "strong"
+    },
+    {
+      "id": "E22",
+      "from": "economist",
+      "claim": "A free open-source IV Walls+ script already exists. It gives context only, with no entries, stops or targets.",
+      "source_url": "https://www.tradingview.com/script/WTkVyB4Y-IV-Walls/",
+      "strength": "strong"
+    },
+    {
+      "id": "E23",
+      "from": "economist",
+      "claim": "The paid competitor SPXMoves sells an expected-move indicator for about $19.99 one-off. That sets a low price ceiling.",
+      "source_url": "https://spxmoves.com/tradingview-indicators/",
+      "strength": "strong"
+    },
+    {
+      "id": "E24",
+      "from": "economist",
+      "claim": "Free expected move calculators give 1SD and 2SD ranges, so the maths has no moat.",
+      "source_url": "https://www.poweropt.com/expected_move.asp",
+      "strength": "strong"
+    },
+    {
+      "id": "E25",
+      "from": "economist",
+      "claim": "A 1-sigma range holds about 68% of outcomes and a 2-sigma range about 95%. The claimed 90% and 100% win rate do not fit.",
+      "source_url": "https://theoptionsbench.com/expected-move-calculator/",
+      "strength": "medium"
+    },
+    {
+      "id": "E26",
+      "from": "economist",
+      "claim": "Many free expected-move scripts exist on TradingView, so the category is saturated.",
+      "source_url": "https://in.tradingview.com/scripts/expectedmove/",
+      "strength": "medium"
+    },
+    {
+      "id": "E27",
+      "from": "economist",
+      "kind": "number",
+      "name": "build_cost",
+      "low": 0,
+      "high": 50,
+      "unit": "GBP",
+      "confidence": "low",
+      "source_url": "https://www.tradingview.com/script/WTkVyB4Y-IV-Walls/"
+    },
+    {
+      "id": "E28",
+      "from": "economist",
+      "kind": "number",
+      "name": "price",
+      "low": 15,
+      "high": 16,
+      "unit": "GBP one-off",
+      "confidence": "medium",
+      "source_url": "https://spxmoves.com/tradingview-indicators/"
+    },
+    {
+      "id": "E29",
+      "from": "economist",
+      "kind": "number",
+      "name": "unit_cost",
+      "low": 0.5,
+      "high": 2,
+      "unit": "GBP per sale (payment fees, estimate)",
+      "confidence": "low",
+      "source_url": "https://spxmoves.com/tradingview-indicators/"
+    },
+    {
+      "id": "E30",
+      "from": "economist",
+      "kind": "number",
+      "name": "margin_pct",
+      "low": 85,
+      "high": 95,
+      "unit": "percent",
+      "confidence": "low",
+      "source_url": "https://spxmoves.com/tradingview-indicators/"
+    },
+    {
+      "id": "E31",
+      "from": "economist",
+      "kind": "number",
+      "name": "weekly_hours",
+      "low": 1,
+      "high": 6,
+      "unit": "hours (1 to 2 at 10 customers, 3 to 6 at 100)",
+      "confidence": "low",
+      "source_url": "https://spxmoves.com/tradingview-indicators/"
+    },
+    {
+      "id": "E32",
+      "from": "economist",
+      "kind": "number",
+      "name": "monthly_revenue_at_realistic_volume",
+      "low": 0,
+      "high": 150,
+      "unit": "GBP",
+      "confidence": "low",
+      "source_url": "https://spxmoves.com/tradingview-indicators/"
+    }
+  ],
+  "unsourced_dropped": 0
+}

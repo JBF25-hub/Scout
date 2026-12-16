@@ -113,5 +113,21 @@
     "title": "Unidentified AI tools guide via Instagram comment",
     "type": "digital-product",
     "theme": "ai prompt guide lead magnet"
+  },
+  {
+    "id": "010",
+    "status": "assessed",
+    "received": "2026-12-16T12:12:06+00:00",
+    "source": "telegram",
+    "reply_to": 34,
+    "title": "Quant software IV walls for traders",
+    "type": "ai-digital",
+    "theme": "quant trading software tools",
+    "assessed": "2026-12-16T12:13:02+00:00",
+    "verdict": "Kill",
+    "score": 28,
+    "cost_usd": 0.24,
+    "one_liner": "Do not build this: it is a free, commodity volatility range calculation that can only be sold on misleading win-rate claims, with no evidence of real paying demand.",
+    "shadow": false
   }
 ]
