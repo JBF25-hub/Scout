@@ -159,5 +159,21 @@
     "title": "Unidentified business idea, no source material",
     "type": "service",
     "theme": "unidentified"
+  },
+  {
+    "id": "014",
+    "status": "assessed",
+    "received": "2026-12-16T16:48:59+00:00",
+    "source": "telegram",
+    "reply_to": 46,
+    "title": "Stackr peptide tracker app for GLP-1 users",
+    "type": "ai-digital",
+    "theme": "ai-built health tracker apps",
+    "assessed": "2026-12-16T16:50:14+00:00",
+    "verdict": "Kill",
+    "score": 48,
+    "cost_usd": 0.32,
+    "one_liner": "Skip it: people do pay for peptide and GLP-1 trackers, but the category is saturated, being undercut on price, and growth depends on a labour-heavy TikTok engine.",
+    "shadow": false
   }
 ]

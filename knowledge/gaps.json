@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "gap": "Beginners struggle with syringe maths and reconstitution units, and rivals have bugs here. This is a feature gap, not a clear unmet market.",
+    "evidence_url": "https://apps.apple.com/us/app/peptidepal-peptide-tracker/id6762102880",
+    "theme": "ai-built health tracker apps",
+    "idea": "014",
+    "added": "2026-12-16T16:50:14+00:00",
+    "status": "open"
+  },
+  {
+    "gap": "Users report lost data in Pep AI, which points to a reliability and trust gap that incumbents could close quickly.",
+    "evidence_url": "https://apps.apple.com/us/app/pep-ai-peptide-glp-1-tracker/id6758682710",
+    "theme": "ai-built health tracker apps",
+    "idea": "014",
+    "added": "2026-12-16T16:50:14+00:00",
+    "status": "open"
+  }
+]

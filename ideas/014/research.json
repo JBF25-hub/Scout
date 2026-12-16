@@ -1,0 +1,312 @@
+{
+  "researcher": {
+    "summary": "Real people do pay for peptide and GLP-1 trackers, but the field is crowded. I found no clear gap for a new entrant. Misha's story is real in outline, but the figures are shaky. Starter Story and a Startup Finder post say about $50K a month. A BigGo summary of the episode says $50K was 28-day revenue and that MRR was lower. That fits the card's roughly $23K MRR. Misha says there are \"a dozen or hundreds\" of peptide trackers, and he did not claim the niche was underserved.\n\nSupply is heavy. Third-party comparison sites list PeptidePal at about 4,900 US ratings and Pep AI at about 3,700 to 4,000. A free tracker (peptidetracker.ai) sits at about 3,000. Annual prices run from about $25 to $60. GLP-1 only apps are many, and several are free (Glapp). Stackr's $60 a year (about £47) is at the top of that range.\n\nReview complaints are about bugs, lost data, dose-unit errors and a missing dose calculator. These are fixable, but rivals can fix them too.\n\nFor a UK person with little time, there are three problems. The channel is TikTok across many accounts, which is a lot of work. The US dominates the evidence. Peptides sold for injection outside medicine carry UK regulatory and App Store policy risk. Starter Story also sells an app ideas database, so the story is partly a sales funnel. I could not check Stackr's own numbers.\n\nNiche: none found",
+    "findings": [
+      {
+        "claim": "Starter Story reports Misha's tracker (Stackr/Stacker) at about $50K a month, built with Claude in about a week and grown by TikTok slideshows and UGC. This is the creator's own claim.",
+        "source_url": "https://www.startupfinder.co/posts/from-broke-college-student-to-50kmonth-app-founder-6otf",
+        "strength": "weak"
+      },
+      {
+        "claim": "A summary of the episode says $50K was 28-day revenue and that MRR tells a different story. Misha admits there are hundreds of peptide trackers and did not call the niche underserved.",
+        "source_url": "https://finance.biggo.com/podcast/ae010b23f566e07b",
+        "strength": "medium"
+      },
+      {
+        "claim": "The same episode channel sells an iOS app ideas database, so the story doubles as a funnel for a paid product.",
+        "source_url": "https://open.spotify.com/show/3l1BbvSEaqWEgiayczizh1",
+        "strength": "medium"
+      },
+      {
+        "claim": "Incumbents show real paying demand: PeptidePal has about 4.9K US ratings and Pep AI about 4K. Prices run $29.99 to $59.99 a year, and a free rival exists.",
+        "source_url": "https://aletheahealth.ai/best-peptide-tracker-apps",
+        "strength": "medium"
+      },
+      {
+        "claim": "At least 30 peptide tracker apps are already compared on review sites, so the category is saturated.",
+        "source_url": "https://kymatahealth.com/blog/best-peptide-tracker-apps-2026",
+        "strength": "medium"
+      },
+      {
+        "claim": "Another solo founder, Kris, reportedly made over $100K in a year from a peptide tracker using SEO, with no ads. This is a second claimed success and is unverified.",
+        "source_url": "https://podcasts.apple.com/gb/podcast/starter-story/id1856101070",
+        "strength": "weak"
+      },
+      {
+        "claim": "Pep AI 1 to 3 star reviews cite data wiped after entry, dose units not working for some drugs, and a redesign that annoyed paying users.",
+        "source_url": "https://apps.apple.com/us/app/pep-ai-peptide-glp-1-tracker/id6758682710",
+        "strength": "medium"
+      },
+      {
+        "claim": "PeptidePal reviewers report dose-entry errors on large vial doses. One asks for a reconstitution helper that tells newcomers how much bacteriostatic water to add.",
+        "source_url": "https://apps.apple.com/us/app/peptidepal-peptide-tracker/id6762102880",
+        "strength": "medium"
+      },
+      {
+        "claim": "GLP-1 only trackers are plentiful and cheap, at $24.99 a year or free. One Glapp reviewer says they won't pay yearly iOS fees just to track shots.",
+        "source_url": "https://ca.trustpilot.com/review/glapp.io",
+        "strength": "medium"
+      },
+      {
+        "claim": "Cheap GLP-1 tracker subscriptions exist at $4.99 a month and $24.99 a year, which undercuts a $60 plan.",
+        "source_url": "https://apps.apple.com/us/app/glp-1-tracker-injections-log/id6747810242?l=ar",
+        "strength": "medium"
+      }
+    ],
+    "numbers": [
+      {
+        "name": "Claimed Stackr revenue in 28 days",
+        "low": 38000,
+        "high": 40000,
+        "unit": "GBP (about $50K)",
+        "confidence": "low",
+        "source_url": "https://finance.biggo.com/podcast/ae010b23f566e07b"
+      },
+      {
+        "name": "Stackr annual price",
+        "low": 46,
+        "high": 48,
+        "unit": "GBP per year ($60)",
+        "confidence": "medium",
+        "source_url": "https://www.startupfinder.co/posts/from-broke-college-student-to-50kmonth-app-founder-6otf"
+      },
+      {
+        "name": "Competitor annual subscription prices",
+        "low": 19,
+        "high": 47,
+        "unit": "GBP per year ($24.99 to $59.99)",
+        "confidence": "medium",
+        "source_url": "https://aletheahealth.ai/best-peptide-tracker-apps"
+      },
+      {
+        "name": "PeptidePal US App Store ratings",
+        "low": 4700,
+        "high": 4924,
+        "unit": "ratings",
+        "confidence": "medium",
+        "source_url": "https://kymatahealth.com/blog/best-peptide-tracker-apps-2026"
+      },
+      {
+        "name": "Pep AI US App Store ratings",
+        "low": 3700,
+        "high": 4020,
+        "unit": "ratings",
+        "confidence": "medium",
+        "source_url": "https://optipin.app/best-peptide-tracker-app"
+      }
+    ],
+    "gaps": [
+      {
+        "gap": "Reviewers want a simple dose and reconstitution helper for beginners who struggle with syringe maths and units. Rivals have bugs here, but this is a feature gap and not a clear unmet market.",
+        "evidence_url": "https://apps.apple.com/us/app/peptidepal-peptide-tracker/id6762102880"
+      },
+      {
+        "gap": "Users lose data in Pep AI, which points to a reliability and trust gap. Incumbents could close it quickly.",
+        "evidence_url": "https://apps.apple.com/us/app/pep-ai-peptide-glp-1-tracker/id6758682710"
+      }
+    ]
+  },
+  "sceptic": {
+    "summary": "This idea should be killed for a UK person with little time. The evidence is thin and the risks are real. The $50K figure comes from Starter Story's own content, and the researcher found only a summary saying it was 28-day revenue, not monthly. No dashboard or third-party check of Stackr's numbers was found. Starter Story also sells an app ideas database, so the story works as a sales funnel. The card has selling_a_course set to true.\n\nThe category is saturated. Dozens of peptide trackers are compared on review sites. PeptidePal and Pep AI each have thousands of ratings. GLP-1 trackers are cheap or free, and a $60 plan (about £47) sits at the top of the price range. The memory shows 0 social pushes in the last 30 days and no graveyard match, so this theme is new to Scout. That does not make it uncrowded in the app market. Misha himself says there are hundreds of rivals.\n\nThe growth engine is the hard part. It means 5 to 10 TikTok accounts posting 2 to 3 times a day, plus a VA and a paid tool. That is a lot of hidden labour. The researcher also flagged UK regulatory risk around injectable peptides and App Store health-app rules. Apple can pull the app, and TikTok can ban accounts for spam. I did not run extra checks. The risk points come from the researcher's findings. I did not find a fresh gap.\n\nBiggest risk: the income is unverified and sits in a crowded category, and it depends on manual TikTok volume and the platform rules of Apple and TikTok.",
+    "findings": [
+      {
+        "claim": "The headline revenue comes from the creator's own claim and is reported by a Startup Finder post and Starter Story. It is not independently verified.",
+        "source_url": "https://www.startupfinder.co/posts/from-broke-college-student-to-50kmonth-app-founder-6otf",
+        "strength": "weak"
+      },
+      {
+        "claim": "An episode summary says $50K was 28-day revenue and that MRR was lower. Misha admits hundreds of peptide trackers exist.",
+        "source_url": "https://finance.biggo.com/podcast/ae010b23f566e07b",
+        "strength": "medium"
+      },
+      {
+        "claim": "The Starter Story channel also sells an iOS app ideas database, so the success story doubles as a funnel for a paid product.",
+        "source_url": "https://open.spotify.com/show/3l1BbvSEaqWEgiayczizh1",
+        "strength": "medium"
+      },
+      {
+        "claim": "The category is saturated: at least 30 peptide trackers are compared on review sites.",
+        "source_url": "https://kymatahealth.com/blog/best-peptide-tracker-apps-2026",
+        "strength": "medium"
+      },
+      {
+        "claim": "Incumbents have thousands of ratings, and annual prices run from $29.99 to $59.99. A free rival exists. Stackr's $60 is at the top of the range.",
+        "source_url": "https://aletheahealth.ai/best-peptide-tracker-apps",
+        "strength": "medium"
+      },
+      {
+        "claim": "GLP-1 trackers are available at $24.99 a year or $4.99 a month, which undercuts a $60 plan.",
+        "source_url": "https://apps.apple.com/us/app/glp-1-tracker-injections-log/id6747810242?l=ar",
+        "strength": "medium"
+      },
+      {
+        "claim": "One Glapp reviewer says they won't pay yearly iOS fees just to track shots, which shows price resistance.",
+        "source_url": "https://ca.trustpilot.com/review/glapp.io",
+        "strength": "medium"
+      },
+      {
+        "claim": "Rival complaints about data loss and dose-unit bugs are fixable, so any edge from reliability is easy for incumbents to copy.",
+        "source_url": "https://apps.apple.com/us/app/pep-ai-peptide-glp-1-tracker/id6758682710",
+        "strength": "medium"
+      },
+      {
+        "claim": "A second claimed success, Kris at over $100K a year through SEO, is also unverified.",
+        "source_url": "https://podcasts.apple.com/gb/podcast/starter-story/id1856101070",
+        "strength": "weak"
+      }
+    ],
+    "numbers": [
+      {
+        "name": "Claimed Stackr 28-day revenue (unverified)",
+        "low": 38000,
+        "high": 40000,
+        "unit": "GBP",
+        "confidence": "low",
+        "source_url": "https://finance.biggo.com/podcast/ae010b23f566e07b"
+      },
+      {
+        "name": "Stackr annual price",
+        "low": 46,
+        "high": 48,
+        "unit": "GBP per year",
+        "confidence": "medium",
+        "source_url": "https://www.startupfinder.co/posts/from-broke-college-student-to-50kmonth-app-founder-6otf"
+      },
+      {
+        "name": "Competitor annual prices",
+        "low": 19,
+        "high": 47,
+        "unit": "GBP per year",
+        "confidence": "medium",
+        "source_url": "https://aletheahealth.ai/best-peptide-tracker-apps"
+      },
+      {
+        "name": "PeptidePal US App Store ratings",
+        "low": 4700,
+        "high": 4924,
+        "unit": "ratings",
+        "confidence": "medium",
+        "source_url": "https://kymatahealth.com/blog/best-peptide-tracker-apps-2026"
+      },
+      {
+        "name": "Pep AI US App Store ratings",
+        "low": 3700,
+        "high": 4020,
+        "unit": "ratings",
+        "confidence": "medium",
+        "source_url": "https://optipin.app/best-peptide-tracker-app"
+      }
+    ],
+    "gaps": [
+      {
+        "gap": "Beginners want a simple reconstitution and dose helper. This is a feature request, not a proven unserved market, and rivals can add it.",
+        "evidence_url": "https://apps.apple.com/us/app/peptidepal-peptide-tracker/id6762102880"
+      }
+    ]
+  },
+  "economist": {
+    "summary": "This is a poor fit for a UK person with little time. The build is cheap but the business is not. A basic iOS tracker needs about 40 to 80 hours with Claude. Upfront cost is roughly £75 for an Apple Developer account (about £79 a year) plus a free RevenueCat tier. Running costs are near zero, because a local-first app has no API or hosting bill. Apple takes 15% under the Small Business Program, so £47 a year nets about £40 before tax. The researcher found the niche crowded: PeptidePal has about 4.9K ratings, Pep AI about 4K, and a free rival exists. Rivals charge $25 to $60 a year, so Stackr sits at the top of that range. Acquisition is the real cost. The claimed channel is TikTok slideshows on 5 to 10 accounts run by a VA, which is not hands-off and is not free. The earnings claims are unverified. They come from a source that also sells an app ideas database. Regulation adds risk, because peptides for injection outside medicine raise UK and App Store policy concerns. Income is linear with marketing effort, not residual, and churn is unknown. I could not verify Stackr's revenue, so the numbers below are my own estimates. Realistic revenue for a late solo entrant is a few hundred pounds a month at best, and often nothing.",
+    "findings": [
+      {
+        "claim": "The $50K figure is 28-day revenue, not steady monthly income, and MRR is lower. The creator admits hundreds of peptide trackers exist.",
+        "source_url": "https://finance.biggo.com/podcast/ae010b23f566e07b",
+        "strength": "medium"
+      },
+      {
+        "claim": "Incumbents have thousands of ratings and charge $29.99 to $59.99 a year, so demand is real but the market is taken.",
+        "source_url": "https://aletheahealth.ai/best-peptide-tracker-apps",
+        "strength": "medium"
+      },
+      {
+        "claim": "At least 30 peptide trackers are already compared on review sites, so the category is saturated.",
+        "source_url": "https://kymatahealth.com/blog/best-peptide-tracker-apps-2026",
+        "strength": "medium"
+      },
+      {
+        "claim": "GLP-1 only trackers undercut Stackr at $24.99 a year or $4.99 a month, and some are free.",
+        "source_url": "https://apps.apple.com/us/app/glp-1-tracker-injections-log/id6747810242?l=ar",
+        "strength": "medium"
+      },
+      {
+        "claim": "Rival complaints are data loss and dose-unit bugs. These are fixable, but incumbents can fix them too, so they give no lasting edge.",
+        "source_url": "https://apps.apple.com/us/app/pep-ai-peptide-glp-1-tracker/id6758682710",
+        "strength": "medium"
+      },
+      {
+        "claim": "Beginners ask for a reconstitution helper. It is a small feature gap, not a separate market.",
+        "source_url": "https://apps.apple.com/us/app/peptidepal-peptide-tracker/id6762102880",
+        "strength": "medium"
+      },
+      {
+        "claim": "The source channel sells an app ideas database, so the success story works partly as a sales funnel.",
+        "source_url": "https://open.spotify.com/show/3l1BbvSEaqWEgiayczizh1",
+        "strength": "medium"
+      },
+      {
+        "claim": "The headline earnings claim comes from the creator and a repost, with no independent proof.",
+        "source_url": "https://www.startupfinder.co/posts/from-broke-college-student-to-50kmonth-app-founder-6otf",
+        "strength": "weak"
+      }
+    ],
+    "numbers": [
+      {
+        "name": "build_cost",
+        "low": 75,
+        "high": 150,
+        "unit": "GBP (Apple developer fee plus domain and privacy page; my estimate)",
+        "confidence": "medium",
+        "source_url": "https://aletheahealth.ai/best-peptide-tracker-apps"
+      },
+      {
+        "name": "price",
+        "low": 19,
+        "high": 47,
+        "unit": "GBP per year (competitor range $24.99 to $59.99)",
+        "confidence": "medium",
+        "source_url": "https://aletheahealth.ai/best-peptide-tracker-apps"
+      },
+      {
+        "name": "unit_cost",
+        "low": 0,
+        "high": 2,
+        "unit": "GBP per user per year (local-first app, no AI API; my estimate)",
+        "confidence": "low",
+        "source_url": "https://aletheahealth.ai/best-peptide-tracker-apps"
+      },
+      {
+        "name": "margin_pct",
+        "low": 80,
+        "high": 85,
+        "unit": "percent after Apple 15% to 30% and RevenueCat free tier, before ads and tax",
+        "confidence": "medium",
+        "source_url": "https://aletheahealth.ai/best-peptide-tracker-apps"
+      },
+      {
+        "name": "weekly_hours",
+        "low": 5,
+        "high": 25,
+        "unit": "hours per week (low if no marketing, high if posting TikTok; 10 to 100 customers is similar, support grows)",
+        "confidence": "low",
+        "source_url": "https://finance.biggo.com/podcast/ae010b23f566e07b"
+      },
+      {
+        "name": "monthly_revenue_at_realistic_volume",
+        "low": 0,
+        "high": 400,
+        "unit": "GBP per month for a late solo entrant (my guess, not sourced)",
+        "confidence": "low",
+        "source_url": "https://kymatahealth.com/blog/best-peptide-tracker-apps-2026"
+      }
+    ],
+    "gaps": [
+      {
+        "gap": "Beginners want a simple dose and reconstitution helper. Rivals have bugs here. It is a feature gap, not proof of a large unmet market.",
+        "evidence_url": "https://apps.apple.com/us/app/peptidepal-peptide-tracker/id6762102880"
+      },
+      {
+        "gap": "Paying users complain about data loss and trust in Pep AI. Incumbents could fix this quickly.",
+        "evidence_url": "https://apps.apple.com/us/app/pep-ai-peptide-glp-1-tracker/id6758682710"
+      }
+    ]
+  }
+}

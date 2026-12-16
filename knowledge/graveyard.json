@@ -71,5 +71,14 @@
       }
     ],
     "killed": "2026-12-16T12:13:02+00:00"
+  },
+  {
+    "id": "014",
+    "title": "Stackr peptide tracker app for GLP-1 users",
+    "theme": "ai-built health tracker apps",
+    "type": "ai-digital",
+    "reason": "Skip it: people do pay for peptide and GLP-1 trackers, but the category is saturated, being undercut on price, and growth depends on a labour-heavy TikTok engine.",
+    "rules": [],
+    "killed": "2026-12-16T16:50:14+00:00"
   }
 ]

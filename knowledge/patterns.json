@@ -1,5 +1,7 @@
 {
-  "good": [],
+  "good": [
+    "Review complaints about bugs, lost data and dose-unit errors can signal a reliability wedge in crowded health app categories."
+  ],
   "bad": [
     "Free Claude Code trading kits and GitHub rules already cover the same ground, so a paid blueprint adds no edge.",
     "Simulated-only trading results sold to beginners carry FCA financial promotion and reputation risk in the UK.",
@@ -10,7 +12,9 @@
     "Simulated-only trading results used to pitch beginners in the UK carry FCA financial promotion risk on top of weak demand.",
     "Free trading-bot blueprints as lead magnets lead to audience growth, not income, and no buyers are shown.",
     "Free expected-move and IV range calculators already built into TradingView and free scripts leave no edge for a paid range tool.",
-    "Win-rate claims of 90% or 100% on range or volatility tools do not fit the maths, so they cannot be defended to buyers or regulators."
+    "Win-rate claims of 90% or 100% on range or volatility tools do not fit the maths, so they cannot be defended to buyers or regulators.",
+    "Peptide and GLP-1 tracker niche is saturated, with thousands of ratings on top rivals and cheap or free alternatives undercutting $25-60 annual pricing.",
+    "Growth via many TikTok accounts run by a VA is hidden labour, not passive income, and it carries platform ban risk."
   ],
   "ugly": [
     "Comment-to-receive funnel selling a course-style blueprint, with no earnings proof and an 'AI trader' pitch built on simulated trades.",
@@ -19,6 +23,8 @@
     "Second-hand '$90 to $14,220 in a week' earnings claim used to sell an AI trading pitch, with no verifiable proof.",
     "Free comment-to-DM trading blueprint funnelling to paid offers, with no earnings proof and simulated-only results pitched to beginners.",
     "Comment-to-get-a-free-guide funnel used to sell trading software with unverifiable 100% win-rate dashboards and inconsistent P&L figures.",
-    "Trading software sold with a 90% inside-the-range claim that misstates a 1-sigma range, which covers about 68% of outcomes."
+    "Trading software sold with a 90% inside-the-range claim that misstates a 1-sigma range, which covers about 68% of outcomes.",
+    "Revenue claims come from a creator story that also sells an app ideas database, so the story works as a sales funnel.",
+    "Earnings figures mix 28-day revenue with MRR, and the app's own numbers were never checked."
   ]
 }

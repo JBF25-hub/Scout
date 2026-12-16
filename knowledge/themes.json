@@ -56,5 +56,22 @@
     "types": [
       "ai-digital"
     ]
+  },
+  "ai-built health tracker apps": {
+    "first_seen": "2026-12-16T16:50:14+00:00",
+    "dates": [
+      "2026-12-16T16:50:14+00:00"
+    ],
+    "ideas": [
+      "014"
+    ],
+    "scores": [
+      48
+    ],
+    "last_seen": "2026-12-16T16:50:14+00:00",
+    "direction": "flat",
+    "types": [
+      "ai-digital"
+    ]
   }
 }

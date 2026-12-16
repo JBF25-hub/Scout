@@ -1,0 +1,29 @@
+{
+  "title": "Stackr peptide tracker app for GLP-1 users",
+  "type": "ai-digital",
+  "summary": "Stackr is a simple peptide and GLP-1 tracker app sold on the App Store at $60 per year, built as a cleaner alternative to bloated peptide apps like PepAI and PeptidePal. The creator says he built it in about a week with Claude writing most of the code, then markets it through AI-generated TikTok slideshows posted across many accounts. The source is a Starter Story caption about a creator named Misha; the video was not downloaded, so the claims are unverified.",
+  "claimed_model": "Paid subscription: $60 yearly plan on the App Store, with RevenueCat expedited payouts; marketing via TikTok slideshows posted 2-3x daily per account, scaled to 5-10 accounts managed by a VA with DoubleSpeed AI.",
+  "claimed_earnings": "About $50K revenue over 28 days, about 400 new users a day, about $23K MRR",
+  "what_ai_does": "Claude wrote most of the app code; AI tool DoubleSpeed AI is used to scale TikTok slideshow posting. The slideshow content itself is not described as AI-generated beyond that.",
+  "who_pays": "IOS users interested in tracking peptides or GLP-1 medication, paying the $60 yearly App Store subscription.",
+  "selling_a_course": true,
+  "keywords": [
+    "peptide tracker app",
+    "GLP-1 tracking app",
+    "AI app builder Claude",
+    "TikTok slideshow marketing",
+    "RevenueCat subscriptions",
+    "App Store micro saas",
+    "DoubleSpeed AI",
+    "indie app founder"
+  ],
+  "theme": "ai-built health tracker apps",
+  "duplicate_of": null,
+  "usable": true,
+  "id": "014",
+  "source": "telegram",
+  "link": "https://www.instagram.com/share/DuK7yaZ6b",
+  "creator": "Starter Story",
+  "views": null,
+  "video_downloaded": false
+}
