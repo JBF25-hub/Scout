@@ -120,5 +120,27 @@
       }
     ],
     "killed": "2026-12-18T14:03:07+00:00"
+  },
+  {
+    "id": "019",
+    "title": "Reddit intent scraping cold email outreach service",
+    "theme": "reddit intent lead generation",
+    "type": "service",
+    "reason": "Avoid: this is a commodity data feed with a terms-of-service problem, sold as an agency job with no proven buyers and a course seller's earnings claim.",
+    "rules": [
+      {
+        "rule_id": "course_seller",
+        "reason": "The card marks the creator as selling a course, and the $51,000 a month claim has no supporting evidence, so the visible income is the course rather than the service."
+      },
+      {
+        "rule_id": "deceptive",
+        "reason": "The model depends on scraping Reddit for commercial use, which Reddit's User Agreement and Responsible Builder Policy forbid without written consent (E6, E7)."
+      },
+      {
+        "rule_id": "your_time",
+        "reason": "Reading posts, judging fit, writing emails and handling clients is estimated at 5 to 8 hours a week at 10 clients and 25 to 40 at 100, above the 5-hour limit (E34, E35)."
+      }
+    ],
+    "killed": "2026-12-18T14:25:20+00:00"
   }
 ]

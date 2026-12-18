@@ -1,0 +1,439 @@
+{
+  "kill_checks": [
+    {
+      "rule_id": "course_seller",
+      "hit": true,
+      "reason": "The card marks the creator as selling a course, and the $51,000 a month claim has no supporting evidence, so the visible income is the course rather than the service."
+    },
+    {
+      "rule_id": "deceptive",
+      "hit": true,
+      "reason": "The model depends on scraping Reddit for commercial use, which Reddit's User Agreement and Responsible Builder Policy forbid without written consent (E6, E7)."
+    },
+    {
+      "rule_id": "your_time",
+      "hit": true,
+      "reason": "Reading posts, judging fit, writing emails and handling clients is estimated at 5 to 8 hours a week at 10 clients and 25 to 40 at 100, above the 5-hour limit (E34, E35)."
+    },
+    {
+      "rule_id": "no_buyers",
+      "hit": false,
+      "reason": "People do pay for something very close, namely Reddit intent monitoring tools and lead feeds, even though no buyers of a done-for-you service were found (E2, E3, E4)."
+    },
+    {
+      "rule_id": "illegal",
+      "hit": false,
+      "reason": "PECR and GDPR concerns about emailing strangers were raised but not researched, so illegality is not clearly shown by the evidence."
+    }
+  ],
+  "scores": {
+    "demand_evidence": {
+      "score": 3,
+      "why": "Buyers pay for cheap Reddit monitoring tools and raw leads, but nothing shows businesses paying for this as an outreach service, and the earnings claim is unproven.",
+      "evidence_ids": [
+        "E2",
+        "E3",
+        "E4",
+        "E11",
+        "E36"
+      ]
+    },
+    "competition_gap": {
+      "score": 2,
+      "why": "A crowded, price-cut category with tools from £7 to £40 a month and a $54 lifetime deal, so a service has no room to charge a premium.",
+      "evidence_ids": [
+        "E1",
+        "E3",
+        "E14",
+        "E15",
+        "E23"
+      ]
+    },
+    "claude_advantage": {
+      "score": 3,
+      "why": "AI can draft replies, but existing tools already do this cheaply, and the cold email step adds manual judgement and deliverability work.",
+      "evidence_ids": [
+        "E2",
+        "E9",
+        "E10",
+        "E24"
+      ]
+    },
+    "unit_economics": {
+      "score": 2,
+      "why": "Costs are tiny but raw leads sell for £1.30 to £20 per 1,000, so any fee is undercut and revenue is a guess of £0 to £500 a month.",
+      "evidence_ids": [
+        "E4",
+        "E12",
+        "E26",
+        "E36"
+      ]
+    },
+    "residual_scalability": {
+      "score": 1,
+      "why": "Agency work scales linearly with clients, from about 5 to 8 hours a week at 10 clients to 25 to 40 at 100.",
+      "evidence_ids": [
+        "E34",
+        "E35"
+      ]
+    },
+    "build_cost_time": {
+      "score": 8,
+      "why": "A monitoring subscription plus an email account costs roughly £20 to £60 and a few evenings to set up.",
+      "evidence_ids": [
+        "E31"
+      ]
+    },
+    "risk_platform": {
+      "score": 1,
+      "why": "Reddit bars scraping and commercial use without consent, GummySearch closed over data economics, and cold email carries spam and likely PECR exposure.",
+      "evidence_ids": [
+        "E5",
+        "E6",
+        "E7",
+        "E10",
+        "E17"
+      ]
+    }
+  },
+  "one_liner": "Avoid: this is a commodity data feed with a terms-of-service problem, sold as an agency job with no proven buyers and a course seller's earnings claim.",
+  "best_angle": "none",
+  "build_cost_gbp": {
+    "low": 20,
+    "high": 60
+  },
+  "monthly_upside_gbp": {
+    "low": 0,
+    "high": 500
+  },
+  "weekly_hours": {
+    "low": 5,
+    "high": 8
+  },
+  "months_to_first_sale": {
+    "low": 2,
+    "high": 6
+  },
+  "confidence": "high",
+  "what_would_change_my_mind": "Evidence of several UK businesses currently paying a recurring fee of £200 or more a month for done-for-you Reddit intent outreach, delivered through Reddit's approved API without scraping or cold emailing strangers.",
+  "next_step": "Spend an hour searching Upwork, Reddit and LinkedIn for businesses posting paid requests for Reddit lead generation services; if fewer than five recent paid requests turn up, drop the idea.",
+  "kill_hits": [
+    {
+      "rule_id": "course_seller",
+      "reason": "The card marks the creator as selling a course, and the $51,000 a month claim has no supporting evidence, so the visible income is the course rather than the service."
+    },
+    {
+      "rule_id": "deceptive",
+      "reason": "The model depends on scraping Reddit for commercial use, which Reddit's User Agreement and Responsible Builder Policy forbid without written consent (E6, E7)."
+    },
+    {
+      "rule_id": "your_time",
+      "reason": "Reading posts, judging fit, writing emails and handling clients is estimated at 5 to 8 hours a week at 10 clients and 25 to 40 at 100, above the 5-hour limit (E34, E35)."
+    }
+  ],
+  "score": 28,
+  "verdict": "Kill",
+  "evidence": [
+    {
+      "id": "E1",
+      "from": "researcher",
+      "claim": "Many cheap Reddit buying-intent monitoring SaaS tools exist, from about $19 to $49 a month, so the scraping and scoring part is a commodity.",
+      "source_url": "https://bestreddit.tools/category/lead-generation-ai-engagement",
+      "strength": "strong"
+    },
+    {
+      "id": "E2",
+      "from": "researcher",
+      "claim": "IntentLoom pricing: Starter $19, Growth $29, Agency $59 a month, with AI reply drafts.",
+      "source_url": "https://intentloom.com/",
+      "strength": "strong"
+    },
+    {
+      "id": "E3",
+      "from": "researcher",
+      "claim": "Heardley sells Reddit lead discovery at $9 a month or $54 lifetime. Price pressure is severe.",
+      "source_url": "https://heardley.com/",
+      "strength": "strong"
+    },
+    {
+      "id": "E4",
+      "from": "researcher",
+      "claim": "Apify actors sell Reddit buying-intent leads at $1.67 to $25 per 1,000 leads, which sets a very low price for raw leads.",
+      "source_url": "https://apify.com/xtracto/reddit-intent-monitor",
+      "strength": "strong"
+    },
+    {
+      "id": "E5",
+      "from": "researcher",
+      "claim": "GummySearch, a profitable Reddit tool with tens of thousands of users, shut down because Reddit data economics stopped working. This is a graveyard signal.",
+      "source_url": "https://leddit.app/",
+      "strength": "medium"
+    },
+    {
+      "id": "E6",
+      "from": "researcher",
+      "claim": "Reddit's User Agreement bars scraping without written consent. Commercial use needs a contract with no published price.",
+      "source_url": "https://dev.to/thirdwatch/reddit-api-pricing-in-2026-free-tier-limits-and-shutdown-1epn",
+      "strength": "strong"
+    },
+    {
+      "id": "E7",
+      "from": "researcher",
+      "claim": "Reddit's Responsible Builder Policy forbids selling or commercialising Reddit data without written approval, including scraping.",
+      "source_url": "https://support.reddithelp.com/hc/en-us/articles/42728983564564-Responsible-Builder-Policy",
+      "strength": "strong"
+    },
+    {
+      "id": "E8",
+      "from": "researcher",
+      "claim": "Commercial Reddit data licences are reported to start around $12,000 a month, which is a single secondary-source claim.",
+      "source_url": "https://prowlo.com/blog/reddit-data-api",
+      "strength": "weak"
+    },
+    {
+      "id": "E9",
+      "from": "researcher",
+      "claim": "The existing tools draft replies for you to post yourself and say they do not send DMs. The market leans to public replies, not cold email.",
+      "source_url": "https://www.getleadintent.com/",
+      "strength": "medium"
+    },
+    {
+      "id": "E10",
+      "from": "researcher",
+      "claim": "Cold email is generally seen as spam-prone and needs good deliverability. Recipients report it as spam if it is not worth reading.",
+      "source_url": "https://tomba.io/blog/cold-email-reddit",
+      "strength": "weak"
+    },
+    {
+      "id": "E11",
+      "from": "researcher",
+      "kind": "number",
+      "name": "Reddit lead monitoring SaaS monthly price",
+      "low": 7,
+      "high": 40,
+      "unit": "GBP per month",
+      "confidence": "high",
+      "source_url": "https://okara.ai/blog/best-tools-for-reddit-keyword-monitoring"
+    },
+    {
+      "id": "E12",
+      "from": "researcher",
+      "kind": "number",
+      "name": "Raw Reddit intent leads from Apify actors",
+      "low": 1.3,
+      "high": 20,
+      "unit": "GBP per 1,000 leads",
+      "confidence": "high",
+      "source_url": "https://apify.com/cherubic_snipefish/reddit-buying-intent-lead-monitor"
+    },
+    {
+      "id": "E13",
+      "from": "researcher",
+      "kind": "number",
+      "name": "Reported commercial Reddit data licence cost (unverified)",
+      "low": 9500,
+      "high": 9500,
+      "unit": "GBP per month",
+      "confidence": "low",
+      "source_url": "https://prowlo.com/blog/reddit-data-api"
+    },
+    {
+      "id": "E14",
+      "from": "sceptic",
+      "claim": "Cheap Reddit intent monitoring tools are a commodity, so a service built on the same scraping has no price headroom.",
+      "source_url": "https://bestreddit.tools/category/lead-generation-ai-engagement",
+      "strength": "strong"
+    },
+    {
+      "id": "E15",
+      "from": "sceptic",
+      "claim": "Heardley sells Reddit lead discovery at $9 a month or $54 lifetime, which undercuts any agency fee.",
+      "source_url": "https://heardley.com/",
+      "strength": "strong"
+    },
+    {
+      "id": "E16",
+      "from": "sceptic",
+      "claim": "Apify actors sell Reddit buying-intent leads at $1.67 to $25 per 1,000, so raw leads are nearly free.",
+      "source_url": "https://apify.com/xtracto/reddit-intent-monitor",
+      "strength": "strong"
+    },
+    {
+      "id": "E17",
+      "from": "sceptic",
+      "claim": "Reddit's Responsible Builder Policy forbids commercialising Reddit data without written approval, which puts the whole service at platform risk.",
+      "source_url": "https://support.reddithelp.com/hc/en-us/articles/42728983564564-Responsible-Builder-Policy",
+      "strength": "strong"
+    },
+    {
+      "id": "E18",
+      "from": "sceptic",
+      "claim": "Existing tools draft public replies and do not send DMs, so the market favours on-platform replies over cold email.",
+      "source_url": "https://www.getleadintent.com/",
+      "strength": "medium"
+    },
+    {
+      "id": "E19",
+      "from": "sceptic",
+      "claim": "A commercial Reddit data licence reportedly costs about $12,000 a month. This is a single secondary source.",
+      "source_url": "https://prowlo.com/blog/reddit-data-api",
+      "strength": "weak"
+    },
+    {
+      "id": "E20",
+      "from": "sceptic",
+      "kind": "number",
+      "name": "Reddit lead monitoring SaaS monthly price",
+      "low": 7,
+      "high": 40,
+      "unit": "GBP per month",
+      "confidence": "high",
+      "source_url": "https://okara.ai/blog/best-tools-for-reddit-keyword-monitoring"
+    },
+    {
+      "id": "E21",
+      "from": "sceptic",
+      "kind": "number",
+      "name": "Raw Reddit intent leads from Apify actors",
+      "low": 1.3,
+      "high": 20,
+      "unit": "GBP per 1,000 leads",
+      "confidence": "high",
+      "source_url": "https://apify.com/cherubic_snipefish/reddit-buying-intent-lead-monitor"
+    },
+    {
+      "id": "E22",
+      "from": "sceptic",
+      "kind": "number",
+      "name": "Reported commercial Reddit data licence (unverified)",
+      "low": 9500,
+      "high": 9500,
+      "unit": "GBP per month",
+      "confidence": "low",
+      "source_url": "https://prowlo.com/blog/reddit-data-api"
+    },
+    {
+      "id": "E23",
+      "from": "economist",
+      "claim": "Reddit buying-intent monitoring is a commodity, with many tools at about $19 to $49 a month.",
+      "source_url": "https://bestreddit.tools/category/lead-generation-ai-engagement",
+      "strength": "strong"
+    },
+    {
+      "id": "E24",
+      "from": "economist",
+      "claim": "IntentLoom charges $19, $29 and $59 a month and drafts replies for the user to post.",
+      "source_url": "https://intentloom.com/",
+      "strength": "strong"
+    },
+    {
+      "id": "E25",
+      "from": "economist",
+      "claim": "Heardley sells Reddit lead discovery at $9 a month or $54 lifetime, so price pressure is severe.",
+      "source_url": "https://heardley.com/",
+      "strength": "strong"
+    },
+    {
+      "id": "E26",
+      "from": "economist",
+      "claim": "Apify actors sell Reddit intent leads at $1.67 to $25 per 1,000, which caps what raw leads are worth.",
+      "source_url": "https://apify.com/xtracto/reddit-intent-monitor",
+      "strength": "strong"
+    },
+    {
+      "id": "E27",
+      "from": "economist",
+      "claim": "Reddit's builder policy forbids commercialising Reddit data, including scraping, without written approval.",
+      "source_url": "https://support.reddithelp.com/hc/en-us/articles/42728983564564-Responsible-Builder-Policy",
+      "strength": "strong"
+    },
+    {
+      "id": "E28",
+      "from": "economist",
+      "claim": "GummySearch shut down because Reddit data economics stopped working. This is a graveyard signal.",
+      "source_url": "https://leddit.app/",
+      "strength": "medium"
+    },
+    {
+      "id": "E29",
+      "from": "economist",
+      "claim": "Existing tools lean to public replies and do not send DMs, so the market does not favour cold email.",
+      "source_url": "https://www.getleadintent.com/",
+      "strength": "medium"
+    },
+    {
+      "id": "E30",
+      "from": "economist",
+      "claim": "Commercial Reddit licences reportedly start near $12,000 a month. This is a single secondary source.",
+      "source_url": "https://prowlo.com/blog/reddit-data-api",
+      "strength": "weak"
+    },
+    {
+      "id": "E31",
+      "from": "economist",
+      "kind": "number",
+      "name": "build_cost",
+      "low": 20,
+      "high": 60,
+      "unit": "GBP upfront (one monitoring tool plus email setup, my estimate)",
+      "confidence": "low",
+      "source_url": "https://intentloom.com/"
+    },
+    {
+      "id": "E32",
+      "from": "economist",
+      "kind": "number",
+      "name": "price (competitor monitoring tools)",
+      "low": 7,
+      "high": 40,
+      "unit": "GBP per month",
+      "confidence": "high",
+      "source_url": "https://okara.ai/blog/best-tools-for-reddit-keyword-monitoring"
+    },
+    {
+      "id": "E33",
+      "from": "economist",
+      "kind": "number",
+      "name": "unit_cost (raw leads)",
+      "low": 1.3,
+      "high": 20,
+      "unit": "GBP per 1,000 leads",
+      "confidence": "high",
+      "source_url": "https://apify.com/cherubic_snipefish/reddit-buying-intent-lead-monitor"
+    },
+    {
+      "id": "E34",
+      "from": "economist",
+      "kind": "number",
+      "name": "weekly_hours at 10 clients",
+      "low": 5,
+      "high": 8,
+      "unit": "hours per week (estimate)",
+      "confidence": "low",
+      "source_url": "https://www.getleadintent.com/"
+    },
+    {
+      "id": "E35",
+      "from": "economist",
+      "kind": "number",
+      "name": "weekly_hours at 100 clients",
+      "low": 25,
+      "high": 40,
+      "unit": "hours per week (estimate)",
+      "confidence": "low",
+      "source_url": "https://www.getleadintent.com/"
+    },
+    {
+      "id": "E36",
+      "from": "economist",
+      "kind": "number",
+      "name": "monthly_revenue_at_realistic_volume",
+      "low": 0,
+      "high": 500,
+      "unit": "GBP per month (guess, no buyer evidence)",
+      "confidence": "low",
+      "source_url": "https://heardley.com/"
+    }
+  ],
+  "unsourced_dropped": 3
+}

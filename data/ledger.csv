@@ -63,3 +63,9 @@ timestamp,idea_id,kind,model,amount_usd,note
 2026-12-18T14:03:04+00:00,017,assess:judge,claude-opus-5-5,0.0919,judge
 2026-12-18T14:03:06+00:00,017,assess:theme,claude-haiku-5-5,0.0005,theme
 2026-12-18T14:03:07+00:00,018,assess:theme,claude-haiku-5-5,0.0006,theme
+2026-12-18T14:24:33+00:00,019,assess:intake,claude-haiku-5-5,0.0009,intake
+2026-12-18T14:24:47+00:00,019,assess:researcher,claude-sonnet-5-5,0.1281,researcher
+2026-12-18T14:24:56+00:00,019,assess:sceptic,claude-sonnet-5-5,0.0324,sceptic
+2026-12-18T14:24:58+00:00,019,assess:economist,claude-sonnet-5-5,0.0359,economist
+2026-12-18T14:25:16+00:00,019,assess:judge,claude-opus-5-5,0.0807,judge
+2026-12-18T14:25:20+00:00,019,assess:theme,claude-haiku-5-5,0.0008,theme

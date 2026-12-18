@@ -227,5 +227,21 @@
     "cost_usd": 0.277,
     "one_liner": "Do not build this: Shorts pay about £20 to £80 per million views, the claimed earnings need billions of views, and YouTube's reused-content rules can demonetise the whole channel.",
     "shadow": false
+  },
+  {
+    "id": "019",
+    "status": "assessed",
+    "received": "2026-12-18T14:24:22+00:00",
+    "source": "telegram",
+    "reply_to": 64,
+    "title": "Reddit intent scraping cold email outreach service",
+    "type": "service",
+    "theme": "reddit intent lead generation",
+    "assessed": "2026-12-18T14:25:20+00:00",
+    "verdict": "Kill",
+    "score": 28,
+    "cost_usd": 0.279,
+    "one_liner": "Avoid: this is a commodity data feed with a terms-of-service problem, sold as an agency job with no proven buyers and a course seller's earnings claim.",
+    "shadow": false
   }
 ]
