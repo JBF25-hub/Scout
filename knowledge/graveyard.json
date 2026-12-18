@@ -80,5 +80,23 @@
     "reason": "Skip it: people do pay for peptide and GLP-1 trackers, but the category is saturated, being undercut on price, and growth depends on a labour-heavy TikTok engine.",
     "rules": [],
     "killed": "2026-12-16T16:50:14+00:00"
+  },
+  {
+    "id": "017",
+    "title": "AI-generated Airbnb tour videos for hosts",
+    "theme": "ai airbnb listing videos",
+    "type": "service",
+    "reason": "Do not build this: hosts can get the same AI video free or for a few pounds, rivals already sell it done-for-you at under half the pitched price, and the pitch is a course funnel.",
+    "rules": [
+      {
+        "rule_id": "course_seller",
+        "reason": "The card flags a comment-to-receive guide, and the same $500 to $2,500 offer is sold as a course-style system, so the creator's money likely comes from the funnel rather than from video sales (E21, E35)."
+      },
+      {
+        "rule_id": "your_time",
+        "reason": "Every sale needs a cold sales conversation plus delivery and revisions, which the economist puts at 6 to 10 hours a week at only 10 customers a month (E40)."
+      }
+    ],
+    "killed": "2026-12-18T14:03:06+00:00"
   }
 ]

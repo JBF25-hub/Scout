@@ -73,5 +73,22 @@
     "types": [
       "ai-digital"
     ]
+  },
+  "ai airbnb listing videos": {
+    "first_seen": "2026-12-18T14:03:06+00:00",
+    "dates": [
+      "2026-12-18T14:03:06+00:00"
+    ],
+    "ideas": [
+      "017"
+    ],
+    "scores": [
+      40
+    ],
+    "last_seen": "2026-12-18T14:03:06+00:00",
+    "direction": "flat",
+    "types": [
+      "service"
+    ]
   }
 }

@@ -195,5 +195,21 @@
     "title": "Unidentified business idea, no source material",
     "type": "ai-digital",
     "theme": "unidentified"
+  },
+  {
+    "id": "017",
+    "status": "assessed",
+    "received": "2026-12-18T14:01:57+00:00",
+    "source": "telegram",
+    "reply_to": 58,
+    "title": "AI-generated Airbnb tour videos for hosts",
+    "type": "service",
+    "theme": "ai airbnb listing videos",
+    "assessed": "2026-12-18T14:03:06+00:00",
+    "verdict": "Kill",
+    "score": 40,
+    "cost_usd": 0.264,
+    "one_liner": "Do not build this: hosts can get the same AI video free or for a few pounds, rivals already sell it done-for-you at under half the pitched price, and the pitch is a course funnel.",
+    "shadow": false
   }
 ]

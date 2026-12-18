@@ -1,0 +1,27 @@
+{
+  "title": "AI-generated Airbnb tour videos for hosts",
+  "type": "service",
+  "summary": "The creator proposes making walkthrough videos of high-end Airbnb listings from the listing's photos using Claude with an MCP connector, then messaging the host to sell the video for $500 to $1000. The pitch is that hosts lack video because it normally needs a drone, an operator and half a day on site. The idea is pitched alongside a comment-to-receive guide.",
+  "claimed_model": "Message Airbnb hosts through the listing and sell an AI-made video tour for $500 to $1000 each, done twice a day.",
+  "claimed_earnings": "$500 to $1000 per video; about $28,000 if two are sold daily for 28 days.",
+  "what_ai_does": "Generates the video tour from the listing's screenshotted or saved photos via Claude plus an MCP connector and a pasted prompt.",
+  "who_pays": "Airbnb hosts of high-end listings who want a video tour.",
+  "selling_a_course": true,
+  "keywords": [
+    "airbnb video tour",
+    "ai video generation",
+    "airbnb host services",
+    "claude mcp",
+    "property video marketing",
+    "done for you video"
+  ],
+  "theme": "ai airbnb listing videos",
+  "duplicate_of": null,
+  "usable": true,
+  "id": "017",
+  "source": "telegram",
+  "link": "https://www.instagram.com/share/EVhlB6-b3",
+  "creator": "Quentin | AI & Marketing",
+  "views": null,
+  "video_downloaded": true
+}

@@ -1,0 +1,495 @@
+{
+  "kill_checks": [
+    {
+      "rule_id": "course_seller",
+      "hit": true,
+      "reason": "The card flags a comment-to-receive guide, and the same $500 to $2,500 offer is sold as a course-style system, so the creator's money likely comes from the funnel rather than from video sales (E21, E35)."
+    },
+    {
+      "rule_id": "deceptive",
+      "hit": false,
+      "reason": "Cold-messaging hosts through Airbnb and reusing their photos without permission may breach Airbnb's rules and copyright, but no evidence confirms it, so this is a risk rather than a clear hit."
+    },
+    {
+      "rule_id": "your_time",
+      "hit": true,
+      "reason": "Every sale needs a cold sales conversation plus delivery and revisions, which the economist puts at 6 to 10 hours a week at only 10 customers a month (E40)."
+    },
+    {
+      "rule_id": "no_buyers",
+      "hit": false,
+      "reason": "Done-for-you rivals sell the same photo-to-video service at $249 to $300 per listing and self-serve tools sell it cheaply, so something very close is paid for today (E4, E5, E1)."
+    },
+    {
+      "rule_id": "illegal",
+      "hit": false,
+      "reason": "Making marketing videos needs no licence, though UK data protection rules apply to cold outreach."
+    }
+  ],
+  "scores": {
+    "demand_evidence": {
+      "score": 4,
+      "why": "Rivals price done-for-you AI tours at $249 to $300 and self-serve tools exist, which shows some paid demand. There is no buyer evidence at $500 to $1000, and the only source for that price is a course funnel.",
+      "evidence_ids": [
+        "E4",
+        "E5",
+        "E1",
+        "E2",
+        "E9",
+        "E21"
+      ]
+    },
+    "competition_gap": {
+      "score": 2,
+      "why": "The category is flooded. Self-serve tools charge £0.50 to £27, with a free first video. Done-for-you agencies charge about £195 to £240, and HeyGen and other large vendors target hosts directly.",
+      "evidence_ids": [
+        "E1",
+        "E2",
+        "E3",
+        "E7",
+        "E15",
+        "E17",
+        "E19",
+        "E23",
+        "E24"
+      ]
+    },
+    "claude_advantage": {
+      "score": 5,
+      "why": "Turning photos into a video is fully automatable. That is exactly why it is commoditised, and the hard parts (outreach, closing, revisions) do not automate well.",
+      "evidence_ids": [
+        "E2",
+        "E3",
+        "E38",
+        "E41"
+      ]
+    },
+    "unit_economics": {
+      "score": 4,
+      "why": "Tool cost per video is a few pounds, so gross margin is high. The realistic price is £150 to £240, not £395 to £790, and each sale needs costly cold acquisition against free alternatives.",
+      "evidence_ids": [
+        "E37",
+        "E38",
+        "E39",
+        "E14",
+        "E28",
+        "E42"
+      ]
+    },
+    "residual_scalability": {
+      "score": 1,
+      "why": "This is one-off project work. Each sale needs fresh outreach, so income stops when the owner stops, and 100 customers a month means 40 to 60 hours a week.",
+      "evidence_ids": [
+        "E40",
+        "E41",
+        "E42"
+      ]
+    },
+    "build_cost_time": {
+      "score": 9,
+      "why": "Setup is a video tool, a template and a payment link, under £50 and a weekend.",
+      "evidence_ids": [
+        "E36"
+      ]
+    },
+    "risk_platform": {
+      "score": 3,
+      "why": "Standard Airbnb listings cannot hold video, which weakens the value pitch. Outreach through Airbnb messaging may breach its off-platform rules. The model also depends on third-party AI video tools' pricing.",
+      "evidence_ids": [
+        "E8",
+        "E20",
+        "E34"
+      ]
+    }
+  },
+  "one_liner": "Do not build this: hosts can get the same AI video free or for a few pounds, rivals already sell it done-for-you at under half the pitched price, and the pitch is a course funnel.",
+  "best_angle": "Batch branded video packs for UK short-let management companies with 10+ properties, for their direct-booking sites and Instagram, at about £150 per listing or a monthly retainer. This is thinly evidenced and likely only a side earner.",
+  "build_cost_gbp": {
+    "low": 0,
+    "high": 50
+  },
+  "monthly_upside_gbp": {
+    "low": 0,
+    "high": 750
+  },
+  "weekly_hours": {
+    "low": 5,
+    "high": 10
+  },
+  "months_to_first_sale": {
+    "low": 1,
+    "high": 3
+  },
+  "confidence": "high",
+  "what_would_change_my_mind": "Evidence of multi-property managers paying £150+ per listing on a repeat or retainer basis for AI tours, despite free self-serve tools being available.",
+  "next_step": "Email 20 UK short-let management companies through their own websites, not Airbnb messaging. Offer one free sample video made from their public listing, then a 10-listing pack at £150 each. Kill the idea if no paid order arrives within two weeks.",
+  "kill_hits": [
+    {
+      "rule_id": "course_seller",
+      "reason": "The card flags a comment-to-receive guide, and the same $500 to $2,500 offer is sold as a course-style system, so the creator's money likely comes from the funnel rather than from video sales (E21, E35)."
+    },
+    {
+      "rule_id": "your_time",
+      "reason": "Every sale needs a cold sales conversation plus delivery and revisions, which the economist puts at 6 to 10 hours a week at only 10 customers a month (E40)."
+    }
+  ],
+  "score": 40,
+  "verdict": "Kill",
+  "evidence": [
+    {
+      "id": "E1",
+      "from": "researcher",
+      "claim": "roomtour.ai sells AI Airbnb room tours from photos for $24 (15s) and $34 (30s), one-off, no subscription.",
+      "source_url": "https://roomtour.ai/",
+      "strength": "strong"
+    },
+    {
+      "id": "E2",
+      "from": "researcher",
+      "claim": "videotour.ai gives the first Airbnb video free, then about $2.90 per video, and cites pro production at $200 to $500.",
+      "source_url": "https://videotour.ai/airbnb-video-tour",
+      "strength": "strong"
+    },
+    {
+      "id": "E3",
+      "from": "researcher",
+      "claim": "ClipNList sells Airbnb photo-to-video tours from $0.70 per video.",
+      "source_url": "https://www.clipnlist.com/for-property-owners",
+      "strength": "medium"
+    },
+    {
+      "id": "E4",
+      "from": "researcher",
+      "claim": "Done-for-you rivals using the same method charge from $249 to $299 per listing (Airbnbpreneurs).",
+      "source_url": "https://airbnbpreneurs.com/",
+      "strength": "strong"
+    },
+    {
+      "id": "E5",
+      "from": "researcher",
+      "claim": "Abiroot delivers an AI property tour from listing photos or an Airbnb link in 48 hours, from $300.",
+      "source_url": "https://abiroot.com/ai/property-video-tours",
+      "strength": "strong"
+    },
+    {
+      "id": "E6",
+      "from": "researcher",
+      "claim": "On-site human video tours are priced at $200 to $400+ by JaxBNB, with a 3D plus video bundle at $500.",
+      "source_url": "https://jaxbnb.com/virtual-tours-video-tours/",
+      "strength": "medium"
+    },
+    {
+      "id": "E7",
+      "from": "researcher",
+      "claim": "Big vendors (HeyGen, Vinto, Atlabs, EstateLift, photoaivideo) also target Airbnb hosts with photo-to-video, so the category is crowded.",
+      "source_url": "https://www.heygen.com/video/airbnb-host-video-maker",
+      "strength": "medium"
+    },
+    {
+      "id": "E8",
+      "from": "researcher",
+      "claim": "Standard Airbnb listings cannot hold video, so the video must be used off-platform, which weakens the booking-uplift pitch.",
+      "source_url": "https://www.amplifiles.ai/blog/airbnb-marketing",
+      "strength": "medium"
+    },
+    {
+      "id": "E9",
+      "from": "researcher",
+      "claim": "The same $500 to $2,500 per property AI listing video offer is sold as a system or course-style page. This looks like a funnel, not proof of buyers.",
+      "source_url": "https://www.walidriachy.com/lab/airbnb-listing-video-system",
+      "strength": "weak"
+    },
+    {
+      "id": "E10",
+      "from": "researcher",
+      "claim": "Some SEO articles claim Airbnb allows video on the listing and quote $300 to $1,500 for pro video. This conflicts with other sources and is low quality.",
+      "source_url": "https://www.rakidzich.com/articles/airbnb-video-tour-listing-impact-2026",
+      "strength": "weak"
+    },
+    {
+      "id": "E11",
+      "from": "researcher",
+      "kind": "number",
+      "name": "Self-serve AI Airbnb video tour price",
+      "low": 0.5,
+      "high": 27,
+      "unit": "GBP per video",
+      "confidence": "medium",
+      "source_url": "https://roomtour.ai/"
+    },
+    {
+      "id": "E12",
+      "from": "researcher",
+      "kind": "number",
+      "name": "Done-for-you AI photo-to-video tour price from competitors",
+      "low": 195,
+      "high": 240,
+      "unit": "GBP per listing",
+      "confidence": "medium",
+      "source_url": "https://airbnbpreneurs.com/"
+    },
+    {
+      "id": "E13",
+      "from": "researcher",
+      "kind": "number",
+      "name": "On-site human Airbnb video tour price",
+      "low": 155,
+      "high": 400,
+      "unit": "GBP per video",
+      "confidence": "medium",
+      "source_url": "https://videotour.ai/airbnb-video-tour"
+    },
+    {
+      "id": "E14",
+      "from": "researcher",
+      "kind": "number",
+      "name": "Claimed price in the idea (USD 500 to 1000)",
+      "low": 395,
+      "high": 790,
+      "unit": "GBP per video",
+      "confidence": "low",
+      "source_url": "https://www.walidriachy.com/lab/airbnb-listing-video-system"
+    },
+    {
+      "id": "E15",
+      "from": "sceptic",
+      "claim": "Self-serve AI Airbnb tours from photos cost $24 for 15s and $34 for 30s, one-off. This undercuts the pitched price by more than 90%.",
+      "source_url": "https://roomtour.ai/",
+      "strength": "strong"
+    },
+    {
+      "id": "E16",
+      "from": "sceptic",
+      "claim": "First Airbnb video is free, then about $2.90 per video. The same page cites pro production at $200 to $500.",
+      "source_url": "https://videotour.ai/airbnb-video-tour",
+      "strength": "strong"
+    },
+    {
+      "id": "E17",
+      "from": "sceptic",
+      "claim": "Done-for-you rivals using the same method sell at $249 to $299 per listing.",
+      "source_url": "https://airbnbpreneurs.com/",
+      "strength": "strong"
+    },
+    {
+      "id": "E18",
+      "from": "sceptic",
+      "claim": "Abiroot sells an AI tour from listing photos or an Airbnb link, from $300, delivered in 48 hours.",
+      "source_url": "https://abiroot.com/ai/property-video-tours",
+      "strength": "strong"
+    },
+    {
+      "id": "E19",
+      "from": "sceptic",
+      "claim": "HeyGen and others target Airbnb hosts with photo-to-video, so the category is crowded by large vendors.",
+      "source_url": "https://www.heygen.com/video/airbnb-host-video-maker",
+      "strength": "medium"
+    },
+    {
+      "id": "E20",
+      "from": "sceptic",
+      "claim": "Standard Airbnb listings cannot hold video, so videos must be used off-platform. This weakens the booking-uplift pitch. Another SEO article disagrees, but it is low quality.",
+      "source_url": "https://www.amplifiles.ai/blog/airbnb-marketing",
+      "strength": "medium"
+    },
+    {
+      "id": "E21",
+      "from": "sceptic",
+      "claim": "The $500 to $2,500 per property offer is sold as a system or course page, which looks like a funnel and not proof of buyers.",
+      "source_url": "https://www.walidriachy.com/lab/airbnb-listing-video-system",
+      "strength": "weak"
+    },
+    {
+      "id": "E22",
+      "from": "sceptic",
+      "claim": "On-site human video tours cost $200 to $400+, so the pitched AI price exceeds a real on-site shoot.",
+      "source_url": "https://jaxbnb.com/virtual-tours-video-tours/",
+      "strength": "medium"
+    },
+    {
+      "id": "E23",
+      "from": "sceptic",
+      "kind": "number",
+      "name": "Self-serve AI Airbnb video price",
+      "low": 0.5,
+      "high": 27,
+      "unit": "GBP per video",
+      "confidence": "medium",
+      "source_url": "https://roomtour.ai/"
+    },
+    {
+      "id": "E24",
+      "from": "sceptic",
+      "kind": "number",
+      "name": "Done-for-you AI tour price from rivals",
+      "low": 195,
+      "high": 240,
+      "unit": "GBP per listing",
+      "confidence": "medium",
+      "source_url": "https://airbnbpreneurs.com/"
+    },
+    {
+      "id": "E25",
+      "from": "sceptic",
+      "kind": "number",
+      "name": "On-site human tour price",
+      "low": 155,
+      "high": 400,
+      "unit": "GBP per video",
+      "confidence": "medium",
+      "source_url": "https://jaxbnb.com/virtual-tours-video-tours/"
+    },
+    {
+      "id": "E26",
+      "from": "sceptic",
+      "kind": "number",
+      "name": "Claimed price in the idea",
+      "low": 395,
+      "high": 790,
+      "unit": "GBP per video",
+      "confidence": "low",
+      "source_url": "https://www.walidriachy.com/lab/airbnb-listing-video-system"
+    },
+    {
+      "id": "E27",
+      "from": "economist",
+      "claim": "Self-serve tools sell the same output for pennies to £27: roomtour.ai at $24 for 15s and $34 for 30s.",
+      "source_url": "https://roomtour.ai/",
+      "strength": "strong"
+    },
+    {
+      "id": "E28",
+      "from": "economist",
+      "claim": "videotour.ai gives the first video free then about $2.90, and cites pro production at $200 to $500, so a cold buyer can test the product free.",
+      "source_url": "https://videotour.ai/airbnb-video-tour",
+      "strength": "strong"
+    },
+    {
+      "id": "E29",
+      "from": "economist",
+      "claim": "ClipNList sells photo-to-video tours from $0.70 per video.",
+      "source_url": "https://www.clipnlist.com/for-property-owners",
+      "strength": "medium"
+    },
+    {
+      "id": "E30",
+      "from": "economist",
+      "claim": "Done-for-you rivals charge $249 to $299 per listing with the same method.",
+      "source_url": "https://airbnbpreneurs.com/",
+      "strength": "strong"
+    },
+    {
+      "id": "E31",
+      "from": "economist",
+      "claim": "Abiroot offers a 48-hour AI tour from listing photos or a link from $300.",
+      "source_url": "https://abiroot.com/ai/property-video-tours",
+      "strength": "strong"
+    },
+    {
+      "id": "E32",
+      "from": "economist",
+      "claim": "On-site human tours cost $200 to $400+, with a 3D and video bundle at $500, so the idea's price matches a physical shoot, not a slideshow.",
+      "source_url": "https://jaxbnb.com/virtual-tours-video-tours/",
+      "strength": "medium"
+    },
+    {
+      "id": "E33",
+      "from": "economist",
+      "claim": "Large vendors such as HeyGen target Airbnb hosts with photo-to-video, so the category is crowded.",
+      "source_url": "https://www.heygen.com/video/airbnb-host-video-maker",
+      "strength": "medium"
+    },
+    {
+      "id": "E34",
+      "from": "economist",
+      "claim": "Standard Airbnb listings cannot hold video, so it must be used on Instagram or a direct-booking site. This undermines the more-bookings pitch.",
+      "source_url": "https://www.amplifiles.ai/blog/airbnb-marketing",
+      "strength": "medium"
+    },
+    {
+      "id": "E35",
+      "from": "economist",
+      "claim": "The $500 to $2,500 offer is sold as a course-style system, which suggests a funnel and not proof of buyers.",
+      "source_url": "https://www.walidriachy.com/lab/airbnb-listing-video-system",
+      "strength": "weak"
+    },
+    {
+      "id": "E36",
+      "from": "economist",
+      "kind": "number",
+      "name": "build_cost",
+      "low": 0,
+      "high": 50,
+      "unit": "GBP",
+      "confidence": "medium",
+      "source_url": "https://roomtour.ai/"
+    },
+    {
+      "id": "E37",
+      "from": "economist",
+      "kind": "number",
+      "name": "price (realistic done-for-you, per video)",
+      "low": 195,
+      "high": 240,
+      "unit": "GBP",
+      "confidence": "medium",
+      "source_url": "https://airbnbpreneurs.com/"
+    },
+    {
+      "id": "E38",
+      "from": "economist",
+      "kind": "number",
+      "name": "unit_cost (tool credits per video, estimate)",
+      "low": 1,
+      "high": 5,
+      "unit": "GBP",
+      "confidence": "low",
+      "source_url": "https://videotour.ai/airbnb-video-tour"
+    },
+    {
+      "id": "E39",
+      "from": "economist",
+      "kind": "number",
+      "name": "margin_pct (before owner time, after payment fees about 3%)",
+      "low": 90,
+      "high": 97,
+      "unit": "percent",
+      "confidence": "low",
+      "source_url": "https://airbnbpreneurs.com/"
+    },
+    {
+      "id": "E40",
+      "from": "economist",
+      "kind": "number",
+      "name": "weekly_hours at 10 customers a month",
+      "low": 6,
+      "high": 10,
+      "unit": "hours per week",
+      "confidence": "low",
+      "source_url": "https://abiroot.com/ai/property-video-tours"
+    },
+    {
+      "id": "E41",
+      "from": "economist",
+      "kind": "number",
+      "name": "weekly_hours at 100 customers a month",
+      "low": 40,
+      "high": 60,
+      "unit": "hours per week",
+      "confidence": "low",
+      "source_url": "https://abiroot.com/ai/property-video-tours"
+    },
+    {
+      "id": "E42",
+      "from": "economist",
+      "kind": "number",
+      "name": "monthly_revenue_at_realistic_volume (1 to 3 sales)",
+      "low": 150,
+      "high": 750,
+      "unit": "GBP per month",
+      "confidence": "low",
+      "source_url": "https://airbnbpreneurs.com/"
+    }
+  ],
+  "unsourced_dropped": 0
+}
