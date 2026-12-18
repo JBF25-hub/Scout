@@ -90,5 +90,22 @@
     "types": [
       "service"
     ]
+  },
+  "youtube clipping for shorts revenue": {
+    "first_seen": "2026-12-18T14:03:07+00:00",
+    "dates": [
+      "2026-12-18T14:03:07+00:00"
+    ],
+    "ideas": [
+      "018"
+    ],
+    "scores": [
+      28
+    ],
+    "last_seen": "2026-12-18T14:03:07+00:00",
+    "direction": "flat",
+    "types": [
+      "service"
+    ]
   }
 }

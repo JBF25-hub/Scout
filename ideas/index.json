@@ -211,5 +211,21 @@
     "cost_usd": 0.264,
     "one_liner": "Do not build this: hosts can get the same AI video free or for a few pounds, rivals already sell it done-for-you at under half the pitched price, and the pitch is a course funnel.",
     "shadow": false
+  },
+  {
+    "id": "018",
+    "status": "assessed",
+    "received": "2026-12-18T14:01:59+00:00",
+    "source": "telegram",
+    "reply_to": 60,
+    "title": "Clipping YouTube videos for ad revenue",
+    "type": "service",
+    "theme": "youtube clipping for shorts revenue",
+    "assessed": "2026-12-18T14:03:07+00:00",
+    "verdict": "Kill",
+    "score": 28,
+    "cost_usd": 0.277,
+    "one_liner": "Do not build this: Shorts pay about £20 to £80 per million views, the claimed earnings need billions of views, and YouTube's reused-content rules can demonetise the whole channel.",
+    "shadow": false
   }
 ]

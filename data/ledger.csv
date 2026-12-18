@@ -51,9 +51,15 @@ timestamp,idea_id,kind,model,amount_usd,note
 2026-12-16T16:50:14+00:00,014,assess:theme,claude-haiku-5-5,0.0009,theme
 2026-12-16T21:10:50+00:00,015,assess:intake,claude-haiku-5-5,0.0004,intake
 2026-12-18T13:58:58+00:00,016,assess:intake,claude-haiku-5-5,0.0004,intake
+2026-12-18T14:02:10+00:00,018,assess:intake,claude-haiku-5-5,0.0008,intake
 2026-12-18T14:02:11+00:00,017,assess:intake,claude-haiku-5-5,0.0010,intake
 2026-12-18T14:02:27+00:00,017,assess:researcher,claude-sonnet-5-5,0.1000,researcher
+2026-12-18T14:02:30+00:00,018,assess:researcher,claude-sonnet-5-5,0.1353,researcher
 2026-12-18T14:02:37+00:00,017,assess:sceptic,claude-sonnet-5-5,0.0341,sceptic
 2026-12-18T14:02:38+00:00,017,assess:economist,claude-sonnet-5-5,0.0363,economist
+2026-12-18T14:02:39+00:00,018,assess:sceptic,claude-sonnet-5-5,0.0231,sceptic
+2026-12-18T14:02:42+00:00,018,assess:economist,claude-sonnet-5-5,0.0281,economist
+2026-12-18T14:03:03+00:00,018,assess:judge,claude-opus-5-5,0.0889,judge
 2026-12-18T14:03:04+00:00,017,assess:judge,claude-opus-5-5,0.0919,judge
 2026-12-18T14:03:06+00:00,017,assess:theme,claude-haiku-5-5,0.0005,theme
+2026-12-18T14:03:07+00:00,018,assess:theme,claude-haiku-5-5,0.0006,theme

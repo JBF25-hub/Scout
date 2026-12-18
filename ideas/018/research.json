@@ -1,0 +1,266 @@
+{
+  "researcher": {
+    "summary": "Weak case. The only people clearly paid here are the course sellers. YouTube pays Shorts creators from a shared ad pool, and most report about $0.03 to $0.10 per 1,000 views (roughly £0.02 to £0.08). At that rate 50 million views earns about $1,500 to $5,000 (£1,100 to £3,800), so the claimed $6,000 is at or above the top of the range. The claimed $400,000 a year would need roughly 4 to 13 billion views, so I can't believe it without proof. A 2026 creator-reported sample puts the median near $0.08 per 1,000 views. Policy risk is the bigger problem. YouTube says reused clips must be meaningfully changed, even with the original creator's permission, and judges this across the whole channel. Monetisation can be removed from the entire channel. Auto-clipping other people's videos with little change is the pattern this rule targets. Shorts also pay far less than long-form. I could not identify vidlow.ai. Searches returned only similarly named tools such as Vidoly and Viblo, and I found no pricing page. I found no buyer forum posts, job posts or marketplace sales counts in this pass, so demand is untested. The clipping market that does exist is creators paying clippers, which is a different business. Niche: none found",
+    "findings": [
+      {
+        "claim": "Most Shorts creators report about $0.03 to $0.10 per 1,000 views after YouTube's cut. A vidIQ Short with 468,500 views earned $16.61.",
+        "source_url": "https://vidiq.com/blog/post/youtube-shorts-monetization/",
+        "strength": "medium"
+      },
+      {
+        "claim": "In a self-selected sample of 99 creator-years, the median Shorts payout in 2025-26 was about $0.08 per 1,000 public views, roughly $80 per million.",
+        "source_url": "https://reelsbot.co/blog/what-shorts-pay-2026",
+        "strength": "medium"
+      },
+      {
+        "claim": "Creators get 45% of their allocation from a shared Shorts ad pool, and YouTube publishes no official Shorts RPM. Per-view earnings are low and variable.",
+        "source_url": "https://fluxnote.io/guides/youtube-shorts-rpm-2026",
+        "strength": "medium"
+      },
+      {
+        "claim": "Reused content such as clips and compilations must be meaningfully different from the original. The policy applies even with the original creator's permission.",
+        "source_url": "https://clip-forge.io/blog/youtube-inauthentic-content-policy-repurposed-clips",
+        "strength": "medium"
+      },
+      {
+        "claim": "The reused-content judgement applies to the whole channel, so monetisation can be removed from the entire channel. This is a real ban risk for a pure clipping channel.",
+        "source_url": "https://clip-forge.io/blog/youtube-inauthentic-content-policy-repurposed-clips",
+        "strength": "medium"
+      },
+      {
+        "claim": "YouTube says the July 2025 change targeted mass-produced or repetitive content and warned of tougher enforcement of spam-like uploads. Shorts are covered.",
+        "source_url": "https://www.searchenginejournal.com/youtube-clarifies-monetization-update-targeting-spam-not-reaction-channels/550755/",
+        "strength": "medium"
+      },
+      {
+        "claim": "A third-party site says YouTube rebuilt its monetisation policy sections in July 2026, and the 'inauthentic content' heading no longer exists. It says the same ideas now sit under Generic or Repetitive Content and Reused Content.",
+        "source_url": "https://channelterminated.com/demonetized/inauthentic-content/",
+        "strength": "weak"
+      },
+      {
+        "claim": "The tool name 'vidlow.ai' did not match a clear product. Searches returned Vidoly (a general AI image and video generator), Viblo (an auto-clip editor) and others. The pitch's tool is unverified.",
+        "source_url": "https://www.vidoly.ai/",
+        "strength": "weak"
+      },
+      {
+        "claim": "Auto-clip tools for Shorts are plentiful, for example Viblo, so the tooling is not scarce or defensible.",
+        "source_url": "https://viblo.ai/",
+        "strength": "weak"
+      },
+      {
+        "claim": "The creator's earnings claims ($400k a year, $6k from one Short) are self-reported, come from a course seller, and are unverified.",
+        "source_url": "https://www.instagram.com/share/JaBOia7Hu",
+        "strength": "weak"
+      }
+    ],
+    "numbers": [
+      {
+        "name": "Shorts RPM, typical (converted to GBP at about 0.75)",
+        "low": 0.02,
+        "high": 0.08,
+        "unit": "GBP per 1,000 views",
+        "confidence": "medium",
+        "source_url": "https://vidiq.com/blog/post/youtube-shorts-monetization/"
+      },
+      {
+        "name": "Estimated earnings from a 50M-view Short at reported RPM",
+        "low": 1100,
+        "high": 3800,
+        "unit": "GBP",
+        "confidence": "medium",
+        "source_url": "https://vidiq.com/blog/post/youtube-shorts-monetization/"
+      },
+      {
+        "name": "Views needed for $400k a year at $0.03 to $0.10 RPM",
+        "low": 4000000000,
+        "high": 13300000000,
+        "unit": "views per year",
+        "confidence": "medium",
+        "source_url": "https://vidiq.com/blog/post/youtube-shorts-monetization/"
+      },
+      {
+        "name": "Monthly views needed to earn $100 (about £75) at $0.03 to $0.12 RPM",
+        "low": 833000,
+        "high": 3300000,
+        "unit": "views per month",
+        "confidence": "medium",
+        "source_url": "https://creaticalc.com/youtube-shorts-money-calculator"
+      },
+      {
+        "name": "Creator share of the Shorts ad pool allocation",
+        "low": 45,
+        "high": 45,
+        "unit": "percent",
+        "confidence": "medium",
+        "source_url": "https://fluxnote.io/guides/youtube-shorts-rpm-2026"
+      }
+    ],
+    "gaps": []
+  },
+  "sceptic": {
+    "summary": "This idea should be killed. The researcher's case holds up, and I found nothing that rescues it. I did not run new searches, so everything below rests on the researcher's sources and the pitch itself.\n\n1. The only proven income is the course. The creator sells a guide, and the earnings claims are screenshots from a seller. That is not verification.\n2. The maths does not fit. At about £0.02 to £0.08 per 1,000 views, 50 million views earns roughly £1,100 to £3,800, not $6,000. $400k a year would need billions of views.\n3. Platform risk is severe. YouTube's reused content rules apply to the whole channel, even with the creator's permission. A pure auto-clip channel is the pattern they target, and monetisation can be removed from all of it.\n4. Copyright and legal risk. Clipping other people's videos without a licence invites copyright claims and strikes. A UK user would also owe tax on any income.\n5. Dependency. The business relies on one platform's ad pool and one unverified tool. I could not identify vidlow.ai.\n6. Hidden labour. Two clips a day is not passive, and the claimed hour a day is optimistic. Picking clips, captions and handling claims all fall on the user.\n7. Saturation. Memory shows 0 social pushes in the last 30 days and no graveyard match. But auto-clip tools are plentiful, and the course funnel pattern matches several past ugly entries.\n\nBiggest risk: YouTube can strip monetisation from the whole channel for reused clips, and the pay per view is too low to justify the work.",
+    "findings": [
+      {
+        "claim": "Typical Shorts pay is about $0.03 to $0.10 per 1,000 views. A vidIQ Short with 468,500 views earned $16.61, so 50M views at $6k is above the normal range.",
+        "source_url": "https://vidiq.com/blog/post/youtube-shorts-monetization/",
+        "strength": "medium"
+      },
+      {
+        "claim": "A self-selected creator sample puts the median 2025-26 Shorts payout near $0.08 per 1,000 views.",
+        "source_url": "https://reelsbot.co/blog/what-shorts-pay-2026",
+        "strength": "medium"
+      },
+      {
+        "claim": "Reused clips must be meaningfully changed, even with permission, and the judgement applies across the whole channel, so a clipping channel risks losing all monetisation.",
+        "source_url": "https://clip-forge.io/blog/youtube-inauthentic-content-policy-repurposed-clips",
+        "strength": "medium"
+      },
+      {
+        "claim": "YouTube said its 2025 update targets mass-produced and repetitive content, and Shorts are covered.",
+        "source_url": "https://www.searchenginejournal.com/youtube-clarifies-monetization-update-targeting-spam-not-reaction-channels/550755/",
+        "strength": "medium"
+      },
+      {
+        "claim": "Auto-clip tools are plentiful, so tooling gives no edge. The tool named in the pitch, vidlow.ai, could not be verified.",
+        "source_url": "https://viblo.ai/",
+        "strength": "weak"
+      },
+      {
+        "claim": "Earnings claims come from a course seller's post, with no independent verification.",
+        "source_url": "https://www.instagram.com/share/JaBOia7Hu",
+        "strength": "weak"
+      }
+    ],
+    "numbers": [
+      {
+        "name": "Shorts RPM, typical",
+        "low": 0.02,
+        "high": 0.08,
+        "unit": "GBP per 1,000 views",
+        "confidence": "medium",
+        "source_url": "https://vidiq.com/blog/post/youtube-shorts-monetization/"
+      },
+      {
+        "name": "Earnings from a 50M-view Short at reported RPM",
+        "low": 1100,
+        "high": 3800,
+        "unit": "GBP",
+        "confidence": "medium",
+        "source_url": "https://vidiq.com/blog/post/youtube-shorts-monetization/"
+      },
+      {
+        "name": "Views needed for $400k a year",
+        "low": 4000000000,
+        "high": 13300000000,
+        "unit": "views per year",
+        "confidence": "medium",
+        "source_url": "https://vidiq.com/blog/post/youtube-shorts-monetization/"
+      }
+    ],
+    "gaps": []
+  },
+  "economist": {
+    "summary": "Weak case. The build is cheap, but the income is thin and not safe. A first upload could go live in about 3 to 6 hours for £0 to £30, using a free or low-cost auto-clip tool and a free YouTube channel. The researcher's Shorts rate of about £0.02 to £0.08 per 1,000 views is the key figure. Posting two clips a day is not automatic. Finding source videos, checking clips and writing captions is realistic at about 7 hours a week, and it stays near that at 100 clips a week. Owner time grows in line with output, so income is linear with effort, not residual. At 1 million views a month, revenue would be about £20 to £80. Reaching 10 times that is a volume problem, and the rate does not rise. Acquisition is not customer-based. Views come from the YouTube algorithm, and the first 10 'customers' are viewers of early posts. No ad cost is needed, but nothing guarantees reach. The big risk is YouTube's reused-content rule. It is judged across the whole channel and can remove monetisation. I did not verify vidlow.ai, so its price is unknown. The claimed $400,000 would need billions of views. Only the course seller is clearly paid. I would not build this. I did no fresh searches, so these figures rest on the researcher's sources, and the hours and build cost are my own estimates.",
+    "findings": [
+      {
+        "claim": "Typical Shorts payouts are about $0.03 to $0.10 per 1,000 views, so a 468,500-view Short earned only $16.61. Income per hour of work is very low.",
+        "source_url": "https://vidiq.com/blog/post/youtube-shorts-monetization/",
+        "strength": "medium"
+      },
+      {
+        "claim": "The median Shorts payout in a self-selected 2025-26 sample was about $0.08 per 1,000 views, or about $80 per million views.",
+        "source_url": "https://reelsbot.co/blog/what-shorts-pay-2026",
+        "strength": "medium"
+      },
+      {
+        "claim": "Creators get 45% of a shared Shorts ad pool allocation, and YouTube publishes no official Shorts RPM, so earnings are variable and cannot be forecast.",
+        "source_url": "https://fluxnote.io/guides/youtube-shorts-rpm-2026",
+        "strength": "medium"
+      },
+      {
+        "claim": "Reused clips must be meaningfully different, even with the creator's permission. The judgement covers the whole channel, so monetisation can be lost entirely.",
+        "source_url": "https://clip-forge.io/blog/youtube-inauthentic-content-policy-repurposed-clips",
+        "strength": "medium"
+      },
+      {
+        "claim": "YouTube said its July 2025 update targets mass-produced or repetitive content, and Shorts are covered. Auto-clipping at two a day fits that pattern.",
+        "source_url": "https://www.searchenginejournal.com/youtube-clarifies-monetization-update-targeting-spam-not-reaction-channels/550755/",
+        "strength": "medium"
+      },
+      {
+        "claim": "Auto-clip tools are plentiful, for example Viblo, so the tooling gives no edge and anyone can copy this.",
+        "source_url": "https://viblo.ai/",
+        "strength": "weak"
+      },
+      {
+        "claim": "The vidlow.ai tool could not be matched to a real product or price page. Its cost is unknown.",
+        "source_url": "https://www.vidoly.ai/",
+        "strength": "weak"
+      },
+      {
+        "claim": "The $400k and $6k earnings claims are self-reported by a course seller and unverified.",
+        "source_url": "https://www.instagram.com/share/JaBOia7Hu",
+        "strength": "weak"
+      }
+    ],
+    "numbers": [
+      {
+        "name": "build_cost (channel plus free or low-cost clip tool; tool price unknown, my estimate)",
+        "low": 0,
+        "high": 30,
+        "unit": "GBP",
+        "confidence": "low",
+        "source_url": "https://viblo.ai/"
+      },
+      {
+        "name": "price (YouTube Shorts payout per 1,000 views, not a customer price)",
+        "low": 0.02,
+        "high": 0.08,
+        "unit": "GBP per 1,000 views",
+        "confidence": "medium",
+        "source_url": "https://vidiq.com/blog/post/youtube-shorts-monetization/"
+      },
+      {
+        "name": "unit_cost (cash cost per clip; owner time not counted)",
+        "low": 0,
+        "high": 1,
+        "unit": "GBP per clip",
+        "confidence": "low",
+        "source_url": "https://viblo.ai/"
+      },
+      {
+        "name": "margin_pct (cash margin on payouts; YouTube's 45% creator share is already in the RPM, and tool fees are the main cost)",
+        "low": 60,
+        "high": 100,
+        "unit": "percent",
+        "confidence": "low",
+        "source_url": "https://fluxnote.io/guides/youtube-shorts-rpm-2026"
+      },
+      {
+        "name": "weekly_hours at 10 clips a week to 100 clips a week (my estimate, rises with output)",
+        "low": 3,
+        "high": 25,
+        "unit": "hours per week",
+        "confidence": "low",
+        "source_url": "https://clip-forge.io/blog/youtube-inauthentic-content-policy-repurposed-clips"
+      },
+      {
+        "name": "monthly_revenue_at_realistic_volume (about 1M views a month at £0.02 to £0.08 per 1,000)",
+        "low": 20,
+        "high": 80,
+        "unit": "GBP per month",
+        "confidence": "medium",
+        "source_url": "https://reelsbot.co/blog/what-shorts-pay-2026"
+      },
+      {
+        "name": "Earnings from a 50M-view Short",
+        "low": 1100,
+        "high": 3800,
+        "unit": "GBP",
+        "confidence": "medium",
+        "source_url": "https://vidiq.com/blog/post/youtube-shorts-monetization/"
+      }
+    ],
+    "gaps": []
+  }
+}

@@ -98,5 +98,27 @@
       }
     ],
     "killed": "2026-12-18T14:03:06+00:00"
+  },
+  {
+    "id": "018",
+    "title": "Clipping YouTube videos for ad revenue",
+    "theme": "youtube clipping for shorts revenue",
+    "type": "service",
+    "reason": "Do not build this: Shorts pay about £20 to £80 per million views, the claimed earnings need billions of views, and YouTube's reused-content rules can demonetise the whole channel.",
+    "rules": [
+      {
+        "rule_id": "course_seller",
+        "reason": "The card confirms the creator sells a course, and the evidence shows the claimed $400k would need 4 to 13 billion Shorts views, so the only clearly proven income is the course."
+      },
+      {
+        "rule_id": "deceptive",
+        "reason": "The model is mass-producing auto-cut clips of other creators' videos, which is the repetitive, reused content YouTube says it treats as spam-like and demonetises, even with permission."
+      },
+      {
+        "rule_id": "your_time",
+        "reason": "The pitch itself claims an hour a day, about 7 hours a week, and the economist estimates 3 to 25 hours depending on output, which is above the 5-hour limit."
+      }
+    ],
+    "killed": "2026-12-18T14:03:07+00:00"
   }
 ]
