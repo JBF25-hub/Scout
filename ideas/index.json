@@ -275,5 +275,21 @@
     "cost_usd": 0.252,
     "one_liner": "Pass as a passive income idea: people do pay for LinkedIn clipping retainers, but it is crowded, manual client work that needs far more than 5 hours a week of your time.",
     "shadow": false
+  },
+  {
+    "id": "021",
+    "status": "assessed",
+    "received": "2026-12-19T23:34:21+00:00",
+    "source": "telegram",
+    "reply_to": 69,
+    "title": "Sermon clipping service for churches",
+    "type": "service",
+    "theme": "sermon clipping for churches",
+    "assessed": "2026-12-19T23:35:21+00:00",
+    "verdict": "Kill",
+    "score": 41,
+    "cost_usd": 0.237,
+    "one_liner": "Not worth it: this is a weekly labour service in a market crowded by $24 software and $5 gigs, and it fails the 5-hour time rule as soon as it has a few clients.",
+    "shadow": false
   }
 ]

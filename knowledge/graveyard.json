@@ -178,5 +178,23 @@
       }
     ],
     "killed": "2026-12-19T23:35:25+00:00"
+  },
+  {
+    "id": "021",
+    "title": "Sermon clipping service for churches",
+    "theme": "sermon clipping for churches",
+    "type": "service",
+    "reason": "Not worth it: this is a weekly labour service in a market crowded by $24 software and $5 gigs, and it fails the 5-hour time rule as soon as it has a few clients.",
+    "rules": [
+      {
+        "rule_id": "your_time",
+        "reason": "Each sermon takes about 1.5 to 2.5 hours to clip, check and deliver, so even 3 to 5 clients passes 5 hours a week, and 10 clients means 15 to 25 hours (E36)."
+      },
+      {
+        "rule_id": "your_time",
+        "reason": "Needs at least 8 hrs/week of your time."
+      }
+    ],
+    "killed": "2026-12-19T23:35:21+00:00"
   }
 ]

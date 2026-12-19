@@ -158,5 +158,22 @@
     "types": [
       "service"
     ]
+  },
+  "sermon clipping for churches": {
+    "first_seen": "2026-12-19T23:35:21+00:00",
+    "dates": [
+      "2026-12-19T23:35:21+00:00"
+    ],
+    "ideas": [
+      "021"
+    ],
+    "scores": [
+      41
+    ],
+    "last_seen": "2026-12-19T23:35:21+00:00",
+    "direction": "flat",
+    "types": [
+      "service"
+    ]
   }
 }

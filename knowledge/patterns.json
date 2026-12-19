@@ -2,7 +2,8 @@
   "good": [
     "Review complaints about bugs, lost data and dose-unit errors can signal a reliability wedge in crowded health app categories.",
     "Clipping viral content is only worth testing if the creator has a clear, licensed source and a channel owner who can show revenue proof.",
-    "Customers supplying their own webinar or podcast material avoids the reused-content risk seen in clipping others' videos."
+    "Customers supplying their own webinar or podcast material avoids the reused-content risk seen in clipping others' videos.",
+    "Church buyers exist on Upwork and job boards, but they are few and mostly US, so check UK demand before building."
   ],
   "bad": [
     "Free Claude Code trading kits and GitHub rules already cover the same ground, so a paid blueprint adds no edge.",
@@ -26,7 +27,9 @@
     "Back-catalogue podcast clip service sold as a one-off fee sits against monthly retainers from about $59 and DIY tools at $5 to $80 a month, leaving little price headroom.",
     "Clip services for podcasts are hidden labour: sourcing, moment picking, editing and revisions push hours well past the time limit for a one-off fee of £500 to £1,500.",
     "Done-for-you clipping retainers are crowded by agencies and cheap AI tools, leaving little price headroom at mid-low freelancer rates.",
-    "Monthly content retainers are hands-on work, so owner hours scale with clients and fail the passive income test."
+    "Monthly content retainers are hands-on work, so owner hours scale with clients and fail the passive income test.",
+    "Done-for-you weekly content services fail the time rule once a few clients join, as labour scales linearly.",
+    "AI clip tools at $24 to $99 a month and $5 gigs cap what small buyers will pay, leaving no price headroom for a human-checked retainer."
   ],
   "ugly": [
     "Comment-to-receive funnel selling a course-style blueprint, with no earnings proof and an 'AI trader' pitch built on simulated trades.",
@@ -44,6 +47,7 @@
     "A course seller's $51,000 a month claim, with no proof, is used to sell a done-for-you service.",
     "Warm 'they asked for help' framing hides that Reddit posts show no emails, so the cold outreach step has no clear contact source.",
     "Undisclosed earnings claim of £500 to £1,500 per client with no verifiable buyer posts or proof.",
-    "Competitor price pages and sales claims are not proof of buyer demand, so an unproven niche needs real buyer posts before any build."
+    "Competitor price pages and sales claims are not proof of buyer demand, so an unproven niche needs real buyer posts before any build.",
+    "Competitor blog used as market evidence while selling its own rival tool, so treat its claims about churches moving to cheaper tools as biased."
   ]
 }

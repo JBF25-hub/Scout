@@ -1,0 +1,279 @@
+{
+  "researcher": {
+    "summary": "Churches do pay for sermon clips, but the price is low and the market is crowded. A done-for-you retainer from a UK solo seller has little room to grow.\n\nDemand exists. Upwork has several church posts for sermon shorts, including a social media manager job paid at $200 fixed (posted November 2026). Creative Church Marketing is hiring a full-time sermon clip editor. Those are real buyers, but they are few and mostly US.\n\nSupply is heavy. AI tools charge about $24 to $99 a month: Sermon Clips at $23.99, SermonClips.tech at $29 to $99 and Sermon Shots at $63. Fiverr has about 816 Christian video services, with clip gigs from $5. At the top end, REACHRIGHT charges a done-for-you $497 a month plus a $2,000 setup fee. A rival's own blog says most churches move to cheaper AI tools when budgets bite. That blog is a competitor, so treat it as biased.\n\nThe gap I could see is a middle tier. It sits between $24 to $63 for software and $497 or more for a full team. I found no evidence of how many churches would pay, say, £150 to £300 a month for human-checked clips. I also found no UK demand data, no review gaps and no Google Trends data. The AI tools match the cheap clip work, and I judge that few small churches will pay more.\n\nNiche: mid-sized multi-service churches (roughly 300 to 1,000 members) wanting human-edited clips for about £150 to £300 a month; demand unproven.",
+    "findings": [
+      {
+        "claim": "AI sermon clip tools sell at about $24 to $99 a month with free trials, so DIY software undercuts a service on price.",
+        "source_url": "https://www.sermonclips.tech/",
+        "strength": "strong"
+      },
+      {
+        "claim": "Sermon Shots charges $63 a month for unlimited clips, rising to $97 for extras like quote images and discussion guides, so quote graphics are already bundled into software.",
+        "source_url": "https://sermonshots.com/pricing/",
+        "strength": "strong"
+      },
+      {
+        "claim": "Sermon Clips offers up to 5 captioned vertical clips per sermon at $23.99 a month, or $9.99 a week. This is the price anchor for small churches.",
+        "source_url": "https://sermon-clips.com/pricing",
+        "strength": "strong"
+      },
+      {
+        "claim": "A done-for-you incumbent, REACHRIGHT Sermon Sling, is listed at $497 a month plus a $2,000 setup fee. The source is a competitor's blog, so it may be biased.",
+        "source_url": "https://sermon-clips.com/blog/best-sermon-clip-makers",
+        "strength": "medium"
+      },
+      {
+        "claim": "A church posted an Upwork job for 3 to 5 short videos a week plus graphics, as a fixed monthly rate. The listed budget was $200 fixed.",
+        "source_url": "https://www.upwork.com/freelance-jobs/apply/Social-Media-Manager-for-Church_~022124764594958811827/",
+        "strength": "medium"
+      },
+      {
+        "claim": "Upwork has repeat church posts for sermon editing plus 4 to 5 shorts per sermon, so there is buyer demand for human editing.",
+        "source_url": "https://www.upwork.com/freelance-jobs/apply/Video-Editor-for-Church-Sermons-Zoom-Recording-Long-Form-Social-Media-Shorts_~022031797502499539121/",
+        "strength": "medium"
+      },
+      {
+        "claim": "Fiverr lists about 816 Christian video services, with sermon clip gigs from $5, so there is heavy low-price competition.",
+        "source_url": "https://block.fiverr.com/gigs/christian-video",
+        "strength": "medium"
+      },
+      {
+        "claim": "A church marketing agency is hiring an offshore full-time sermon clip editor at 42,000 to 50,000 pesos a month. That shows agencies already run this service with cheap labour.",
+        "source_url": "https://www.onlinejobs.ph/jobseekers/job/Video-Editor-for-Church-1332142",
+        "strength": "medium"
+      },
+      {
+        "claim": "Sermon Shots' founder says churches knew they should make clips but struggled to do so. This supports the need, not willingness to pay a retainer.",
+        "source_url": "https://faithtools.substack.com/p/listening-to-the-needs-of-churches",
+        "strength": "weak"
+      }
+    ],
+    "numbers": [
+      {
+        "name": "AI sermon clip software monthly price",
+        "low": 15,
+        "high": 99,
+        "unit": "USD per month",
+        "confidence": "high",
+        "source_url": "https://sermon-clips.com/blog/sermon-clip-tools-comparison"
+      },
+      {
+        "name": "Done-for-you incumbent (REACHRIGHT) price",
+        "low": 497,
+        "high": 1000,
+        "unit": "USD per month",
+        "confidence": "medium",
+        "source_url": "https://sermon-clips.com/blog/best-sermon-clip-makers"
+      },
+      {
+        "name": "Typical church budget for clip tools (competitor's view)",
+        "low": 10,
+        "high": 40,
+        "unit": "USD per month",
+        "confidence": "low",
+        "source_url": "https://sermon-clips.com/blog/what-church-video-tools-cost"
+      },
+      {
+        "name": "Fiverr Christian video services listed",
+        "low": 816,
+        "high": 816,
+        "unit": "listings",
+        "confidence": "medium",
+        "source_url": "https://block.fiverr.com/gigs/christian-video"
+      },
+      {
+        "name": "Upwork church social media job budget",
+        "low": 200,
+        "high": 200,
+        "unit": "USD fixed",
+        "confidence": "medium",
+        "source_url": "https://www.upwork.com/freelance-jobs/apply/Social-Media-Manager-for-Church_~022124764594958811827/"
+      }
+    ],
+    "gaps": [
+      {
+        "gap": "Possible mid-price human-checked tier between $63 software and $497 or more done-for-you teams. I saw no buyers asking for it, so it is unproven.",
+        "evidence_url": "https://sermon-clips.com/blog/best-sermon-clip-makers"
+      }
+    ]
+  },
+  "sceptic": {
+    "summary": "This idea is weak and I would not pursue it as passive income. I did no fresh searches in this pass. I checked the researcher's findings and the memory block.\n\nThe creator check is clean. No creator, no course, no earnings claim. There is nothing to verify and nothing to expose. The idea is a plain service, so the question is whether it is a business.\n\nSaturation is the main problem. AI tools sell at $24 to $99 a month. Fiverr has about 816 Christian video listings, with clips from $5. Agencies run offshore editors at about 42,000 to 50,000 pesos a month. The only buyer price I saw was $200 fixed on Upwork, which is about £150. At that price a weekly human-edited package pays badly once you count the time.\n\nThis is not automatic. Each week needs a sermon upload, a check, revisions and delivery. Support, late files, poor audio and pastor feedback all fall on you. Churches also churn when budgets bite. Their sermons carry music licensing risk, and you would handle children's and congregation footage, so consent and UK GDPR apply.\n\nSocial pushes in the last 30 days are 0, and there is no graveyard match. Neither is much comfort, because the researcher found no UK demand data and no one asking for a mid-price tier.\n\nBiggest risk: the price ceiling. Cheap AI tools and $5 gigs cap what a small church will pay, and weekly human work makes the hourly rate poor.",
+    "findings": [
+      {
+        "claim": "AI sermon clip software already costs about $24 to $99 a month, which caps what small churches will pay for a service.",
+        "source_url": "https://www.sermonclips.tech/",
+        "strength": "strong"
+      },
+      {
+        "claim": "Sermon Shots bundles quote images and unlimited clips from $63 a month, so the quote graphics add-on is already covered by software.",
+        "source_url": "https://sermonshots.com/pricing/",
+        "strength": "strong"
+      },
+      {
+        "claim": "The only buyer budget seen for a weekly clips and graphics package was $200 fixed on Upwork, which is poor pay for weekly work.",
+        "source_url": "https://www.upwork.com/freelance-jobs/apply/Social-Media-Manager-for-Church_~022124764594958811827/",
+        "strength": "medium"
+      },
+      {
+        "claim": "Fiverr shows about 816 Christian video services with clip gigs from $5, so low-price competition is heavy.",
+        "source_url": "https://block.fiverr.com/gigs/christian-video",
+        "strength": "medium"
+      },
+      {
+        "claim": "Agencies staff this work with offshore full-time editors, so a UK solo seller cannot win on price.",
+        "source_url": "https://www.onlinejobs.ph/jobseekers/job/Video-Editor-for-Church-1332142",
+        "strength": "medium"
+      },
+      {
+        "claim": "The $497 a month plus $2,000 setup done-for-you price comes from a rival's blog, which makes it unreliable as proof of demand.",
+        "source_url": "https://sermon-clips.com/blog/best-sermon-clip-makers",
+        "strength": "weak"
+      }
+    ],
+    "numbers": [
+      {
+        "name": "AI sermon clip software monthly price",
+        "low": 15,
+        "high": 99,
+        "unit": "USD per month",
+        "confidence": "high",
+        "source_url": "https://sermon-clips.com/blog/sermon-clip-tools-comparison"
+      },
+      {
+        "name": "Observed church budget for a human weekly package (Upwork)",
+        "low": 200,
+        "high": 200,
+        "unit": "USD fixed",
+        "confidence": "medium",
+        "source_url": "https://www.upwork.com/freelance-jobs/apply/Social-Media-Manager-for-Church_~022124764594958811827/"
+      },
+      {
+        "name": "Fiverr Christian video listings",
+        "low": 816,
+        "high": 816,
+        "unit": "listings",
+        "confidence": "medium",
+        "source_url": "https://block.fiverr.com/gigs/christian-video"
+      },
+      {
+        "name": "Competitor's view of church clip tool budget",
+        "low": 10,
+        "high": 40,
+        "unit": "USD per month",
+        "confidence": "low",
+        "source_url": "https://sermon-clips.com/blog/what-church-video-tools-cost"
+      }
+    ],
+    "gaps": [
+      {
+        "gap": "A mid-price human-checked tier may exist between software and $497 teams, but I saw no buyers asking for it.",
+        "evidence_url": "https://sermon-clips.com/blog/best-sermon-clip-makers"
+      }
+    ]
+  },
+  "economist": {
+    "summary": "This is a labour service, not an automatic income. I could not verify a UK price, so UK demand is unknown. Build is trivial: CapCut or Descript (about £0 to £25 a month), Canva (about £10 a month), a Stripe link and a one-page site. That is about 10 to 15 hours and under £100 upfront. The researcher's evidence points to a price ceiling. Software costs $24 to $99 a month and Fiverr clips start at $5. An Upwork church post offered $200 fixed. A done-for-you rival at $497 a month plus a $2,000 setup fee is the only high anchor, and its source is a competitor's blog. A realistic UK price is about £150 to £250 a month. Each sermon takes about 1.5 to 2.5 hours to clip, caption, check and schedule, even with AI help. At £200 a month for 4 sermons that is about £20 to £25 an hour before Stripe fees of about 1.5% plus 20p. At 10 clients the owner works 15 to 25 hours a week. At 100 clients it is not feasible without hiring editors, and margin falls to about 40 to 50%. Churches are also hard to reach without the owner's face. The first 10 clients would come from direct email to church admins, so that is not zero effort. Income is linear with effort. The wider memory pattern also applies: cheap tools undercut done-for-you pitches with little price headroom. Verdict: weak as a passive stream, and workable only as a small side service.",
+    "findings": [
+      {
+        "claim": "AI sermon clip tools cost about $24 to $99 a month with free trials, so DIY software undercuts a service on price.",
+        "source_url": "https://www.sermonclips.tech/",
+        "strength": "strong"
+      },
+      {
+        "claim": "Sermon Shots charges $63 a month and up to $97 with quote images and discussion guides, so quote graphics are bundled into software.",
+        "source_url": "https://sermonshots.com/pricing/",
+        "strength": "strong"
+      },
+      {
+        "claim": "Sermon Clips gives up to 5 captioned vertical clips per sermon for $23.99 a month, which is the small-church price anchor.",
+        "source_url": "https://sermon-clips.com/pricing",
+        "strength": "strong"
+      },
+      {
+        "claim": "A done-for-you incumbent is listed at $497 a month plus a $2,000 setup fee. The source is a competitor's blog, so it may be biased.",
+        "source_url": "https://sermon-clips.com/blog/best-sermon-clip-makers",
+        "strength": "medium"
+      },
+      {
+        "claim": "An Upwork church job wanted 3 to 5 short videos a week plus graphics for $200 fixed. That is well below a sustainable hourly rate.",
+        "source_url": "https://www.upwork.com/freelance-jobs/apply/Social-Media-Manager-for-Church_~022124764594958811827/",
+        "strength": "medium"
+      },
+      {
+        "claim": "Fiverr lists about 816 Christian video services, with clip gigs from $5, so low-price competition is heavy.",
+        "source_url": "https://block.fiverr.com/gigs/christian-video",
+        "strength": "medium"
+      },
+      {
+        "claim": "An agency hires an offshore full-time sermon clip editor at 42,000 to 50,000 pesos a month, so incumbents already run this on cheap labour.",
+        "source_url": "https://www.onlinejobs.ph/jobseekers/job/Video-Editor-for-Church-1332142",
+        "strength": "medium"
+      }
+    ],
+    "numbers": [
+      {
+        "name": "build_cost",
+        "low": 0,
+        "high": 100,
+        "unit": "GBP upfront",
+        "confidence": "medium",
+        "source_url": "https://sermon-clips.com/pricing"
+      },
+      {
+        "name": "price",
+        "low": 150,
+        "high": 250,
+        "unit": "GBP per church per month (my estimate, anchored to $200 Upwork budget and $497 rival)",
+        "confidence": "low",
+        "source_url": "https://www.upwork.com/freelance-jobs/apply/Social-Media-Manager-for-Church_~022124764594958811827/"
+      },
+      {
+        "name": "unit_cost",
+        "low": 30,
+        "high": 60,
+        "unit": "GBP per church per month (owner time valued at about £15 an hour is extra, tools about £5 to £10)",
+        "confidence": "low",
+        "source_url": "https://sermon-clips.com/pricing"
+      },
+      {
+        "name": "margin_pct",
+        "low": 40,
+        "high": 60,
+        "unit": "percent after Stripe fees and tools, with owner time costed at £15 an hour",
+        "confidence": "low",
+        "source_url": "https://sermon-clips.com/blog/best-sermon-clip-makers"
+      },
+      {
+        "name": "weekly_hours_at_10_clients",
+        "low": 15,
+        "high": 25,
+        "unit": "hours per week",
+        "confidence": "medium",
+        "source_url": "https://sermonshots.com/pricing/"
+      },
+      {
+        "name": "weekly_hours_at_100_clients",
+        "low": 150,
+        "high": 250,
+        "unit": "hours per week (needs a hired team)",
+        "confidence": "low",
+        "source_url": "https://www.onlinejobs.ph/jobseekers/job/Video-Editor-for-Church-1332142"
+      },
+      {
+        "name": "monthly_revenue_at_realistic_volume",
+        "low": 300,
+        "high": 1000,
+        "unit": "GBP per month at 2 to 5 clients in the first 6 months",
+        "confidence": "low",
+        "source_url": "https://www.upwork.com/freelance-jobs/apply/Video-Editor-for-Church-Sermons-Zoom-Recording-Long-Form-Social-Media-Shorts_~022031797502499539121/"
+      }
+    ],
+    "gaps": [
+      {
+        "gap": "Possible mid-price human-checked tier between $63 software and $497 or more done-for-you teams. I saw no buyers asking for it, so it is unproven. No UK pricing or demand data either.",
+        "evidence_url": "https://sermon-clips.com/blog/best-sermon-clip-makers"
+      }
+    ]
+  }
+}
