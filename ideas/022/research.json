@@ -1,0 +1,128 @@
+{
+  "researcher": {
+    "summary": "Real people do pay for podcast clipping, but mostly as a monthly retainer, not a one-off. I found no buyer posts asking for a back-catalogue clip service, so demand is unproven.\n\nSupply is crowded and cheap. Done-for-you sellers I saw charge about $59 to $149 a month (ShipYourPod), $450 to $1,050 a month (ClipHaus), $1,000 to $3,000 a month (PromptPlay) and $1,500 a month (BizSuite). Some already include back catalogue. DIY AI tools (OpusClip, Klap, Descript, PodHerd) cost $5 to $80 a month, and PodHerd bundles back-catalogue transcription and clips. A £500 to £1,500 one-off fee sits inside the retainer range, but a buyer can get a month of clips for far less, or do it themselves with a tool.\n\nThe claimed fee is plausible only for larger shows or B2B shows. Small podcasters will not pay it. I did not read 1 to 3-star reviews or marketplace sales counts, and I saw no Upwork or Fiverr demand. Most of the pricing evidence is sellers' own pages and agency-style blog posts, which are weak proof that anyone pays.\n\nMemory shows a related open gap: no verifiable buyer demand for auto-clipping. That still holds. Reusing a client's own episodes avoids the reused-content problem that sank clipping other people's videos.\n\nNiche: B2B or professional-services podcasts with 50+ episode archives and a marketing budget, sold as a fixed-price back-catalogue pilot (unproven).",
+    "findings": [],
+    "numbers": [],
+    "gaps": []
+  },
+  "sceptic": {
+    "summary": "This idea is weak and I would not pursue it as described. The note has no creator, link or proof, so the £500 to £1,500 one-off figure is unverified. Nobody is selling a course on it, which is a point in its favour. The researcher found no buyer posts asking for a back-catalogue clip service, so demand is unproven. Social push count is 0 and there is no graveyard match, so this is not hype-driven saturation. The market is still crowded, though. Retailers of done-for-you clipping sell monthly retainers from about $59 up to $3,000, and DIY tools such as OpusClip, Klap, Descript and PodHerd cost $5 to $80 a month. Some of these already bundle back-catalogue work. A buyer can get a month of clips cheaply or do it themselves, so a £500 to £1,500 one-off has little price headroom except for larger B2B shows. Hidden labour is heavy: sourcing audio, picking moments, editing, captions, revisions, refunds and sales outreach. A one-off fee gives no recurring income, so it is not passive. Rules risk is low if the client owns the episodes, but you would need written permission and a clear licence for guest content. I did not run my own searches, so I have not checked these findings independently. Everything above relies on the researcher's summary, which cites no URLs.",
+    "findings": [],
+    "numbers": [],
+    "gaps": []
+  },
+  "economist": {
+    "summary": "This is a service, not an automatic income. It is also not a one-off product in the market. Real sellers price podcast clipping as a monthly retainer, and a one-off back-catalogue job is mostly sold as a pilot. I found no buyer posts asking for a back-catalogue clip service, so demand is unproven.\n\nBuild is cheap. Take one prospect's episode, run it through an AI clipper (about £23 a month), hand-pick the clips, and send a sample. Expect 10 to 15 hours and under £60 upfront. Payment is a Stripe or bank invoice.\n\nThe real cost is your time. One seller blog says 40 to 50 minutes of work per episode. A 50-episode archive is then about 30 to 40 hours, or less if AI does a good first pass. A £500 to £1,500 fee works out at roughly £15 to £40 an hour. Tool and hosting cost is tiny, so margin before your time is about 95%.\n\nThe price sits well above the alternatives. Done-for-you retainers start around $59 to $149 a month, and DIY tools cost $15 to $29 a month. Only larger or B2B shows with a marketing budget would pay £500 or more.\n\nAcquisition needs cold outreach with free sample clips. That means your effort, not your face, but not zero effort. There are no ads to price. Income is linear with effort. It does not recur unless you convert clients to a retainer. At 10 projects a month you would work full time. At 100 it breaks. Realistic revenue is £0 to £3,000 a month, low confidence.",
+    "findings": [
+      {
+        "claim": "Done-for-you podcast clipping is cheap at the low end: ShipYourPod charges $59 to $149 a month for up to 32 to 180 Shorts, month to month. That undercuts a £500+ one-off fee.",
+        "source_url": "https://shipyourpod.com/",
+        "strength": "medium"
+      },
+      {
+        "claim": "Mid-market sellers charge monthly: Clipworks $297 to $567 a month (founding prices, regular $990 to $1,890) and Clickstream from $499 a month. The model is a retainer, not a one-off.",
+        "source_url": "https://getclipworks.com/",
+        "strength": "medium"
+      },
+      {
+        "claim": "A clipping-agency guide claims $500 to $2,000 a month per client, and about 40 to 50 minutes of work per episode. This is a seller's blog, so weak proof that clients pay.",
+        "source_url": "https://www.clipspeed.ai/blog/podcast-clipping-business.html",
+        "strength": "weak"
+      },
+      {
+        "claim": "An agency pricing roundup lists one-off campaign pricing of $5K to $40K+ and per-clip pricing of $5 to $800. This suggests a one-off exists, but at the B2B or enterprise end.",
+        "source_url": "https://forkoff.xyz/blog/clipping/podcast-clipping-agency-pricing",
+        "strength": "weak"
+      },
+      {
+        "claim": "B2B podcast agencies (Content Allies, Rise25) are listed at roughly $2,000 to $25,000 a month. Professional-services shows are the likely buyers with budget.",
+        "source_url": "https://www.penguinclip.com/articles/7-best-done-for-you-video-clipping-services-for-youtubers-and-podcasters",
+        "strength": "weak"
+      },
+      {
+        "claim": "DIY AI clippers are cheap. OpusClip is $15 a month for 150 source minutes and $29 for 300. Pro annual is $174 for 3,600 minutes. Tool cost for a job is small, and so is the owner's own cost.",
+        "source_url": "https://rend.ai/blog/opus-clip-pricing",
+        "strength": "strong"
+      },
+      {
+        "claim": "Ssemble advertises AI podcast clips from about $0.60 per hour of video on yearly billing. Buyers can do this themselves for pennies.",
+        "source_url": "https://www.ssemble.com/tools/podcast-clip-maker",
+        "strength": "medium"
+      },
+      {
+        "claim": "Entry auto-clippers (Opus, Vizard, Riverside, Klap) run about $15 to $29 a month. This caps what a buyer sees as the tool value, so the fee has to be for judgement and finished work.",
+        "source_url": "https://scriptcut.io/blog/best-ai-podcast-clip-generators",
+        "strength": "medium"
+      },
+      {
+        "claim": "Seenfold sells podcast clips by verified views, from $750 a month for 500,000 views. This is a pay-for-results rival with a different model.",
+        "source_url": "https://seenfold.com/podcast-clipping",
+        "strength": "medium"
+      }
+    ],
+    "numbers": [
+      {
+        "name": "build_cost",
+        "low": 0,
+        "high": 60,
+        "unit": "GBP upfront (one AI clipper month plus a free sample, own laptop)",
+        "confidence": "medium",
+        "source_url": "https://rend.ai/blog/opus-clip-pricing"
+      },
+      {
+        "name": "price",
+        "low": 500,
+        "high": 1500,
+        "unit": "GBP per back-catalogue project (claimed; sits above done-for-you retainers of about £46 to £440 a month, so only larger or B2B shows are plausible)",
+        "confidence": "low",
+        "source_url": "https://getclipworks.com/"
+      },
+      {
+        "name": "unit_cost",
+        "low": 15,
+        "high": 600,
+        "unit": "GBP per project (tools about £15 to £135 plus 20 to 40 hours of owner time valued at £15; time is the real cost)",
+        "confidence": "low",
+        "source_url": "https://www.clipspeed.ai/blog/podcast-clipping-business.html"
+      },
+      {
+        "name": "margin_pct",
+        "low": 90,
+        "high": 97,
+        "unit": "% before owner time (tool and payment fees only); after valuing time at £15 an hour, about 35 to 70%",
+        "confidence": "low",
+        "source_url": "https://rend.ai/blog/opus-clip-pricing"
+      },
+      {
+        "name": "weekly_hours",
+        "low": 8,
+        "high": 18,
+        "unit": "hours per week at about 2 projects a month including outreach; at 10 a month it is about 50 to 85 hours a week; 100 is impossible without staff",
+        "confidence": "low",
+        "source_url": "https://www.clipspeed.ai/blog/podcast-clipping-business.html"
+      },
+      {
+        "name": "monthly_revenue_at_realistic_volume",
+        "low": 0,
+        "high": 3000,
+        "unit": "GBP per month (0 to 3 projects; most months likely nil until outreach works)",
+        "confidence": "low",
+        "source_url": "https://forkoff.xyz/blog/clipping/podcast-clipping-agency-pricing"
+      },
+      {
+        "name": "tool_cost_per_hour_of_source",
+        "low": 0.5,
+        "high": 3,
+        "unit": "GBP per hour of audio processed (Ssemble about $0.60 an hour; OpusClip Pro annual about $3 an hour)",
+        "confidence": "medium",
+        "source_url": "https://www.ssemble.com/tools/podcast-clip-maker"
+      }
+    ],
+    "gaps": [
+      {
+        "gap": "No buyer post found asking for a one-off back-catalogue clip service. Demand, conversion from cold outreach and churn are unknown. Sellers' own pages are the only price evidence, and none shows sales counts.",
+        "evidence_url": "https://seenfold.com/podcast-clipping"
+      }
+    ]
+  }
+}

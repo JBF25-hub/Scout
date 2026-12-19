@@ -1,0 +1,276 @@
+{
+  "kill_checks": [
+    {
+      "rule_id": "course_seller",
+      "hit": false,
+      "reason": "The card says nothing about selling a course, and income would come from client fees for clipping work."
+    },
+    {
+      "rule_id": "deceptive",
+      "hit": false,
+      "reason": "The work uses the client's own episodes with their permission, so no spam, fakery or scraping is needed."
+    },
+    {
+      "rule_id": "your_time",
+      "hit": true,
+      "reason": "The economist estimates 8 to 18 hours a week at just two projects a month, including outreach, picking moments and revisions (E14, E12), which is well over the 5-hour limit."
+    },
+    {
+      "rule_id": "no_buyers",
+      "hit": false,
+      "reason": "People clearly pay for something very close today, as monthly done-for-you clipping retainers (E1, E2, E9), even though no buyer was found for the one-off back-catalogue format."
+    },
+    {
+      "rule_id": "illegal",
+      "hit": false,
+      "reason": "No licence is needed, though written permission covering guest content would be sensible."
+    }
+  ],
+  "scores": {
+    "demand_evidence": {
+      "score": 4,
+      "why": "Retainer sellers exist at several price points, so clipping is a paid category. All the evidence is sellers' own pages and agency blogs, though, and nobody was found asking for or buying a one-off back-catalogue project at £500 to £1,500.",
+      "evidence_ids": [
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E9",
+        "E11"
+      ]
+    },
+    "competition_gap": {
+      "score": 3,
+      "why": "The market is crowded. There are cheap done-for-you retainers from $59 a month, pay-per-view rivals, and DIY tools at $15 to $29 a month, some of which already bundle back-catalogue work. Only B2B shows with budget leave any room.",
+      "evidence_ids": [
+        "E1",
+        "E2",
+        "E6",
+        "E7",
+        "E8",
+        "E9"
+      ]
+    },
+    "claude_advantage": {
+      "score": 5,
+      "why": "AI does transcription and a first pass at finding clips for pennies. That same cheapness lets buyers do it themselves, so the sellable value is human judgement and finishing, which AI does not fully cover.",
+      "evidence_ids": [
+        "E6",
+        "E7",
+        "E8",
+        "E16"
+      ]
+    },
+    "unit_economics": {
+      "score": 5,
+      "why": "Tool costs are tiny, so margin is about 95% before labour. Once 20 to 40 hours per project are counted, the job pays roughly £15 to £40 an hour, and the £500+ price itself is low-confidence against much cheaper alternatives.",
+      "evidence_ids": [
+        "E11",
+        "E12",
+        "E13",
+        "E16"
+      ]
+    },
+    "residual_scalability": {
+      "score": 1,
+      "why": "Each project is a one-off fee that needs fresh sales and hands-on work. Revenue rises only with hours worked, and 10 projects a month would mean full-time work or more.",
+      "evidence_ids": [
+        "E14",
+        "E15"
+      ]
+    },
+    "build_cost_time": {
+      "score": 9,
+      "why": "Starting costs under £60 for one month of an AI clipper plus a free sample, and the first sample takes 10 to 15 hours.",
+      "evidence_ids": [
+        "E10",
+        "E6"
+      ]
+    },
+    "risk_platform": {
+      "score": 6,
+      "why": "There is no dependence on one platform and the client owns the content. The risks are price erosion from ever-cheaper AI tools and getting guest permissions right.",
+      "evidence_ids": [
+        "E6",
+        "E7",
+        "E8"
+      ]
+    }
+  },
+  "one_liner": "Pass: this is a labour-heavy, one-off service in a crowded, cheap market, and it needs far more than 5 hours a week of your time.",
+  "best_angle": "A fixed-price back-catalogue pilot for B2B or professional-services podcasts with 50+ episode archives and a marketing budget, sold as an entry point to a monthly retainer. It still fails the time rule unless editing is outsourced.",
+  "build_cost_gbp": {
+    "low": 0,
+    "high": 60
+  },
+  "monthly_upside_gbp": {
+    "low": 0,
+    "high": 3000
+  },
+  "weekly_hours": {
+    "low": 8,
+    "high": 18
+  },
+  "months_to_first_sale": {
+    "low": 1,
+    "high": 3
+  },
+  "confidence": "medium",
+  "what_would_change_my_mind": "Evidence that B2B podcasters already pay £500 or more for one-off back-catalogue clip libraries, plus a reliable freelancer who could do the editing for under £150 per project so your own time drops below 5 hours a week.",
+  "next_step": "Email 20 B2B podcast hosts with 50+ episodes, each with three free clips from one of their old episodes, and offer a fixed £750 back-catalogue package. If none say yes or ask for a call within a week, drop it.",
+  "kill_hits": [
+    {
+      "rule_id": "your_time",
+      "reason": "The economist estimates 8 to 18 hours a week at just two projects a month, including outreach, picking moments and revisions (E14, E12), which is well over the 5-hour limit."
+    },
+    {
+      "rule_id": "your_time",
+      "reason": "Needs at least 8 hrs/week of your time."
+    }
+  ],
+  "score": 46,
+  "verdict": "Kill",
+  "evidence": [
+    {
+      "id": "E1",
+      "from": "economist",
+      "claim": "Done-for-you podcast clipping is cheap at the low end: ShipYourPod charges $59 to $149 a month for up to 32 to 180 Shorts, month to month. That undercuts a £500+ one-off fee.",
+      "source_url": "https://shipyourpod.com/",
+      "strength": "medium"
+    },
+    {
+      "id": "E2",
+      "from": "economist",
+      "claim": "Mid-market sellers charge monthly: Clipworks $297 to $567 a month (founding prices, regular $990 to $1,890) and Clickstream from $499 a month. The model is a retainer, not a one-off.",
+      "source_url": "https://getclipworks.com/",
+      "strength": "medium"
+    },
+    {
+      "id": "E3",
+      "from": "economist",
+      "claim": "A clipping-agency guide claims $500 to $2,000 a month per client, and about 40 to 50 minutes of work per episode. This is a seller's blog, so weak proof that clients pay.",
+      "source_url": "https://www.clipspeed.ai/blog/podcast-clipping-business.html",
+      "strength": "weak"
+    },
+    {
+      "id": "E4",
+      "from": "economist",
+      "claim": "An agency pricing roundup lists one-off campaign pricing of $5K to $40K+ and per-clip pricing of $5 to $800. This suggests a one-off exists, but at the B2B or enterprise end.",
+      "source_url": "https://forkoff.xyz/blog/clipping/podcast-clipping-agency-pricing",
+      "strength": "weak"
+    },
+    {
+      "id": "E5",
+      "from": "economist",
+      "claim": "B2B podcast agencies (Content Allies, Rise25) are listed at roughly $2,000 to $25,000 a month. Professional-services shows are the likely buyers with budget.",
+      "source_url": "https://www.penguinclip.com/articles/7-best-done-for-you-video-clipping-services-for-youtubers-and-podcasters",
+      "strength": "weak"
+    },
+    {
+      "id": "E6",
+      "from": "economist",
+      "claim": "DIY AI clippers are cheap. OpusClip is $15 a month for 150 source minutes and $29 for 300. Pro annual is $174 for 3,600 minutes. Tool cost for a job is small, and so is the owner's own cost.",
+      "source_url": "https://rend.ai/blog/opus-clip-pricing",
+      "strength": "strong"
+    },
+    {
+      "id": "E7",
+      "from": "economist",
+      "claim": "Ssemble advertises AI podcast clips from about $0.60 per hour of video on yearly billing. Buyers can do this themselves for pennies.",
+      "source_url": "https://www.ssemble.com/tools/podcast-clip-maker",
+      "strength": "medium"
+    },
+    {
+      "id": "E8",
+      "from": "economist",
+      "claim": "Entry auto-clippers (Opus, Vizard, Riverside, Klap) run about $15 to $29 a month. This caps what a buyer sees as the tool value, so the fee has to be for judgement and finished work.",
+      "source_url": "https://scriptcut.io/blog/best-ai-podcast-clip-generators",
+      "strength": "medium"
+    },
+    {
+      "id": "E9",
+      "from": "economist",
+      "claim": "Seenfold sells podcast clips by verified views, from $750 a month for 500,000 views. This is a pay-for-results rival with a different model.",
+      "source_url": "https://seenfold.com/podcast-clipping",
+      "strength": "medium"
+    },
+    {
+      "id": "E10",
+      "from": "economist",
+      "kind": "number",
+      "name": "build_cost",
+      "low": 0,
+      "high": 60,
+      "unit": "GBP upfront (one AI clipper month plus a free sample, own laptop)",
+      "confidence": "medium",
+      "source_url": "https://rend.ai/blog/opus-clip-pricing"
+    },
+    {
+      "id": "E11",
+      "from": "economist",
+      "kind": "number",
+      "name": "price",
+      "low": 500,
+      "high": 1500,
+      "unit": "GBP per back-catalogue project (claimed; sits above done-for-you retainers of about £46 to £440 a month, so only larger or B2B shows are plausible)",
+      "confidence": "low",
+      "source_url": "https://getclipworks.com/"
+    },
+    {
+      "id": "E12",
+      "from": "economist",
+      "kind": "number",
+      "name": "unit_cost",
+      "low": 15,
+      "high": 600,
+      "unit": "GBP per project (tools about £15 to £135 plus 20 to 40 hours of owner time valued at £15; time is the real cost)",
+      "confidence": "low",
+      "source_url": "https://www.clipspeed.ai/blog/podcast-clipping-business.html"
+    },
+    {
+      "id": "E13",
+      "from": "economist",
+      "kind": "number",
+      "name": "margin_pct",
+      "low": 90,
+      "high": 97,
+      "unit": "% before owner time (tool and payment fees only); after valuing time at £15 an hour, about 35 to 70%",
+      "confidence": "low",
+      "source_url": "https://rend.ai/blog/opus-clip-pricing"
+    },
+    {
+      "id": "E14",
+      "from": "economist",
+      "kind": "number",
+      "name": "weekly_hours",
+      "low": 8,
+      "high": 18,
+      "unit": "hours per week at about 2 projects a month including outreach; at 10 a month it is about 50 to 85 hours a week; 100 is impossible without staff",
+      "confidence": "low",
+      "source_url": "https://www.clipspeed.ai/blog/podcast-clipping-business.html"
+    },
+    {
+      "id": "E15",
+      "from": "economist",
+      "kind": "number",
+      "name": "monthly_revenue_at_realistic_volume",
+      "low": 0,
+      "high": 3000,
+      "unit": "GBP per month (0 to 3 projects; most months likely nil until outreach works)",
+      "confidence": "low",
+      "source_url": "https://forkoff.xyz/blog/clipping/podcast-clipping-agency-pricing"
+    },
+    {
+      "id": "E16",
+      "from": "economist",
+      "kind": "number",
+      "name": "tool_cost_per_hour_of_source",
+      "low": 0.5,
+      "high": 3,
+      "unit": "GBP per hour of audio processed (Ssemble about $0.60 an hour; OpusClip Pro annual about $3 an hour)",
+      "confidence": "medium",
+      "source_url": "https://www.ssemble.com/tools/podcast-clip-maker"
+    }
+  ],
+  "unsourced_dropped": 0
+}

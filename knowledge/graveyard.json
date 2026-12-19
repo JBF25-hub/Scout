@@ -142,5 +142,23 @@
       }
     ],
     "killed": "2026-12-18T14:25:20+00:00"
+  },
+  {
+    "id": "022",
+    "title": "Back-catalogue podcast clip library service",
+    "theme": "podcast clipping services",
+    "type": "service",
+    "reason": "Pass: this is a labour-heavy, one-off service in a crowded, cheap market, and it needs far more than 5 hours a week of your time.",
+    "rules": [
+      {
+        "rule_id": "your_time",
+        "reason": "The economist estimates 8 to 18 hours a week at just two projects a month, including outreach, picking moments and revisions (E14, E12), which is well over the 5-hour limit."
+      },
+      {
+        "rule_id": "your_time",
+        "reason": "Needs at least 8 hrs/week of your time."
+      }
+    ],
+    "killed": "2026-12-19T23:35:20+00:00"
   }
 ]

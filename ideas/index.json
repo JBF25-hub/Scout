@@ -243,5 +243,21 @@
     "cost_usd": 0.279,
     "one_liner": "Avoid: this is a commodity data feed with a terms-of-service problem, sold as an agency job with no proven buyers and a course seller's earnings claim.",
     "shadow": false
+  },
+  {
+    "id": "022",
+    "status": "assessed",
+    "received": "2026-12-19T23:34:26+00:00",
+    "source": "telegram",
+    "reply_to": 71,
+    "title": "Back-catalogue podcast clip library service",
+    "type": "service",
+    "theme": "podcast clipping services",
+    "assessed": "2026-12-19T23:35:20+00:00",
+    "verdict": "Kill",
+    "score": 46,
+    "cost_usd": 0.29,
+    "one_liner": "Pass: this is a labour-heavy, one-off service in a crowded, cheap market, and it needs far more than 5 hours a week of your time.",
+    "shadow": false
   }
 ]

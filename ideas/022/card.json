@@ -1,0 +1,27 @@
+{
+  "title": "Back-catalogue podcast clip library service",
+  "type": "service",
+  "summary": "Podcasters pay a one-off fee to have their old episodes mined for short clips, building a searchable library they can post to social media. The operator sources the episodes, identifies strong moments and delivers cut clips. The idea is described only in a typed note with no video, transcript or caption to verify it.",
+  "claimed_model": "One-off fee per project",
+  "claimed_earnings": "£500-1,500 one-off per client",
+  "what_ai_does": "Unclear from the note; AI could plausibly help transcribe episodes and flag clip-worthy moments, but this is not stated.",
+  "who_pays": "Podcasters and podcast production companies with back catalogues",
+  "selling_a_course": false,
+  "keywords": [
+    "podcast clip service",
+    "podcast repurposing",
+    "back catalogue content",
+    "podcast clipping agency",
+    "short form clips for podcasters",
+    "one-off content service"
+  ],
+  "theme": "podcast clipping services",
+  "duplicate_of": null,
+  "usable": true,
+  "id": "022",
+  "source": "telegram",
+  "link": null,
+  "creator": null,
+  "views": null,
+  "video_downloaded": false
+}
