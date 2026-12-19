@@ -1,0 +1,471 @@
+{
+  "kill_checks": [
+    {
+      "rule_id": "course_seller",
+      "hit": false,
+      "reason": "The income comes from client retainers for clipping work, not from selling a course or template pack about it."
+    },
+    {
+      "rule_id": "deceptive",
+      "hit": false,
+      "reason": "Customers supply their own webinars and podcasts, so no spam, fake engagement or scraping is needed, provided guest consent is handled."
+    },
+    {
+      "rule_id": "your_time",
+      "hit": true,
+      "reason": "The economist estimates 6 to 10 owner hours per client per month plus ongoing cold outreach, so even 2 to 5 clients is well over 5 hours a week unless editors are hired at a much lower margin (E38)."
+    },
+    {
+      "rule_id": "no_buyers",
+      "hit": false,
+      "reason": "Agencies such as Komet Media and Clipfluence publish prices for this exact offer, which shows people pay for it today (E1, E2, E4)."
+    },
+    {
+      "rule_id": "illegal",
+      "hit": false,
+      "reason": "No licence is needed, only written consent from guest speakers and basic UK GDPR care with recordings."
+    }
+  ],
+  "scores": {
+    "demand_evidence": {
+      "score": 5,
+      "why": "Several agencies publish clip-focused B2B LinkedIn retainers and per-episode prices, so the category clearly sells, but there are no buyer posts, job posts or volume figures, and the freelancer income figures come from weak how-to blogs.",
+      "evidence_ids": [
+        "E1",
+        "E2",
+        "E4",
+        "E11",
+        "E12",
+        "E3",
+        "E9"
+      ]
+    },
+    "competition_gap": {
+      "score": 2,
+      "why": "The exact offer already exists at every price from about $299 per episode up to $8,499 a month, and cheap tools like OpusClip and Repurpose.io cover the DIY end, so £800 sits in a crowded middle with no price gap.",
+      "evidence_ids": [
+        "E2",
+        "E5",
+        "E6",
+        "E7",
+        "E16",
+        "E26"
+      ]
+    },
+    "claude_advantage": {
+      "score": 4,
+      "why": "AI tools can draft clip selections and written posts cheaply, which speeds the work, but the same free tools and a free Claude Skill let buyers do it themselves, and human selection, editing and approvals still carry the value.",
+      "evidence_ids": [
+        "E7",
+        "E8",
+        "E13",
+        "E19",
+        "E31"
+      ]
+    },
+    "unit_economics": {
+      "score": 5,
+      "why": "Software costs only £20 to £60 a month per client so margin is 90%+ before owner time, but that falls to roughly 40 to 55% once editors are paid, and churn on content retainers is likely high.",
+      "evidence_ids": [
+        "E36",
+        "E37",
+        "E35",
+        "E29"
+      ]
+    },
+    "residual_scalability": {
+      "score": 1,
+      "why": "Income stops when the work stops and hours rise in step with clients; growth needs a paid team, so it is a job rather than an income stream.",
+      "evidence_ids": [
+        "E38",
+        "E39"
+      ]
+    },
+    "build_cost_time": {
+      "score": 8,
+      "why": "Setup is about £50 to £150 and 15 to 25 hours for a site, sample reel and tool stack, so it is cheap and fast to start.",
+      "evidence_ids": [
+        "E34",
+        "E13"
+      ]
+    },
+    "risk_platform": {
+      "score": 6,
+      "why": "Clipping the client's own material avoids reused-content problems, but results depend on LinkedIn reach, guest consent and GDPR handling, and cheap tools and per-episode packages make clients easy to lose.",
+      "evidence_ids": [
+        "E18",
+        "E28",
+        "E30"
+      ]
+    }
+  },
+  "one_liner": "Pass as a passive income idea: people do pay for LinkedIn clipping retainers, but it is crowded, manual client work that needs far more than 5 hours a week of your time.",
+  "best_angle": "UK B2B consultants and small-firm founders who run regular webinars or a podcast and have no in-house marketer, sold a fixed package of 8 to 10 LinkedIn clips and posts a month at about £800, with editing subcontracted so the owner only sells and reviews.",
+  "build_cost_gbp": {
+    "low": 50,
+    "high": 150
+  },
+  "monthly_upside_gbp": {
+    "low": 800,
+    "high": 3200
+  },
+  "weekly_hours": {
+    "low": 8,
+    "high": 25
+  },
+  "months_to_first_sale": {
+    "low": 1,
+    "high": 3
+  },
+  "confidence": "medium",
+  "what_would_change_my_mind": "Proof that a reliable subcontracted editor can deliver a full client month for under about £300, with clients staying 6+ months, so the owner's time drops below 5 hours a week while keeping a healthy margin.",
+  "next_step": "This week, send 30 personalised LinkedIn messages to UK consultants who hosted a webinar in the past month, offering to make three sample clips on request, and see whether at least one agrees to a paid first month at £800 or a £250 one-off pilot.",
+  "kill_hits": [
+    {
+      "rule_id": "your_time",
+      "reason": "The economist estimates 6 to 10 owner hours per client per month plus ongoing cold outreach, so even 2 to 5 clients is well over 5 hours a week unless editors are hired at a much lower margin (E38)."
+    },
+    {
+      "rule_id": "your_time",
+      "reason": "Needs at least 8 hrs/week of your time."
+    }
+  ],
+  "score": 44,
+  "verdict": "Kill",
+  "evidence": [
+    {
+      "id": "E1",
+      "from": "researcher",
+      "claim": "Agencies publish clip-focused B2B LinkedIn retainers at $2,499 to $8,499 a month (Komet Media). Clipfluence starts at about $750 a month. Competitors exist at every level.",
+      "source_url": "https://wiseemedia.com/resources/best-podcast-editing-repurposing-agencies",
+      "strength": "medium"
+    },
+    {
+      "id": "E2",
+      "from": "researcher",
+      "claim": "Komet Media already sells webinar repurposing into founder-led LinkedIn clips, posts and emails, so the exact idea is an existing offer.",
+      "source_url": "https://www.kometmedia.com/webinar",
+      "strength": "medium"
+    },
+    {
+      "id": "E3",
+      "from": "researcher",
+      "claim": "Freelance repurposing retainers are reported at $300 to $1,200 a month, and a new freelancer may take 3 to 6 weeks of outreach to land a first client. This is a how-to blog, not hard sales data.",
+      "source_url": "https://rerealize.com/podcast-repurposing-service-ai-2026/",
+      "strength": "weak"
+    },
+    {
+      "id": "E4",
+      "from": "researcher",
+      "claim": "Podcast clip packages cost $150 to $700 per episode, and a weekly B2B show runs $2,000 to $4,000 a month. £800 is below the typical agency rate.",
+      "source_url": "https://videoeditingcompany.com/podcast-clips-pricing/",
+      "strength": "medium"
+    },
+    {
+      "id": "E5",
+      "from": "researcher",
+      "claim": "A managed offer at $299 per episode (6 clips, 4 carousels, graphics, a 30-day LinkedIn plan) shows per-episode competition below retainer pricing.",
+      "source_url": "https://podcastgrowthstudio.com/posts/podcast-content-repurposing-cost-2026",
+      "strength": "medium"
+    },
+    {
+      "id": "E6",
+      "from": "researcher",
+      "claim": "Webinar repurposing services aimed at coaches and consultants offer written LinkedIn posts, not video clips, and use plan tiers. This area is also taken.",
+      "source_url": "https://contentrepurposehub.com/",
+      "strength": "medium"
+    },
+    {
+      "id": "E7",
+      "from": "researcher",
+      "claim": "Cheap software substitutes exist: Repurpose.io from $35 a month, and OpusClip $15 to $29 a month. They cap what a DIY buyer will pay.",
+      "source_url": "https://www.castmagic.io/software-reviews/repurpose-io",
+      "strength": "strong"
+    },
+    {
+      "id": "E8",
+      "from": "researcher",
+      "claim": "A free Claude Skill turns transcripts into LinkedIn posts, which erodes the value of the written-posts part of the service.",
+      "source_url": "https://www.promiseclick.com/resources/playbooks/linkedin-content-repurposing-engine",
+      "strength": "medium"
+    },
+    {
+      "id": "E9",
+      "from": "researcher",
+      "claim": "Blogs that sell the 'build a repurposing agency' idea push the niche 'B2B SaaS founders on LinkedIn' and claim $1,500 to $3,500 a month per client. This is promotional and unverified.",
+      "source_url": "https://www.zarifautomates.com/blog/how-to-build-ai-content-repurposing-service",
+      "strength": "weak"
+    },
+    {
+      "id": "E10",
+      "from": "researcher",
+      "kind": "number",
+      "name": "Freelancer repurposing retainer",
+      "low": 240,
+      "high": 950,
+      "unit": "GBP per month",
+      "confidence": "low",
+      "source_url": "https://rerealize.com/podcast-repurposing-service-ai-2026/"
+    },
+    {
+      "id": "E11",
+      "from": "researcher",
+      "kind": "number",
+      "name": "Agency clip-focused B2B retainer",
+      "low": 600,
+      "high": 6700,
+      "unit": "GBP per month",
+      "confidence": "medium",
+      "source_url": "https://wiseemedia.com/resources/best-podcast-editing-repurposing-agencies"
+    },
+    {
+      "id": "E12",
+      "from": "researcher",
+      "kind": "number",
+      "name": "Weekly B2B podcast clip retainer",
+      "low": 1600,
+      "high": 3200,
+      "unit": "GBP per month",
+      "confidence": "medium",
+      "source_url": "https://videoeditingcompany.com/podcast-clips-pricing/"
+    },
+    {
+      "id": "E13",
+      "from": "researcher",
+      "kind": "number",
+      "name": "AI clipping and repurposing tool subscriptions",
+      "low": 12,
+      "high": 80,
+      "unit": "GBP per month",
+      "confidence": "high",
+      "source_url": "https://www.castmagic.io/software-reviews/repurpose-io"
+    },
+    {
+      "id": "E14",
+      "from": "researcher",
+      "kind": "number",
+      "name": "Managed per-episode package",
+      "low": 240,
+      "high": 240,
+      "unit": "GBP per episode",
+      "confidence": "medium",
+      "source_url": "https://podcastgrowthstudio.com/posts/podcast-content-repurposing-cost-2026"
+    },
+    {
+      "id": "E15",
+      "from": "sceptic",
+      "claim": "Komet Media already sells webinar repurposing into founder-led LinkedIn clips and posts, so this exact offer is established and competed.",
+      "source_url": "https://www.kometmedia.com/webinar",
+      "strength": "medium"
+    },
+    {
+      "id": "E16",
+      "from": "sceptic",
+      "claim": "Agency prices range from about $750 a month (Clipfluence) up to $2,499 to $8,499 a month, so £800 is not a price gap.",
+      "source_url": "https://wiseemedia.com/resources/best-podcast-editing-repurposing-agencies",
+      "strength": "medium"
+    },
+    {
+      "id": "E17",
+      "from": "sceptic",
+      "claim": "Per-episode packages at $299 (6 clips, 4 carousels, 30-day plan) undercut a monthly retainer for lighter buyers.",
+      "source_url": "https://podcastgrowthstudio.com/posts/podcast-content-repurposing-cost-2026",
+      "strength": "medium"
+    },
+    {
+      "id": "E18",
+      "from": "sceptic",
+      "claim": "Cheap tools (Repurpose.io from $35, OpusClip $15 to $29) cap what DIY buyers will pay.",
+      "source_url": "https://www.castmagic.io/software-reviews/repurpose-io",
+      "strength": "strong"
+    },
+    {
+      "id": "E19",
+      "from": "sceptic",
+      "claim": "A free Claude Skill turns transcripts into LinkedIn posts, which erodes the value of the written-post half of the service.",
+      "source_url": "https://www.promiseclick.com/resources/playbooks/linkedin-content-repurposing-engine",
+      "strength": "medium"
+    },
+    {
+      "id": "E20",
+      "from": "sceptic",
+      "claim": "Freelancer retainer income and 3 to 6 weeks to a first client come from a how-to blog, not sales data.",
+      "source_url": "https://rerealize.com/podcast-repurposing-service-ai-2026/",
+      "strength": "weak"
+    },
+    {
+      "id": "E21",
+      "from": "sceptic",
+      "claim": "The $1,500 to $3,500 per client claims come from promotional agency-building content and are unverified.",
+      "source_url": "https://www.zarifautomates.com/blog/how-to-build-ai-content-repurposing-service",
+      "strength": "weak"
+    },
+    {
+      "id": "E22",
+      "from": "sceptic",
+      "kind": "number",
+      "name": "Freelancer repurposing retainer",
+      "low": 240,
+      "high": 950,
+      "unit": "GBP per month",
+      "confidence": "low",
+      "source_url": "https://rerealize.com/podcast-repurposing-service-ai-2026/"
+    },
+    {
+      "id": "E23",
+      "from": "sceptic",
+      "kind": "number",
+      "name": "Agency clip-focused B2B retainer",
+      "low": 600,
+      "high": 6700,
+      "unit": "GBP per month",
+      "confidence": "medium",
+      "source_url": "https://wiseemedia.com/resources/best-podcast-editing-repurposing-agencies"
+    },
+    {
+      "id": "E24",
+      "from": "sceptic",
+      "kind": "number",
+      "name": "AI clipping and repurposing tool subscriptions",
+      "low": 12,
+      "high": 80,
+      "unit": "GBP per month",
+      "confidence": "high",
+      "source_url": "https://www.castmagic.io/software-reviews/repurpose-io"
+    },
+    {
+      "id": "E25",
+      "from": "sceptic",
+      "kind": "number",
+      "name": "Managed per-episode package",
+      "low": 240,
+      "high": 240,
+      "unit": "GBP per episode",
+      "confidence": "medium",
+      "source_url": "https://podcastgrowthstudio.com/posts/podcast-content-repurposing-cost-2026"
+    },
+    {
+      "id": "E26",
+      "from": "economist",
+      "claim": "Competitors sell the same offer at every price from about $750 a month to $8,499 a month, so £800 has no price gap and the edge must be niche focus and quality.",
+      "source_url": "https://wiseemedia.com/resources/best-podcast-editing-repurposing-agencies",
+      "strength": "medium"
+    },
+    {
+      "id": "E27",
+      "from": "economist",
+      "claim": "Komet Media already sells webinar repurposing into founder-led LinkedIn clips and posts, so this is an existing offer.",
+      "source_url": "https://www.kometmedia.com/webinar",
+      "strength": "medium"
+    },
+    {
+      "id": "E28",
+      "from": "economist",
+      "claim": "Per-episode packages at about $299 (6 clips, 4 carousels, a 30-day plan) undercut a retainer, so buyers can start small and leave easily.",
+      "source_url": "https://podcastgrowthstudio.com/posts/podcast-content-repurposing-cost-2026",
+      "strength": "medium"
+    },
+    {
+      "id": "E29",
+      "from": "economist",
+      "claim": "Podcast clip packages cost $150 to $700 per episode. A weekly B2B show runs $2,000 to $4,000 a month, so £800 is below agency rates.",
+      "source_url": "https://videoeditingcompany.com/podcast-clips-pricing/",
+      "strength": "medium"
+    },
+    {
+      "id": "E30",
+      "from": "economist",
+      "claim": "Tool costs are small (Repurpose.io from $35 a month, OpusClip $15 to $29). The same tools let DIY buyers do the work themselves, which caps price.",
+      "source_url": "https://www.castmagic.io/software-reviews/repurpose-io",
+      "strength": "strong"
+    },
+    {
+      "id": "E31",
+      "from": "economist",
+      "claim": "A free Claude Skill turns transcripts into LinkedIn posts, so the written-posts part is hard to charge for.",
+      "source_url": "https://www.promiseclick.com/resources/playbooks/linkedin-content-repurposing-engine",
+      "strength": "medium"
+    },
+    {
+      "id": "E32",
+      "from": "economist",
+      "claim": "A how-to blog says a new freelancer may need 3 to 6 weeks of outreach to land a first client, at $300 to $1,200 a month. It is not hard sales data.",
+      "source_url": "https://rerealize.com/podcast-repurposing-service-ai-2026/",
+      "strength": "weak"
+    },
+    {
+      "id": "E33",
+      "from": "economist",
+      "claim": "Promotional blogs claim $1,500 to $3,500 a month per client for B2B SaaS founders. This is unverified and should not be relied on.",
+      "source_url": "https://www.zarifautomates.com/blog/how-to-build-ai-content-repurposing-service",
+      "strength": "weak"
+    },
+    {
+      "id": "E34",
+      "from": "economist",
+      "kind": "number",
+      "name": "build_cost",
+      "low": 50,
+      "high": 150,
+      "unit": "GBP one-off (tools, domain, first month of software; estimate)",
+      "confidence": "medium",
+      "source_url": "https://www.castmagic.io/software-reviews/repurpose-io"
+    },
+    {
+      "id": "E35",
+      "from": "economist",
+      "kind": "number",
+      "name": "price",
+      "low": 240,
+      "high": 950,
+      "unit": "GBP per client per month (freelancer range; £800 is near the top)",
+      "confidence": "low",
+      "source_url": "https://rerealize.com/podcast-repurposing-service-ai-2026/"
+    },
+    {
+      "id": "E36",
+      "from": "economist",
+      "kind": "number",
+      "name": "unit_cost",
+      "low": 20,
+      "high": 60,
+      "unit": "GBP per month in software and fees per client, excluding owner time (estimate)",
+      "confidence": "low",
+      "source_url": "https://www.castmagic.io/software-reviews/repurpose-io"
+    },
+    {
+      "id": "E37",
+      "from": "economist",
+      "kind": "number",
+      "name": "margin_pct",
+      "low": 90,
+      "high": 95,
+      "unit": "percent before owner time. It falls to about 40 to 55% if editors are paid (estimate)",
+      "confidence": "low",
+      "source_url": "https://videoeditingcompany.com/podcast-clips-pricing/"
+    },
+    {
+      "id": "E38",
+      "from": "economist",
+      "kind": "number",
+      "name": "weekly_hours",
+      "low": 15,
+      "high": 25,
+      "unit": "owner hours per week at 10 clients (estimate; at 100 clients it needs a paid team)",
+      "confidence": "low",
+      "source_url": "https://podcastgrowthstudio.com/posts/podcast-content-repurposing-cost-2026"
+    },
+    {
+      "id": "E39",
+      "from": "economist",
+      "kind": "number",
+      "name": "monthly_revenue_at_realistic_volume",
+      "low": 1600,
+      "high": 4000,
+      "unit": "GBP per month at 2 to 5 clients at £800 (assumption, no sales data)",
+      "confidence": "low",
+      "source_url": "https://wiseemedia.com/resources/best-podcast-editing-repurposing-agencies"
+    }
+  ],
+  "unsourced_dropped": 0
+}

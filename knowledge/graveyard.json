@@ -160,5 +160,23 @@
       }
     ],
     "killed": "2026-12-19T23:35:20+00:00"
+  },
+  {
+    "id": "020",
+    "title": "LinkedIn clipping retainer for B2B founders",
+    "theme": "linkedin clipping retainer for founders",
+    "type": "service",
+    "reason": "Pass as a passive income idea: people do pay for LinkedIn clipping retainers, but it is crowded, manual client work that needs far more than 5 hours a week of your time.",
+    "rules": [
+      {
+        "rule_id": "your_time",
+        "reason": "The economist estimates 6 to 10 owner hours per client per month plus ongoing cold outreach, so even 2 to 5 clients is well over 5 hours a week unless editors are hired at a much lower margin (E38)."
+      },
+      {
+        "rule_id": "your_time",
+        "reason": "Needs at least 8 hrs/week of your time."
+      }
+    ],
+    "killed": "2026-12-19T23:35:25+00:00"
   }
 ]

@@ -259,5 +259,21 @@
     "cost_usd": 0.29,
     "one_liner": "Pass: this is a labour-heavy, one-off service in a crowded, cheap market, and it needs far more than 5 hours a week of your time.",
     "shadow": false
+  },
+  {
+    "id": "020",
+    "status": "assessed",
+    "received": "2026-12-19T23:34:22+00:00",
+    "source": "telegram",
+    "reply_to": 67,
+    "title": "LinkedIn clipping retainer for B2B founders",
+    "type": "service",
+    "theme": "linkedin clipping retainer for founders",
+    "assessed": "2026-12-19T23:35:25+00:00",
+    "verdict": "Kill",
+    "score": 44,
+    "cost_usd": 0.252,
+    "one_liner": "Pass as a passive income idea: people do pay for LinkedIn clipping retainers, but it is crowded, manual client work that needs far more than 5 hours a week of your time.",
+    "shadow": false
   }
 ]
