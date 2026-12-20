@@ -291,5 +291,13 @@
     "cost_usd": 0.237,
     "one_liner": "Not worth it: this is a weekly labour service in a market crowded by $24 software and $5 gigs, and it fails the 5-hour time rule as soon as it has a few clients.",
     "shadow": false
+  },
+  {
+    "id": "s001",
+    "status": "failed",
+    "received": "2026-12-20T07:45:02+00:00",
+    "source": "scan",
+    "reply_to": null,
+    "error": "400 messages.0.content.0.image.source.base64: The image was specified using the image/jpeg media type, but the image appears to be a image/png image (request_id: req_011CiCc4MtLV7gtW3WKvb55s, path: /v1/messages, type: invalid_request_error)"
   }
 ]

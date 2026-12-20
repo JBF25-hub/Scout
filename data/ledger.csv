@@ -87,3 +87,4 @@ timestamp,idea_id,kind,model,amount_usd,note
 2026-12-19T23:35:21+00:00,021,assess:theme,claude-haiku-5-5,0.0006,theme
 2026-12-19T23:35:23+00:00,020,assess:judge,claude-opus-5-5,0.0912,judge
 2026-12-19T23:35:25+00:00,020,assess:theme,claude-haiku-5-5,0.0005,theme
+2026-12-20T07:45:01+00:00,scan,scan,claude-sonnet-5-5,0.1286,scan
