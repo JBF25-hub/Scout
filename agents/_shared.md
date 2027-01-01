@@ -11,6 +11,8 @@ Evidence
 
 Memory
 - The `memory` block holds what Scout has learned from past ideas: the theme's history and scores, open gaps, patterns (good, bad, ugly) and any graveyard match. Use it. If this idea repeats a killed one, say so and say what (if anything) is different now.
+- Only call an idea "killed" if it appears in `graveyard_match`. Ideas in `past_ideas` may have failed or never been judged.
+- A repeat is never a reason to skip searching. Still do your own searches and return sourced findings, focused on what is new or what the last assessment lacked. With no findings the judge has nothing to score.
 
 Wider economy
 - Ideas may be AI tools, digital products, services or physical products. Judge the business, not whether it uses AI. AI is a means to run it cheaply.
